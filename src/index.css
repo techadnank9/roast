@@ -728,3 +728,18 @@ a.name:hover {
     animation: none;
   }
 }
+
+/* ---------- keep the roast button and reactions on one line across a row ---------- */
+.card .roastline {
+  flex: 1 0 auto;
+}
+.card .comebackline {
+  flex: none;
+}
+.card footer {
+  margin-top: 0;
+  padding-top: 2px;
+}
+.card .pitchline {
+  min-height: calc(3 * 1.5em);
+}
