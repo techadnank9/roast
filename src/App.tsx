@@ -600,12 +600,23 @@ function Stage({
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const capRef = useRef<HTMLParagraphElement | null>(null);
 
+  // The recorded walkthrough is a few seconds long. Stretch it across the whole
+  // roast so it moves down the app one screen at a time, then rests on the end.
+  const pace = () => {
+    const v = videoRef.current;
+    if (!v || !v.duration) return;
+    v.playbackRate = Math.max(0.07, Math.min(1, v.duration / 36));
+  };
+
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
-    if (paused) v.pause();
-    else v.play().catch(() => {});
-  }, [paused]);
+    if (paused || state === "connecting") v.pause();
+    else {
+      pace();
+      v.play().catch(() => {});
+    }
+  }, [paused, state]);
 
   useEffect(() => {
     capRef.current?.scrollTo({ top: capRef.current.scrollHeight });
@@ -651,8 +662,7 @@ function Stage({
             ref={videoRef}
             src={fight.clip_url}
             poster={fight.image_url ?? undefined}
-            autoPlay
-            loop
+            onLoadedMetadata={pace}
             muted
             playsInline
           />
