@@ -340,9 +340,31 @@ export default function App() {
         <div className="grid">
           {list.map((f, i) => (
             <article key={f.id} className={`card${air?.id === f.id ? " onair" : ""}`} style={{ animationDelay: `${Math.min(i, 10) * 40}ms` }}>
+              {f.image_url && (
+                <div className="shot">
+                  <img
+                    src={f.image_url}
+                    alt={`Screenshot of ${f.project_name ?? "the project"}`}
+                    loading="lazy"
+                    decoding="async"
+                    onError={(e) => ((e.currentTarget.parentElement as HTMLElement).style.display = "none")}
+                  />
+                </div>
+              )}
               <header>
                 {f.project_name ? (
                   <a href={f.project_url ?? "#"} target="_blank" rel="noreferrer" className="name">
+                    {f.icon_url && (
+                      <img
+                        className="ico"
+                        src={f.icon_url}
+                        alt=""
+                        width={18}
+                        height={18}
+                        loading="lazy"
+                        onError={(e) => (e.currentTarget.style.display = "none")}
+                      />
+                    )}
                     {f.project_name} ↗
                   </a>
                 ) : (
