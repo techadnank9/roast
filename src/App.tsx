@@ -724,6 +724,21 @@ function Stage({
       ),
     );
 
+  // The browser mutes sound that starts without a gesture. The first click, tap or key
+  // press anywhere on the page switches it on, no need to aim for the button.
+  useEffect(() => {
+    if (!muted) return;
+    const on = () => onUnmute();
+    window.addEventListener("pointerdown", on, { once: true });
+    window.addEventListener("keydown", on, { once: true });
+    window.addEventListener("touchend", on, { once: true });
+    return () => {
+      window.removeEventListener("pointerdown", on);
+      window.removeEventListener("keydown", on);
+      window.removeEventListener("touchend", on);
+    };
+  }, [muted, onUnmute]);
+
   const logRef = useRef<HTMLOListElement | null>(null);
   useEffect(() => {
     logRef.current?.scrollTo({ top: logRef.current.scrollHeight, behavior: "smooth" });
@@ -741,7 +756,7 @@ function Stage({
         )}
         {muted && state === "live" && (
           <button type="button" className="unmute" onClick={onUnmute}>
-            Tap for sound
+            Tap anywhere for sound
           </button>
         )}
       </div>
