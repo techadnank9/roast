@@ -936,3 +936,15 @@ a.name:hover {
     animation: fade 200ms ease both;
   }
 }
+
+/* stronger scrim so the roast line always reads over bright apps */
+.stage-screen::after {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.35) 0%,
+    transparent 16%,
+    transparent 34%,
+    rgba(8, 4, 2, 0.82) 62%,
+    rgba(8, 4, 2, 0.97) 82%
+  );
+}
