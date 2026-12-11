@@ -641,16 +641,8 @@ function Stage({
   const clean = caption.replace(/^\s*(alright[,.!]?\s*)?(the\s+)?project on stage:?[^.?!\n]*[.?!]?\s*/i, "");
   const words = clean.split(/\s+/).filter(Boolean);
   const shown = state === "live" ? words.slice(0, Math.floor(ticks * 0.29) + 1) : words;
-  // The roaster speaks in beats (paragraphs). Which beat is being spoken right now?
-  const beatNow = (() => {
-    let count = 0;
-    const paras = clean.split(/\n\s*\n/).filter((p) => p.trim());
-    for (let i = 0; i < paras.length; i++) {
-      count += paras[i].split(/\s+/).filter(Boolean).length;
-      if (shown.length <= count) return i;
-    }
-    return Math.max(0, paras.length - 1);
-  })();
+  // A new beat roughly every 22 spoken words (about 7 seconds): four scroll stops per roast.
+  const beatNow = Math.floor(shown.length / 22);
   useEffect(() => {
     setBeat((b) => Math.max(b, Math.min(4, beatNow)));
   }, [beatNow]);
