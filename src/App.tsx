@@ -67,6 +67,20 @@ export default function App() {
   const flyId = useRef(0);
   const [air, setAir] = useState<{ id: string; name: string; state: "connecting" | "live" | "error" } | null>(null);
   const voiceRef = useRef<VoiceSession | null>(null);
+  const [paused, setPaused] = useState(false);
+
+  const togglePause = () => {
+    setPaused((p) => {
+      if (p) {
+        voiceRef.current?.resume();
+        window.speechSynthesis?.resume();
+      } else {
+        voiceRef.current?.pause();
+        window.speechSynthesis?.pause();
+      }
+      return !p;
+    });
+  };
 
   const stopAir = useCallback(() => {
     voiceRef.current?.stop();
@@ -80,6 +94,7 @@ export default function App() {
     voiceRef.current = null;
     window.speechSynthesis?.cancel();
     const name = fight.project_name ?? "this idea";
+    setPaused(false);
     setAir({ id: fight.id, name, state: "connecting" });
     try {
       const token = await getVoiceToken(fight.id);
@@ -368,8 +383,13 @@ export default function App() {
             {air.state === "live" && <>ON AIR: roasting <b>{air.name}</b></>}
             {air.state === "error" && <>Live voice dropped, reading the roast of <b>{air.name}</b> instead.</>}
           </span>
-          <button type="button" className="ghost small" onClick={stopAir}>
-            Stop
+          {air.state !== "connecting" && (
+            <button type="button" className="ghost small" onClick={togglePause}>
+              {paused ? "▶ Resume" : "❚❚ Pause"}
+            </button>
+          )}
+          <button type="button" className="ghost small stop" onClick={stopAir}>
+            ■ Stop
           </button>
         </div>
       )}

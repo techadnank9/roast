@@ -622,3 +622,8 @@ a.name:hover {
     background: #ff7340;
   }
 }
+
+.airbar .ghost.small {
+  margin-left: 0;
+  flex: none;
+}

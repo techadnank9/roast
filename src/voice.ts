@@ -1,6 +1,6 @@
 // Live spoken roast over WebRTC with the OpenAI Realtime API.
 // The edge function mints a short-lived token; the real key never reaches the browser.
-export type VoiceSession = { stop: () => void };
+export type VoiceSession = { stop: () => void; pause: () => void; resume: () => void };
 
 export async function startVoice(
   token: string,
@@ -64,5 +64,11 @@ export async function startVoice(
     onState("error");
     throw err;
   }
-  return { stop };
+  return {
+    stop,
+    pause: () => audio.pause(),
+    resume: () => {
+      audio.play().catch(() => {});
+    },
+  };
 }
