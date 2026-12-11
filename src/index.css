@@ -743,3 +743,91 @@ a.name:hover {
 .card .pitchline {
   min-height: calc(3 * 1.5em);
 }
+
+/* ---------- roast stage: the project opens full screen while the AI tears through it ---------- */
+.stage {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  padding: 16px clamp(12px, 3vw, 32px) 22px;
+  background: rgba(12, 7, 5, 0.97);
+  animation: fade 200ms ease both;
+}
+.stage-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.onair {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.stage-name {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-size: clamp(20px, 3vw, 30px);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-right: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.stage-acts {
+  display: flex;
+  gap: 8px;
+}
+.stage-acts .ghost {
+  text-decoration: none;
+}
+.stopbtn {
+  background: var(--ember);
+  border-color: var(--ember);
+  color: #1a0c05;
+  font-weight: 700;
+}
+.stage-screen {
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--ember-deep);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+}
+.stage-screen video,
+.stage-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.stage-blank {
+  padding: 32px;
+  font-size: 22px;
+  color: var(--muted);
+  text-align: center;
+}
+.stage-caption {
+  margin: 0 auto;
+  width: min(980px, 100%);
+  max-height: 4.6em;
+  overflow: hidden;
+  text-align: center;
+  font-size: clamp(18px, 2.4vw, 28px);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--cream);
+  min-height: 3em;
+}

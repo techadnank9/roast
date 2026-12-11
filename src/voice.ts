@@ -5,6 +5,7 @@ export type VoiceSession = { stop: () => void; pause: () => void; resume: () => 
 export async function startVoice(
   token: string,
   onState: (state: "live" | "ended" | "error") => void,
+  onCaption: (delta: string) => void = () => {},
 ): Promise<VoiceSession> {
   const pc = new RTCPeerConnection();
   const audio = new Audio();
@@ -24,12 +25,13 @@ export async function startVoice(
   };
 
   let stopped = false;
-  // The roast is one take: hang up when the voice finishes, or after 60s at most.
-  const hardStop = setTimeout(() => stop(), 60000);
+  // The roast is one take: hang up when the voice finishes, or after 100s at most.
+  const hardStop = setTimeout(() => stop(), 100000);
   events.onmessage = (e) => {
     try {
-      const type = JSON.parse(e.data).type;
-      if (type === "output_audio_buffer.stopped") stop();
+      const msg = JSON.parse(e.data);
+      if (msg.type === "response.output_audio_transcript.delta" && typeof msg.delta === "string") onCaption(msg.delta);
+      if (msg.type === "output_audio_buffer.stopped") stop();
     } catch {
       // ignore non-JSON frames
     }

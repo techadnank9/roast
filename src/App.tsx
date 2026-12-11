@@ -65,9 +65,10 @@ export default function App() {
   const channelRef = useRef<RealtimeChannel | null>(null);
   const arenaRef = useRef<HTMLDivElement | null>(null);
   const flyId = useRef(0);
-  const [air, setAir] = useState<{ id: string; name: string; state: "connecting" | "live" | "error" } | null>(null);
+  const [air, setAir] = useState<{ id: string; name: string; state: "connecting" | "live" | "done" | "error" } | null>(null);
   const voiceRef = useRef<VoiceSession | null>(null);
   const [paused, setPaused] = useState(false);
+  const [caption, setCaption] = useState("");
 
   const togglePause = () => {
     setPaused((p) => {
@@ -95,18 +96,24 @@ export default function App() {
     window.speechSynthesis?.cancel();
     const name = fight.project_name ?? "this idea";
     setPaused(false);
+    setCaption("");
     setAir({ id: fight.id, name, state: "connecting" });
     try {
       const token = await getVoiceToken(fight.id);
-      voiceRef.current = await startVoice(token, (state) => {
-        if (state === "live") setAir((a) => (a && a.id === fight.id ? { ...a, state: "live" } : a));
-        if (state === "ended") setAir((a) => (a && a.id === fight.id ? null : a));
-      });
+      voiceRef.current = await startVoice(
+        token,
+        (state) => {
+          if (state === "live") setAir((a) => (a && a.id === fight.id ? { ...a, state: "live" } : a));
+          // Keep the stage open when the voice finishes so the room can read the last line.
+          if (state === "ended") setAir((a) => (a && a.id === fight.id ? { ...a, state: "done" } : a));
+        },
+        (delta) => setCaption((c) => c + delta),
+      );
     } catch {
       // Fall back to reading the written roast so a click always makes noise.
       speak(`${name}. ${fight.roast}`);
+      setCaption(fight.roast);
       setAir({ id: fight.id, name, state: "error" });
-      setTimeout(() => setAir((a) => (a && a.id === fight.id && a.state === "error" ? null : a)), 6000);
     }
   };
 
@@ -412,22 +419,15 @@ export default function App() {
       </section>
 
       {air && (
-        <div className="airbar" role="status">
-          <i className="dot red" />
-          <span>
-            {air.state === "connecting" && <>Connecting the roaster to <b>{air.name}</b>…</>}
-            {air.state === "live" && <>ON AIR: roasting <b>{air.name}</b></>}
-            {air.state === "error" && <>Live voice dropped, reading the roast of <b>{air.name}</b> instead.</>}
-          </span>
-          {air.state !== "connecting" && (
-            <button type="button" className="ghost small" onClick={togglePause}>
-              {paused ? "Resume" : "Pause"}
-            </button>
-          )}
-          <button type="button" className="ghost small stop" onClick={stopAir}>
-            Stop
-          </button>
-        </div>
+        <Stage
+          fight={fights.find((f) => f.id === air.id) ?? null}
+          name={air.name}
+          state={air.state}
+          caption={caption}
+          paused={paused}
+          onPause={togglePause}
+          onClose={stopAir}
+        />
       )}
 
       <footer className="foot">Built in 90 minutes at Supabase Builder Day SF. Roasts are jokes about ideas, never people.</footer>
@@ -577,5 +577,95 @@ function Arena({
         </div>
       )}
     </section>
+  );
+}
+
+function Stage({
+  fight,
+  name,
+  state,
+  caption,
+  paused,
+  onPause,
+  onClose,
+}: {
+  fight: Fight | null;
+  name: string;
+  state: "connecting" | "live" | "done" | "error";
+  caption: string;
+  paused: boolean;
+  onPause: () => void;
+  onClose: () => void;
+}) {
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const capRef = useRef<HTMLParagraphElement | null>(null);
+
+  useEffect(() => {
+    const v = videoRef.current;
+    if (!v) return;
+    if (paused) v.pause();
+    else v.play().catch(() => {});
+  }, [paused]);
+
+  useEffect(() => {
+    capRef.current?.scrollTo({ top: capRef.current.scrollHeight });
+  }, [caption]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
+
+  return (
+    <div className="stage" role="dialog" aria-modal="true" aria-label={`Roasting ${name}`}>
+      <header className="stage-top">
+        <span className="onair">
+          <i className={`dot red${state === "live" && !paused ? "" : " off"}`} />
+          {state === "connecting" && "Reading the app…"}
+          {state === "live" && (paused ? "Paused" : "On air")}
+          {state === "done" && "Roast over"}
+          {state === "error" && "Reading the written roast"}
+        </span>
+        <strong className="stage-name">{name}</strong>
+        <div className="stage-acts">
+          {fight?.project_url && (
+            <a className="ghost" href={fight.project_url} target="_blank" rel="noreferrer">
+              Open app ↗
+            </a>
+          )}
+          {(state === "live" || state === "error") && (
+            <button type="button" className="ghost" onClick={onPause}>
+              {paused ? "Resume" : "Pause"}
+            </button>
+          )}
+          <button type="button" className="ghost stopbtn" onClick={onClose}>
+            {state === "done" ? "Close" : "Stop"}
+          </button>
+        </div>
+      </header>
+
+      <div className="stage-screen">
+        {fight?.clip_url ? (
+          <video
+            ref={videoRef}
+            src={fight.clip_url}
+            poster={fight.image_url ?? undefined}
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
+        ) : fight?.image_url ? (
+          <img src={fight.image_url} alt={`Screenshot of ${name}`} />
+        ) : (
+          <div className="stage-blank">{fight?.pitch}</div>
+        )}
+      </div>
+
+      <p className="stage-caption" ref={capRef} aria-live="polite">
+        {caption || (state === "connecting" ? "The roaster is opening the app and reading every word of it…" : "")}
+      </p>
+    </div>
   );
 }

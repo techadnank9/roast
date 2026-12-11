@@ -21,6 +21,7 @@ export type Fight = {
   votes: number;
   image_url: string | null;
   icon_url: string | null;
+  clip_url: string | null;
 };
 
 export async function callRoast(body: Record<string, unknown>): Promise<Fight> {
