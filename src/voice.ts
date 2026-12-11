@@ -25,6 +25,7 @@ export async function startVoice(
   };
 
   let stopped = false;
+  let watching = false;
   // The roast is one take: hang up when the voice finishes, or after 100s at most.
   const hardStop = setTimeout(() => stop(), 100000);
   events.onmessage = (e) => {
@@ -32,6 +33,26 @@ export async function startVoice(
       const msg = JSON.parse(e.data);
       if (msg.type === "response.output_audio_transcript.delta" && typeof msg.delta === "string") onCaption(msg.delta);
       if (msg.type === "output_audio_buffer.stopped") stop();
+      // The model finishes writing before the voice finishes speaking, so once the
+      // response is done, hang up when audio packets stop arriving.
+      if (msg.type === "response.done" && !watching) {
+        watching = true;
+        let last = -1;
+        let quiet = 0;
+        const poll = setInterval(async () => {
+          if (stopped) return clearInterval(poll);
+          let packets = 0;
+          (await pc.getStats()).forEach((r) => {
+            if (r.type === "inbound-rtp") packets = r.packetsReceived ?? 0;
+          });
+          quiet = packets === last ? quiet + 1 : 0;
+          last = packets;
+          if (quiet >= 3) {
+            clearInterval(poll);
+            stop();
+          }
+        }, 700);
+      }
     } catch {
       // ignore non-JSON frames
     }
