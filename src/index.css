@@ -567,3 +567,58 @@ a.name:hover {
     opacity: 0;
   }
 }
+
+/* ---------- live voice roast ---------- */
+.votes {
+  flex: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ember);
+  font-variant-numeric: tabular-nums;
+}
+.roastlive {
+  background: var(--ember);
+  color: #1a0c05;
+  font-weight: 700;
+  height: 44px;
+  border-radius: 10px;
+}
+.card.onair {
+  border-color: var(--ember);
+  box-shadow: 0 0 0 1px var(--ember), 0 0 32px rgba(255, 90, 31, 0.35);
+}
+.card.onair .roastlive {
+  background: var(--cream);
+}
+.airbar {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(680px, calc(100vw - 24px));
+  padding: 12px 14px 12px 18px;
+  border-radius: 16px;
+  border: 1px solid var(--ember);
+  background: #24130b;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  animation: rise 240ms var(--ease-out) both;
+}
+.airbar span {
+  flex: 1;
+  min-width: 0;
+}
+.dot.red {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  background: var(--tomato);
+}
+@media (hover: hover) and (pointer: fine) {
+  .roastlive:hover {
+    background: #ff7340;
+  }
+}

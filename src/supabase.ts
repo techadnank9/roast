@@ -18,6 +18,7 @@ export type Fight = {
   verdict_reason: string | null;
   fire: number;
   tomato: number;
+  votes: number;
 };
 
 export async function callRoast(body: Record<string, unknown>): Promise<Fight> {
@@ -35,4 +36,11 @@ export async function callRoast(body: Record<string, unknown>): Promise<Fight> {
   }
   if (data?.error) throw new Error(data.error);
   return data.fight as Fight;
+}
+
+export async function getVoiceToken(id: string): Promise<string> {
+  if (!supabase) throw new Error("Supabase is not configured.");
+  const { data, error } = await supabase.functions.invoke("roast", { body: { action: "voice", id } });
+  if (error || !data?.token) throw new Error("Voice roaster is offline. Try again.");
+  return data.token as string;
 }

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { RealtimeChannel } from "@supabase/supabase-js";
-import { callRoast, supabase, type Fight } from "./supabase";
+import { callRoast, getVoiceToken, supabase, type Fight } from "./supabase";
+import { startVoice, type VoiceSession } from "./voice";
 
 const COMEBACK_SECONDS = 20;
 const PROMPTS = [
@@ -64,6 +65,35 @@ export default function App() {
   const channelRef = useRef<RealtimeChannel | null>(null);
   const arenaRef = useRef<HTMLDivElement | null>(null);
   const flyId = useRef(0);
+  const [air, setAir] = useState<{ id: string; name: string; state: "connecting" | "live" | "error" } | null>(null);
+  const voiceRef = useRef<VoiceSession | null>(null);
+
+  const stopAir = useCallback(() => {
+    voiceRef.current?.stop();
+    voiceRef.current = null;
+    setAir(null);
+  }, []);
+
+  // Click a project: the AI starts roasting it out loud.
+  const roastLive = async (fight: Fight) => {
+    voiceRef.current?.stop();
+    voiceRef.current = null;
+    window.speechSynthesis?.cancel();
+    const name = fight.project_name ?? "this idea";
+    setAir({ id: fight.id, name, state: "connecting" });
+    try {
+      const token = await getVoiceToken(fight.id);
+      voiceRef.current = await startVoice(token, (state) => {
+        if (state === "live") setAir((a) => (a && a.id === fight.id ? { ...a, state: "live" } : a));
+        if (state === "ended") setAir((a) => (a && a.id === fight.id ? null : a));
+      });
+    } catch {
+      // Fall back to reading the written roast so a click always makes noise.
+      speak(`${name}. ${fight.roast}`);
+      setAir({ id: fight.id, name, state: "error" });
+      setTimeout(() => setAir((a) => (a && a.id === fight.id && a.state === "error" ? null : a)), 6000);
+    }
+  };
 
   const upsert = useCallback((fight: Fight) => {
     setFights((prev) => {
@@ -90,7 +120,7 @@ export default function App() {
     (async () => {
       const [live, seed] = await Promise.all([
         db.from("fights").select("*").eq("source", "live").order("created_at", { ascending: false }).limit(80),
-        db.from("fights").select("*").eq("source", "seed").order("fire", { ascending: false }).limit(400),
+        db.from("fights").select("*").eq("source", "seed").order("votes", { ascending: false }).limit(400),
       ]);
       if (cancelled) return;
       setFights([...(live.data ?? []), ...(seed.data ?? [])] as Fight[]);
@@ -164,7 +194,7 @@ export default function App() {
   const projects = fights.filter((f) => f.source === "seed");
   const list = useMemo(() => {
     let rows: Fight[];
-    if (tab === "all") rows = [...live, ...projects];
+    if (tab === "all") rows = [...projects, ...live];
     else if (tab === "live") rows = live;
     else if (tab === "projects") rows = projects;
     else rows = fights.filter((f) => f.verdict === tab);
@@ -203,7 +233,8 @@ export default function App() {
           <em>Get roasted.</em> Roast back.
         </h1>
         <p className="sub">
-          The AI burns your idea out loud. You get one comeback. A judge rules, then the whole room throws 🔥 or 🍅.
+          Tap any Builder Day project and the AI roasts it out loud, live. Or pitch your own idea and try to survive
+          the judge.
         </p>
         <form className="pitch" onSubmit={submitPitch}>
           <label className="sr" htmlFor="pitch">
@@ -264,9 +295,9 @@ export default function App() {
           <div className="tabs" role="tablist">
             {(
               [
-                ["all", "Everything"],
-                ["live", "Live duels"],
+                ["all", "Top voted"],
                 ["projects", "Builder Day projects"],
+                ["live", "Live duels"],
                 ["survived", "Survivors"],
                 ["destroyed", "Destroyed"],
               ] as [Tab, string][]
@@ -293,7 +324,7 @@ export default function App() {
 
         <div className="grid">
           {list.map((f, i) => (
-            <article key={f.id} className="card" style={{ animationDelay: `${Math.min(i, 10) * 40}ms` }}>
+            <article key={f.id} className={`card${air?.id === f.id ? " onair" : ""}`} style={{ animationDelay: `${Math.min(i, 10) * 40}ms` }}>
               <header>
                 {f.project_name ? (
                   <a href={f.project_url ?? "#"} target="_blank" rel="noreferrer" className="name">
@@ -303,10 +334,14 @@ export default function App() {
                   <span className="name">Anonymous builder</span>
                 )}
                 {f.verdict && <span className={`stamp ${f.verdict}`}>{f.verdict}</span>}
+                {f.source === "seed" && <span className="votes">▲ {f.votes}</span>}
               </header>
               <p className="pitchline">“{f.pitch}”</p>
               <p className="roastline">{f.roast}</p>
               {f.comeback && <p className="comebackline">↩ {f.comeback}</p>}
+              <button type="button" className="roastlive" onClick={() => (air?.id === f.id ? stopAir() : roastLive(f))}>
+                {air?.id === f.id ? (air.state === "connecting" ? "Warming up the mic…" : "■ Stop the roast") : "🎙 Roast it live"}
+              </button>
               <footer>
                 <button type="button" className="react" onClick={() => react(f, "fire")} aria-label="AI won, throw fire">
                   🔥 <span>{f.fire}</span>
@@ -324,6 +359,20 @@ export default function App() {
           ))}
         </div>
       </section>
+
+      {air && (
+        <div className="airbar" role="status">
+          <i className="dot red" />
+          <span>
+            {air.state === "connecting" && <>Connecting the roaster to <b>{air.name}</b>…</>}
+            {air.state === "live" && <>ON AIR: roasting <b>{air.name}</b></>}
+            {air.state === "error" && <>Live voice dropped, reading the roast of <b>{air.name}</b> instead.</>}
+          </span>
+          <button type="button" className="ghost small" onClick={stopAir}>
+            Stop
+          </button>
+        </div>
+      )}
 
       <footer className="foot">Built in 90 minutes at Supabase Builder Day SF. Roasts are jokes about ideas, never people.</footer>
     </div>
