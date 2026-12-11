@@ -1,122 +1,474 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { RealtimeChannel } from "@supabase/supabase-js";
+import { callRoast, supabase, type Fight } from "./supabase";
 
-function App() {
-  const [count, setCount] = useState(0)
+const COMEBACK_SECONDS = 20;
+const PROMPTS = [
+  "Uber, but for borrowing your neighbor's ladder",
+  "An AI that attends standup for me",
+  "A todo app, but this time it's different",
+  "Tinder for co-founders who hate each other",
+  "Blockchain for my grandma's recipes",
+];
 
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+type Tab = "live" | "projects" | "survived" | "destroyed";
+type Flying = { id: number; emoji: string; left: number };
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+function speak(text: string) {
+  try {
+    if (!("speechSynthesis" in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.rate = 1.05;
+    u.pitch = 0.9;
+    window.speechSynthesis.speak(u);
+  } catch {
+    // voice is a bonus, never a blocker
+  }
 }
 
-export default App
+function useTypewriter(text: string, active: boolean) {
+  const [shown, setShown] = useState("");
+  useEffect(() => {
+    if (!active) {
+      setShown(text);
+      return;
+    }
+    setShown("");
+    const words = text.split(" ");
+    let i = 0;
+    const timer = setInterval(() => {
+      i += 1;
+      setShown(words.slice(0, i).join(" "));
+      if (i >= words.length) clearInterval(timer);
+    }, 70);
+    return () => clearInterval(timer);
+  }, [text, active]);
+  return { shown, done: shown.length >= text.length };
+}
+
+export default function App() {
+  const [fights, setFights] = useState<Fight[]>([]);
+  const [loaded, setLoaded] = useState(false);
+  const [tab, setTab] = useState<Tab>("live");
+  const [query, setQuery] = useState("");
+  const [pitch, setPitch] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [duelId, setDuelId] = useState<string | null>(null);
+  const [duelFresh, setDuelFresh] = useState(false);
+  const [voice, setVoice] = useState(true);
+  const [online, setOnline] = useState(1);
+  const [flying, setFlying] = useState<Flying[]>([]);
+  const [promptIndex, setPromptIndex] = useState(0);
+  const channelRef = useRef<RealtimeChannel | null>(null);
+  const arenaRef = useRef<HTMLDivElement | null>(null);
+  const flyId = useRef(0);
+
+  const upsert = useCallback((fight: Fight) => {
+    setFights((prev) => {
+      const without = prev.filter((f) => f.id !== fight.id);
+      const exists = without.length !== prev.length;
+      return exists ? prev.map((f) => (f.id === fight.id ? fight : f)) : [fight, ...prev];
+    });
+  }, []);
+
+  const launch = useCallback((emoji: string) => {
+    const id = ++flyId.current;
+    setFlying((prev) => [...prev.slice(-24), { id, emoji, left: 8 + Math.random() * 84 }]);
+    setTimeout(() => setFlying((prev) => prev.filter((f) => f.id !== id)), 1600);
+  }, []);
+
+  // Load the Pit, then listen for every new fight, verdict and thrown emoji.
+  useEffect(() => {
+    const db = supabase;
+    if (!db) {
+      setLoaded(true);
+      return;
+    }
+    let cancelled = false;
+    (async () => {
+      const [live, seed] = await Promise.all([
+        db.from("fights").select("*").eq("source", "live").order("created_at", { ascending: false }).limit(80),
+        db.from("fights").select("*").eq("source", "seed").order("fire", { ascending: false }).limit(400),
+      ]);
+      if (cancelled) return;
+      setFights([...(live.data ?? []), ...(seed.data ?? [])] as Fight[]);
+      setLoaded(true);
+    })();
+
+    const me = Math.random().toString(36).slice(2);
+    const channel = db
+      .channel("pit", { config: { presence: { key: me } } })
+      .on("postgres_changes", { event: "*", schema: "public", table: "fights" }, (payload) => {
+        if (payload.new && "id" in payload.new) upsert(payload.new as Fight);
+      })
+      .on("broadcast", { event: "throw" }, ({ payload }) => launch(payload.emoji))
+      .on("presence", { event: "sync" }, () => {
+        setOnline(Math.max(1, Object.keys(channel.presenceState()).length));
+      })
+      .subscribe(async (status) => {
+        if (status === "SUBSCRIBED") await channel.track({ at: Date.now() });
+      });
+    channelRef.current = channel;
+    return () => {
+      cancelled = true;
+      db.removeChannel(channel);
+    };
+  }, [upsert, launch]);
+
+  useEffect(() => {
+    const t = setInterval(() => setPromptIndex((i) => (i + 1) % PROMPTS.length), 2800);
+    return () => clearInterval(t);
+  }, []);
+
+  const duel = useMemo(() => fights.find((f) => f.id === duelId) ?? null, [fights, duelId]);
+
+  const openDuel = (id: string, fresh: boolean) => {
+    setDuelId(id);
+    setDuelFresh(fresh);
+    requestAnimationFrame(() => arenaRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  };
+
+  const submitPitch = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (busy) return;
+    const text = pitch.trim();
+    if (text.length < 4) {
+      setError("Give me something to work with.");
+      return;
+    }
+    setBusy(true);
+    setError("");
+    try {
+      const fight = await callRoast({ action: "roast", pitch: text });
+      upsert(fight);
+      setPitch("");
+      openDuel(fight.id, true);
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const react = async (fight: Fight, kind: "fire" | "tomato") => {
+    const emoji = kind === "fire" ? "🔥" : "🍅";
+    launch(emoji);
+    upsert({ ...fight, [kind]: fight[kind] + 1 });
+    channelRef.current?.send({ type: "broadcast", event: "throw", payload: { emoji } });
+    await supabase?.rpc("react", { fight_id: fight.id, kind });
+  };
+
+  const live = fights.filter((f) => f.source === "live");
+  const projects = fights.filter((f) => f.source === "seed");
+  const list = useMemo(() => {
+    let rows: Fight[];
+    if (tab === "live") rows = live;
+    else if (tab === "projects") rows = projects;
+    else rows = fights.filter((f) => f.verdict === tab);
+    const q = query.trim().toLowerCase();
+    if (q) rows = rows.filter((f) => `${f.project_name ?? ""} ${f.pitch}`.toLowerCase().includes(q));
+    return rows.slice(0, 90);
+  }, [fights, tab, query, live, projects]);
+
+  const survived = fights.filter((f) => f.verdict === "survived").length;
+  const destroyed = fights.filter((f) => f.verdict === "destroyed").length;
+
+  return (
+    <div className="page">
+      <div className="flyzone" aria-hidden="true">
+        {flying.map((f) => (
+          <span key={f.id} className="fly" style={{ left: `${f.left}%` }}>
+            {f.emoji}
+          </span>
+        ))}
+      </div>
+
+      <header className="top">
+        <span className="brand">ROAST ME BACK</span>
+        <span className="live">
+          <i className="dot" /> {online} in the pit
+        </span>
+        <button className="ghost" type="button" onClick={() => setVoice((v) => !v)} aria-pressed={voice}>
+          {voice ? "🔊 Voice on" : "🔇 Voice off"}
+        </button>
+      </header>
+
+      <section className="hero">
+        <h1>
+          Pitch your idea.
+          <br />
+          <em>Get roasted.</em> Roast back.
+        </h1>
+        <p className="sub">
+          The AI burns your idea out loud. You get one comeback. A judge rules, then the whole room throws 🔥 or 🍅.
+        </p>
+        <form className="pitch" onSubmit={submitPitch}>
+          <label className="sr" htmlFor="pitch">
+            Your idea
+          </label>
+          <input
+            id="pitch"
+            value={pitch}
+            onChange={(e) => setPitch(e.target.value)}
+            placeholder={PROMPTS[promptIndex]}
+            maxLength={280}
+            autoComplete="off"
+            disabled={busy}
+          />
+          <button className="primary" type="submit" disabled={busy}>
+            {busy ? "Sharpening…" : "Roast me"}
+          </button>
+        </form>
+        {error && (
+          <p className="error" role="alert">
+            {error}
+          </p>
+        )}
+        {!supabase && <p className="error">Supabase is not connected yet.</p>}
+        <ul className="stats">
+          <li>
+            <b>{live.length}</b> live duels
+          </li>
+          <li>
+            <b>{projects.length}</b> Builder Day projects roasted
+          </li>
+          <li>
+            <b>{survived}</b> survived
+          </li>
+          <li>
+            <b>{destroyed}</b> destroyed
+          </li>
+        </ul>
+      </section>
+
+      <div ref={arenaRef}>
+        {duel && (
+          <Arena
+            key={duel.id}
+            fight={duel}
+            fresh={duelFresh}
+            voice={voice}
+            onUpdate={upsert}
+            onReact={react}
+            onClose={() => setDuelId(null)}
+          />
+        )}
+      </div>
+
+      <section className="pit">
+        <div className="pit-head">
+          <h2>The Pit</h2>
+          <div className="tabs" role="tablist">
+            {(
+              [
+                ["live", "Live duels"],
+                ["projects", "Builder Day projects"],
+                ["survived", "Survivors"],
+                ["destroyed", "Destroyed"],
+              ] as [Tab, string][]
+            ).map(([id, label]) => (
+              <button key={id} role="tab" aria-selected={tab === id} className="tab" type="button" onClick={() => setTab(id)}>
+                {label}
+              </button>
+            ))}
+          </div>
+          <input
+            className="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Find your project…"
+            aria-label="Search the Pit"
+          />
+        </div>
+
+        {loaded && list.length === 0 && (
+          <p className="empty">
+            {tab === "live" ? "No duels yet. Be the first one in the Pit." : "Nothing here yet."}
+          </p>
+        )}
+
+        <div className="grid">
+          {list.map((f, i) => (
+            <article key={f.id} className="card" style={{ animationDelay: `${Math.min(i, 10) * 40}ms` }}>
+              <header>
+                {f.project_name ? (
+                  <a href={f.project_url ?? "#"} target="_blank" rel="noreferrer" className="name">
+                    {f.project_name} ↗
+                  </a>
+                ) : (
+                  <span className="name">Anonymous builder</span>
+                )}
+                {f.verdict && <span className={`stamp ${f.verdict}`}>{f.verdict}</span>}
+              </header>
+              <p className="pitchline">“{f.pitch}”</p>
+              <p className="roastline">{f.roast}</p>
+              {f.comeback && <p className="comebackline">↩ {f.comeback}</p>}
+              <footer>
+                <button type="button" className="react" onClick={() => react(f, "fire")} aria-label="AI won, throw fire">
+                  🔥 <span>{f.fire}</span>
+                </button>
+                <button type="button" className="react" onClick={() => react(f, "tomato")} aria-label="Human won, throw tomato">
+                  🍅 <span>{f.tomato}</span>
+                </button>
+                {!f.comeback && (
+                  <button type="button" className="ghost small" onClick={() => openDuel(f.id, false)}>
+                    Clap back
+                  </button>
+                )}
+              </footer>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <footer className="foot">Built in 90 minutes at Supabase Builder Day SF. Roasts are jokes about ideas, never people.</footer>
+    </div>
+  );
+}
+
+function Arena({
+  fight,
+  fresh,
+  voice,
+  onUpdate,
+  onReact,
+  onClose,
+}: {
+  fight: Fight;
+  fresh: boolean;
+  voice: boolean;
+  onUpdate: (f: Fight) => void;
+  onReact: (f: Fight, kind: "fire" | "tomato") => void;
+  onClose: () => void;
+}) {
+  const { shown, done } = useTypewriter(fight.roast, fresh);
+  const [comeback, setComeback] = useState("");
+  const [left, setLeft] = useState(COMEBACK_SECONDS);
+  const [judging, setJudging] = useState(false);
+  const [error, setError] = useState("");
+  const sent = useRef(false);
+  const inputRef = useRef<HTMLInputElement | null>(null);
+  const timed = fresh && !fight.comeback;
+
+  useEffect(() => {
+    if (voice) speak(fight.roast);
+    return () => window.speechSynthesis?.cancel();
+    // speak once per fight
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fight.id]);
+
+  const send = useCallback(
+    async (text: string) => {
+      if (sent.current) return;
+      sent.current = true;
+      setJudging(true);
+      setError("");
+      try {
+        const updated = await callRoast({ action: "clapback", id: fight.id, comeback: text });
+        onUpdate(updated);
+        if (voice && updated.verdict) speak(`${updated.verdict}. ${updated.verdict_reason ?? ""}`);
+      } catch (err) {
+        sent.current = false;
+        setError((err as Error).message);
+      } finally {
+        setJudging(false);
+      }
+    },
+    [fight.id, onUpdate, voice],
+  );
+
+  useEffect(() => {
+    if (done && !fight.comeback) inputRef.current?.focus();
+  }, [done, fight.comeback]);
+
+  useEffect(() => {
+    if (!timed || !done || fight.comeback || judging) return;
+    if (left <= 0) {
+      send(comeback.trim() || "(stunned silence)");
+      return;
+    }
+    const t = setTimeout(() => setLeft((s) => s - 1), 1000);
+    return () => clearTimeout(t);
+  }, [timed, done, left, fight.comeback, judging, comeback, send]);
+
+  return (
+    <section className="arena" aria-live="polite">
+      <button className="close" type="button" onClick={onClose} aria-label="Close duel">
+        ✕
+      </button>
+      <div className="bubble you">
+        <span className="who">YOU</span>
+        <p>{fight.project_name ? `${fight.project_name}: ${fight.pitch}` : fight.pitch}</p>
+      </div>
+      <div className="bubble ai">
+        <span className="who">THE ROASTER</span>
+        <p>
+          {shown}
+          {!done && <span className="caret" />}
+        </p>
+      </div>
+
+      {fight.comeback && (
+        <div className="bubble you back">
+          <span className="who">COMEBACK</span>
+          <p>{fight.comeback}</p>
+        </div>
+      )}
+
+      {!fight.comeback && done && (
+        <form
+          className="comeback"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (comeback.trim().length >= 2) send(comeback.trim());
+          }}
+        >
+          {timed && (
+            <div className="timer" aria-hidden="true">
+              <i style={{ transform: `scaleX(${left / COMEBACK_SECONDS})` }} />
+            </div>
+          )}
+          <label className="sr" htmlFor="comeback">
+            Your comeback
+          </label>
+          <input
+            id="comeback"
+            ref={inputRef}
+            value={comeback}
+            onChange={(e) => setComeback(e.target.value)}
+            placeholder={timed ? `One comeback. ${left}s. Make it count.` : "Defend this idea. One shot."}
+            maxLength={200}
+            autoComplete="off"
+            disabled={judging}
+          />
+          <button className="primary" type="submit" disabled={judging}>
+            {judging ? "Judge is thinking…" : "Clap back"}
+          </button>
+        </form>
+      )}
+      {error && (
+        <p className="error" role="alert">
+          {error}
+        </p>
+      )}
+
+      {fight.verdict && (
+        <div className={`verdict ${fight.verdict}`}>
+          <strong>{fight.verdict}</strong>
+          <p>{fight.verdict_reason}</p>
+          <div className="verdict-acts">
+            <span>Agree with the judge?</span>
+            <button type="button" className="react" onClick={() => onReact(fight, "fire")}>
+              🔥 AI won <span>{fight.fire}</span>
+            </button>
+            <button type="button" className="react" onClick={() => onReact(fight, "tomato")}>
+              🍅 Human won <span>{fight.tomato}</span>
+            </button>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
