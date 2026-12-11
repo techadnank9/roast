@@ -11,7 +11,7 @@ const PROMPTS = [
   "Blockchain for my grandma's recipes",
 ];
 
-type Tab = "live" | "projects" | "survived" | "destroyed";
+type Tab = "all" | "live" | "projects" | "survived" | "destroyed";
 type Flying = { id: number; emoji: string; left: number };
 
 function speak(text: string) {
@@ -50,7 +50,7 @@ function useTypewriter(text: string, active: boolean) {
 export default function App() {
   const [fights, setFights] = useState<Fight[]>([]);
   const [loaded, setLoaded] = useState(false);
-  const [tab, setTab] = useState<Tab>("live");
+  const [tab, setTab] = useState<Tab>("all");
   const [query, setQuery] = useState("");
   const [pitch, setPitch] = useState("");
   const [busy, setBusy] = useState(false);
@@ -94,8 +94,6 @@ export default function App() {
       ]);
       if (cancelled) return;
       setFights([...(live.data ?? []), ...(seed.data ?? [])] as Fight[]);
-      // Never open on an empty wall: show the roasted projects until duels exist.
-      if ((live.data ?? []).length === 0) setTab("projects");
       setLoaded(true);
     })();
 
@@ -166,7 +164,8 @@ export default function App() {
   const projects = fights.filter((f) => f.source === "seed");
   const list = useMemo(() => {
     let rows: Fight[];
-    if (tab === "live") rows = live;
+    if (tab === "all") rows = [...live, ...projects];
+    else if (tab === "live") rows = live;
     else if (tab === "projects") rows = projects;
     else rows = fights.filter((f) => f.verdict === tab);
     const q = query.trim().toLowerCase();
@@ -265,6 +264,7 @@ export default function App() {
           <div className="tabs" role="tablist">
             {(
               [
+                ["all", "Everything"],
                 ["live", "Live duels"],
                 ["projects", "Builder Day projects"],
                 ["survived", "Survivors"],
