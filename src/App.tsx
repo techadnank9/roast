@@ -385,25 +385,13 @@ export default function App() {
               <p className="roastline">{f.roast}</p>
               {f.comeback && <p className="comebackline">↩ {f.comeback}</p>}
               <button type="button" className="roastlive" onClick={() => (air?.id === f.id ? stopAir() : roastLive(f))}>
-                {air?.id === f.id ? (
-                  air.state === "connecting" ? (
-                    "Warming up…"
-                  ) : (
-                    <>
-                      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-                        <rect x="3" y="3" width="10" height="10" rx="2" fill="currentColor" />
-                      </svg>
-                      Stop the roast
-                    </>
-                  )
-                ) : (
-                  <>
-                    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-                      <path d="M4 2.500v11a.8.8 0 0 0 1.200.7l9-5.500a.8.8 0 0 0 0-1.400l-9-5.500A.8.8 0 0 0 4 2.500z" fill="currentColor" />
-                    </svg>
-                    Roast it live
-                  </>
-                )}
+                <span className={`wave${air?.id === f.id && air.state === "live" && !paused ? " playing" : ""}`} aria-hidden="true">
+                  <i />
+                  <i />
+                  <i />
+                  <i />
+                </span>
+                {air?.id === f.id ? (air.state === "connecting" ? "Warming up…" : "Stop the roast") : "Roast it live"}
               </button>
               <footer>
                 <button type="button" className="react" onClick={() => react(f, "fire")} aria-label="AI won, throw fire">
