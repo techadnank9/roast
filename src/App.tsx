@@ -69,6 +69,9 @@ export default function App() {
   const voiceRef = useRef<VoiceSession | null>(null);
   const [paused, setPaused] = useState(false);
   const [caption, setCaption] = useState("");
+  const [muted, setMuted] = useState(false);
+  const [autoIn, setAutoIn] = useState<number | null>(null);
+  const autoDone = useRef(false);
 
   const togglePause = () => {
     setPaused((p) => {
@@ -97,6 +100,9 @@ export default function App() {
     const name = fight.project_name ?? "this idea";
     setPaused(false);
     setCaption("");
+    setMuted(false);
+    autoDone.current = true;
+    setAutoIn(null);
     setAir({ id: fight.id, name, state: "connecting" });
     try {
       const token = await getVoiceToken(fight.id);
@@ -108,6 +114,7 @@ export default function App() {
           if (state === "ended") setAir((a) => (a && a.id === fight.id ? { ...a, state: "done" } : a));
         },
         (delta) => setCaption((c) => c + delta),
+        () => setMuted(true),
       );
     } catch {
       // Fall back to reading the written roast so a click always makes noise.
@@ -211,6 +218,33 @@ export default function App() {
     channelRef.current?.send({ type: "broadcast", event: "throw", payload: { emoji } });
     await supabase?.rpc("react", { fight_id: fight.id, kind });
   };
+
+  // Five seconds after the wall loads, start roasting the top project on its own.
+  // Any click or key press first means the visitor is driving, so stand down.
+  const topId = fights.find((f) => f.source === "seed")?.id ?? null;
+  useEffect(() => {
+    if (!topId || autoDone.current) return;
+    setAutoIn(5);
+    const tick = setInterval(() => setAutoIn((n) => (n === null ? null : n - 1)), 1000);
+    const cancel = () => {
+      autoDone.current = true;
+      setAutoIn(null);
+    };
+    window.addEventListener("pointerdown", cancel, { once: true });
+    window.addEventListener("keydown", cancel, { once: true });
+    return () => {
+      clearInterval(tick);
+      window.removeEventListener("pointerdown", cancel);
+      window.removeEventListener("keydown", cancel);
+    };
+  }, [topId]);
+  useEffect(() => {
+    if (autoIn !== 0 || autoDone.current) return;
+    const top = fights.find((f) => f.id === topId);
+    if (top) roastLive(top);
+    // roastLive is recreated each render; firing once on the countdown is intended
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoIn]);
 
   const live = fights.filter((f) => f.source === "live");
   const projects = fights.filter((f) => f.source === "seed");
@@ -398,7 +432,13 @@ export default function App() {
                   <i />
                   <i />
                 </span>
-                {air?.id === f.id ? (air.state === "connecting" ? "Warming up…" : "Stop the roast") : "Roast it live"}
+                {air?.id === f.id
+                  ? air.state === "connecting"
+                    ? "Warming up…"
+                    : "Stop the roast"
+                  : f.id === topId && autoIn !== null && autoIn > 0
+                    ? `Roasting in ${autoIn}…`
+                    : "Roast it live"}
               </button>
               <footer>
                 <button type="button" className="react" onClick={() => react(f, "fire")} aria-label="AI won, throw fire">
@@ -427,6 +467,11 @@ export default function App() {
           paused={paused}
           onPause={togglePause}
           onClose={stopAir}
+          muted={muted}
+          onUnmute={() => {
+            voiceRef.current?.resume();
+            setMuted(false);
+          }}
         />
       )}
 
@@ -587,6 +632,8 @@ function Stage({
   caption,
   paused,
   onPause,
+  muted,
+  onUnmute,
   onClose,
 }: {
   fight: Fight | null;
@@ -595,6 +642,8 @@ function Stage({
   caption: string;
   paused: boolean;
   onPause: () => void;
+  muted: boolean;
+  onUnmute: () => void;
   onClose: () => void;
 }) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -675,6 +724,12 @@ function Stage({
           <div className="stage-blank">{fight?.pitch}</div>
         )}
       </div>
+
+      {muted && state === "live" && (
+        <button type="button" className="unmute" onClick={onUnmute}>
+          Tap for sound
+        </button>
+      )}
 
       <div className="stage-ctl">
         <i className={`dot red${state === "live" && !paused ? "" : " off"}`} aria-hidden="true" />

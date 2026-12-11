@@ -982,3 +982,22 @@ a.name:hover {
   color: var(--ember);
   padding: 0;
 }
+
+/* ---------- auto-roast: sound needs one tap when the browser mutes it ---------- */
+.unmute {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 56px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: var(--ember);
+  color: #1a0c05;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+}
+.unmute:active {
+  transform: translate(-50%, -50%) scale(0.97);
+}

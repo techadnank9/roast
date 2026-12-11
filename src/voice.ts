@@ -6,13 +6,15 @@ export async function startVoice(
   token: string,
   onState: (state: "live" | "ended" | "error") => void,
   onCaption: (delta: string) => void = () => {},
+  onBlocked: () => void = () => {},
 ): Promise<VoiceSession> {
   const pc = new RTCPeerConnection();
   const audio = new Audio();
   audio.autoplay = true;
   pc.ontrack = (e) => {
     audio.srcObject = e.streams[0];
-    audio.play().catch(() => {});
+    // Browsers mute audio that starts without a click; tell the UI so it can offer a tap.
+    audio.play().catch(() => onBlocked());
   };
 
   // Listen only: the AI roasts, nobody needs to grant a microphone.
