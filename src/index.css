@@ -655,3 +655,25 @@ a.name:hover {
     transform: scale(1.04);
   }
 }
+
+/* ---------- drawn icons, no emoji in the chrome ---------- */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.roastlive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+.top .ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dot.off {
+  background: #6b574a;
+  animation: none;
+}

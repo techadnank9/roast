@@ -232,12 +232,20 @@ export default function App() {
       </div>
 
       <header className="top">
-        <span className="brand">ROAST ME BACK</span>
+        <span className="brand">
+          <svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M33 5c2 10.500 14 16 14 29.500a15 15 0 0 1-30 0c0-5.300 2-9.400 5.100-12.700.6 4.300 2.800 7 5.500 7.700C26.500 24 28.400 12.500 33 5z"
+            />
+          </svg>
+          ROAST ME BACK
+        </span>
         <span className="live">
           <i className="dot" /> {online} in the pit
         </span>
         <button className="ghost" type="button" onClick={() => setVoice((v) => !v)} aria-pressed={voice}>
-          {voice ? "🔊 Voice on" : "🔇 Voice off"}
+          <i className={`dot ${voice ? "" : "off"}`} /> {voice ? "Voice on" : "Voice off"}
         </button>
       </header>
 
@@ -377,7 +385,25 @@ export default function App() {
               <p className="roastline">{f.roast}</p>
               {f.comeback && <p className="comebackline">↩ {f.comeback}</p>}
               <button type="button" className="roastlive" onClick={() => (air?.id === f.id ? stopAir() : roastLive(f))}>
-                {air?.id === f.id ? (air.state === "connecting" ? "Warming up the mic…" : "■ Stop the roast") : "🎙 Roast it live"}
+                {air?.id === f.id ? (
+                  air.state === "connecting" ? (
+                    "Warming up…"
+                  ) : (
+                    <>
+                      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                        <rect x="3" y="3" width="10" height="10" rx="2" fill="currentColor" />
+                      </svg>
+                      Stop the roast
+                    </>
+                  )
+                ) : (
+                  <>
+                    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                      <path d="M4 2.500v11a.8.8 0 0 0 1.200.7l9-5.500a.8.8 0 0 0 0-1.400l-9-5.500A.8.8 0 0 0 4 2.500z" fill="currentColor" />
+                    </svg>
+                    Roast it live
+                  </>
+                )}
               </button>
               <footer>
                 <button type="button" className="react" onClick={() => react(f, "fire")} aria-label="AI won, throw fire">
@@ -407,11 +433,11 @@ export default function App() {
           </span>
           {air.state !== "connecting" && (
             <button type="button" className="ghost small" onClick={togglePause}>
-              {paused ? "▶ Resume" : "❚❚ Pause"}
+              {paused ? "Resume" : "Pause"}
             </button>
           )}
           <button type="button" className="ghost small stop" onClick={stopAir}>
-            ■ Stop
+            Stop
           </button>
         </div>
       )}
