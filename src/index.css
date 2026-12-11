@@ -948,3 +948,37 @@ a.name:hover {
     rgba(8, 4, 2, 0.97) 82%
   );
 }
+
+/* ---------- stage v3: small caption card, no black band ---------- */
+.stage-screen::after {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, transparent 14%);
+}
+.stage-lines {
+  padding: 0 16px clamp(18px, 4vh, 40px);
+  justify-items: center;
+}
+.line.now {
+  max-width: min(760px, 100%);
+  padding: 12px 20px 13px;
+  border-radius: 16px;
+  background: rgba(18, 11, 8, 0.9);
+  border: 1px solid rgba(255, 90, 31, 0.55);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(12px);
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: clamp(17px, 1.9vw, 24px);
+  line-height: 1.35;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: center;
+  text-shadow: none;
+}
+.line.now:empty {
+  display: none;
+}
+.line mark {
+  background: none;
+  color: var(--ember);
+  padding: 0;
+}

@@ -599,23 +599,30 @@ function Stage({
 }) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
-  // The recorded walkthrough is a few seconds long. Stretch it across the whole
-  // roast so it moves down the app one screen at a time, then rests on the end.
-  const pace = () => {
-    const v = videoRef.current;
-    if (!v || !v.duration) return;
-    v.playbackRate = Math.max(0.07, Math.min(1, v.duration / 36));
-  };
-
+  // Step through the recorded walkthrough: scroll to a screen, stop while it gets
+  // roasted, then scroll to the next one when the roaster moves to its next beat.
+  const [beat, setBeat] = useState(0);
   useEffect(() => {
     const v = videoRef.current;
-    if (!v) return;
-    if (paused || state === "connecting") v.pause();
-    else {
-      pace();
-      v.play().catch(() => {});
+    if (!v || !v.duration || paused || state === "connecting") {
+      v?.pause();
+      return;
     }
-  }, [paused, state]);
+    const target = Math.min(v.duration - 0.05, (beat / 4) * v.duration);
+    if (v.currentTime >= target) {
+      v.pause();
+      return;
+    }
+    v.playbackRate = 0.6;
+    v.play().catch(() => {});
+    const watch = setInterval(() => {
+      if (v.currentTime >= target) {
+        v.pause();
+        clearInterval(watch);
+      }
+    }, 60);
+    return () => clearInterval(watch);
+  }, [beat, paused, state]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -634,10 +641,22 @@ function Stage({
   const clean = caption.replace(/^\s*(alright[,.!]?\s*)?(the\s+)?project on stage:?[^.?!\n]*[.?!]?\s*/i, "");
   const words = clean.split(/\s+/).filter(Boolean);
   const shown = state === "live" ? words.slice(0, Math.floor(ticks * 0.29) + 1) : words;
+  // The roaster speaks in beats (paragraphs). Which beat is being spoken right now?
+  const beatNow = (() => {
+    let count = 0;
+    const paras = clean.split(/\n\s*\n/).filter((p) => p.trim());
+    for (let i = 0; i < paras.length; i++) {
+      count += paras[i].split(/\s+/).filter(Boolean).length;
+      if (shown.length <= count) return i;
+    }
+    return Math.max(0, paras.length - 1);
+  })();
+  useEffect(() => {
+    setBeat((b) => Math.max(b, Math.min(4, beatNow)));
+  }, [beatNow]);
   // Show only the line being spoken, with the one before it fading out above.
   const sentences = shown.join(" ").match(/[^.?!]+[.?!]+["”’]?|[^.?!]+$/g) ?? [];
   const current = (sentences.at(-1) ?? "").trim();
-  const previous = (sentences.at(-2) ?? "").trim();
   const paint = (text: string) =>
     text.split(/(“[^”]*”?|"[^"]*"?)/g).map((part, i) =>
       /^[“"]/.test(part) ? (
@@ -655,7 +674,6 @@ function Stage({
             ref={videoRef}
             src={fight.clip_url}
             poster={fight.image_url ?? undefined}
-            onLoadedMetadata={pace}
             muted
             playsInline
           />
@@ -683,11 +701,6 @@ function Stage({
           <p className="line now dim">Reading every word of it…</p>
         ) : (
           <>
-            {previous && (
-              <p className="line was" key={`p${sentences.length}`}>
-                {paint(previous)}
-              </p>
-            )}
             <p className="line now" key={`c${sentences.length}`}>
               {paint(current)}
             </p>
