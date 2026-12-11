@@ -1001,3 +1001,91 @@ a.name:hover {
 .unmute:active {
   transform: translate(-50%, -50%) scale(0.97);
 }
+
+/* ---------- stage v4: app on the left, full transcript on the side ---------- */
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(300px, 30vw, 420px);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 0;
+  background: #0c0705;
+}
+.stage-screen {
+  position: relative;
+  inset: auto;
+  min-height: 0;
+}
+.stage-screen::after {
+  display: none;
+}
+.stage-side {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-height: 0;
+  border-left: 1px solid var(--line);
+  background: var(--panel);
+}
+.stage-side header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.stage-ctl {
+  position: static;
+}
+.stage-ctl button {
+  height: 34px;
+  background: #2a1a12;
+  border-color: var(--line);
+  backdrop-filter: none;
+}
+.log {
+  list-style: none;
+  margin: 0;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  scrollbar-width: thin;
+}
+.said {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 8px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: rgba(247, 234, 216, 0.55);
+  transition: color 240ms ease;
+  animation: line-in 260ms var(--ease-out) both;
+}
+.said.now {
+  color: var(--cream);
+  font-weight: 500;
+  font-size: 18px;
+}
+.said.dim {
+  display: block;
+}
+.emo {
+  font-size: 18px;
+  line-height: 1.4;
+}
+.said mark {
+  background: none;
+  color: var(--ember);
+  padding: 0;
+}
+@media (max-width: 760px) {
+  .stage {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) 42vh;
+  }
+  .stage-side {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}

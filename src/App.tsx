@@ -695,9 +695,26 @@ function Stage({
   useEffect(() => {
     setBeat((b) => Math.max(b, Math.min(4, beatNow)));
   }, [beatNow]);
-  // Show only the line being spoken, with the one before it fading out above.
-  const sentences = shown.join(" ").match(/[^.?!]+[.?!]+["”’]?|[^.?!]+$/g) ?? [];
-  const current = (sentences.at(-1) ?? "").trim();
+  // Full transcript, one line per sentence, each tagged with an emoji that fits what it says.
+  const sentences = (shown.join(" ").match(/[^.?!]+[.?!]+["”’]?|[^.?!]+$/g) ?? []).map((t) => t.trim()).filter(Boolean);
+  const emojiFor = (text: string, i: number) => {
+    const t = text.toLowerCase();
+    const rules: [RegExp, string][] = [
+      [/dead|die|kill|grave|funeral|bury|rip\b|corpse/, "💀"],
+      [/money|market|price|invest|pay|revenue|profit|billion|dollar|fund/, "💸"],
+      [/button|click|tap|press/, "👆"],
+      [/design|font|color|colour|layout|ugly|pixel|ui\b|ux\b/, "🎨"],
+      [/headline|copy|title|word|text|says|slogan|tagline/, "📝"],
+      [/ai\b|robot|agent|model|gpt|llm/, "🤖"],
+      [/loading|bug|error|crash|broken|breaks|fail/, "🧯"],
+      [/game|play|score|level/, "🕹️"],
+      [/nobody|no one|zero|empty|lonely|alone/, "🦗"],
+      [/clown|joke|circus|laugh/, "🤡"],
+      [/congrat|bold|brave|genius|innovation|revolution/, "👏"],
+    ];
+    for (const [re, e] of rules) if (re.test(t)) return e;
+    return ["🔥", "😬", "🫠", "🌶️", "🪦"][i % 5];
+  };
   const paint = (text: string) =>
     text.split(/(“[^”]*”?|"[^"]*"?)/g).map((part, i) =>
       /^[“"]/.test(part) ? (
@@ -707,53 +724,57 @@ function Stage({
       ),
     );
 
+  const logRef = useRef<HTMLOListElement | null>(null);
+  useEffect(() => {
+    logRef.current?.scrollTo({ top: logRef.current.scrollHeight, behavior: "smooth" });
+  }, [sentences.length]);
+
   return (
     <div className="stage" role="dialog" aria-modal="true" aria-label={`Roasting ${name}`}>
       <div className="stage-screen">
         {fight?.clip_url ? (
-          <video
-            ref={videoRef}
-            src={fight.clip_url}
-            poster={fight.image_url ?? undefined}
-            muted
-            playsInline
-          />
+          <video ref={videoRef} src={fight.clip_url} poster={fight.image_url ?? undefined} muted playsInline />
         ) : fight?.image_url ? (
           <img src={fight.image_url} alt={`Screenshot of ${name}`} />
         ) : (
           <div className="stage-blank">{fight?.pitch}</div>
         )}
-      </div>
-
-      {muted && state === "live" && (
-        <button type="button" className="unmute" onClick={onUnmute}>
-          Tap for sound
-        </button>
-      )}
-
-      <div className="stage-ctl">
-        <i className={`dot red${state === "live" && !paused ? "" : " off"}`} aria-hidden="true" />
-        {(state === "live" || state === "error") && (
-          <button type="button" onClick={onPause}>
-            {paused ? "Resume" : "Pause"}
+        {muted && state === "live" && (
+          <button type="button" className="unmute" onClick={onUnmute}>
+            Tap for sound
           </button>
         )}
-        <button type="button" onClick={onClose}>
-          {state === "done" ? "Close" : "Stop"}
-        </button>
       </div>
 
-      <div className="stage-lines" aria-live="polite">
-        {state === "connecting" ? (
-          <p className="line now dim">Reading every word of it…</p>
-        ) : (
-          <>
-            <p className="line now" key={`c${sentences.length}`}>
-              {paint(current)}
-            </p>
-          </>
-        )}
-      </div>
+      <aside className="stage-side">
+        <header>
+          <span className="onair">
+            <i className={`dot red${state === "live" && !paused ? "" : " off"}`} aria-hidden="true" />
+            {state === "connecting" ? "Reading the app" : state === "done" ? "Roast over" : paused ? "Paused" : "Live roast"}
+          </span>
+          <div className="stage-ctl">
+            {(state === "live" || state === "error") && (
+              <button type="button" onClick={onPause}>
+                {paused ? "Resume" : "Pause"}
+              </button>
+            )}
+            <button type="button" onClick={onClose}>
+              {state === "done" ? "Close" : "Stop"}
+            </button>
+          </div>
+        </header>
+        <ol className="log" ref={logRef} aria-live="polite">
+          {state === "connecting" && <li className="said dim">👀 Reading every word of it…</li>}
+          {sentences.map((text, i) => (
+            <li key={i} className={`said${i === sentences.length - 1 && state === "live" ? " now" : ""}`}>
+              <span className="emo" aria-hidden="true">
+                {emojiFor(text, i)}
+              </span>
+              <span>{paint(text)}</span>
+            </li>
+          ))}
+        </ol>
+      </aside>
     </div>
   );
 }
