@@ -94,6 +94,8 @@ export default function App() {
       ]);
       if (cancelled) return;
       setFights([...(live.data ?? []), ...(seed.data ?? [])] as Fight[]);
+      // Never open on an empty wall: show the roasted projects until duels exist.
+      if ((live.data ?? []).length === 0) setTab("projects");
       setLoaded(true);
     })();
 
