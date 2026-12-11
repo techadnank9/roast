@@ -1089,3 +1089,52 @@ a.name:hover {
     border-top: 1px solid var(--line);
   }
 }
+
+/* ---------- stage playlist: prev / next ---------- */
+.stage-side {
+  grid-template-rows: auto auto minmax(0, 1fr);
+}
+.stage-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.stage-nav button {
+  flex: none;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: #2a1a12;
+  border: 1px solid var(--line);
+  color: var(--cream);
+  font-size: 14px;
+  font-weight: 500;
+}
+.stage-pos {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  display: grid;
+}
+.stage-pos b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 14px;
+}
+.stage-pos small {
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.nextup {
+  order: 99;
+}
+@media (hover: hover) and (pointer: fine) {
+  .stage-nav button:hover,
+  .stage-ctl button:hover {
+    border-color: var(--ember);
+  }
+}

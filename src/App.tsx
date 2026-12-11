@@ -248,6 +248,31 @@ export default function App() {
 
   const live = fights.filter((f) => f.source === "live");
   const projects = fights.filter((f) => f.source === "seed");
+
+  // The stage is a playlist: step to the next or previous project by votes.
+  const autoPlays = useRef(0);
+  const step = (dir: 1 | -1) => {
+    if (!air || projects.length === 0) return;
+    const i = projects.findIndex((f) => f.id === air.id);
+    const next = projects[(i + dir + projects.length) % projects.length];
+    if (next) roastLive(next);
+  };
+  // When a roast ends, roll on to the next project by itself. Capped so a tab left
+  // open does not keep paying for voice sessions all night.
+  useEffect(() => {
+    if (!air || (air.state !== "done" && air.state !== "error")) return;
+    if (autoPlays.current >= 12) return;
+    const t = setTimeout(
+      () => {
+        autoPlays.current += 1;
+        step(1);
+      },
+      air.state === "done" ? 2500 : 11000,
+    );
+    return () => clearTimeout(t);
+    // step is recreated each render; re-arming on state change is what we want
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [air?.id, air?.state]);
   const list = useMemo(() => {
     let rows: Fight[];
     if (tab === "all") rows = [...projects, ...live];
@@ -460,6 +485,7 @@ export default function App() {
 
       {air && (
         <Stage
+          key={air.id}
           fight={fights.find((f) => f.id === air.id) ?? null}
           name={air.name}
           state={air.state}
@@ -467,6 +493,15 @@ export default function App() {
           paused={paused}
           onPause={togglePause}
           onClose={stopAir}
+          onPrev={() => {
+            autoPlays.current = 0;
+            step(-1);
+          }}
+          onNext={() => {
+            autoPlays.current = 0;
+            step(1);
+          }}
+          position={`${projects.findIndex((f) => f.id === air.id) + 1} / ${projects.length}`}
           muted={muted}
           onUnmute={() => {
             voiceRef.current?.resume();
@@ -634,6 +669,9 @@ function Stage({
   onPause,
   muted,
   onUnmute,
+  onPrev,
+  onNext,
+  position,
   onClose,
 }: {
   fight: Fight | null;
@@ -644,6 +682,9 @@ function Stage({
   onPause: () => void;
   muted: boolean;
   onUnmute: () => void;
+  onPrev: () => void;
+  onNext: () => void;
+  position: string;
   onClose: () => void;
 }) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -674,10 +715,15 @@ function Stage({
   }, [beat, paused, state]);
 
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "ArrowRight") onNext();
+      if (e.key === "ArrowLeft") onPrev();
+    };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+    // handlers are recreated each render; rebinding every render keeps them current
+  });
 
   // Captions arrive faster than the voice speaks them, so reveal words at speaking pace.
   const [ticks, setTicks] = useState(0);
@@ -778,7 +824,20 @@ function Stage({
             </button>
           </div>
         </header>
+        <nav className="stage-nav" aria-label="Projects">
+          <button type="button" onClick={onPrev} aria-label="Previous project">
+            ← Prev
+          </button>
+          <span className="stage-pos">
+            <b>{name}</b>
+            <small>{position} by votes</small>
+          </span>
+          <button type="button" onClick={onNext} aria-label="Next project">
+            Next →
+          </button>
+        </nav>
         <ol className="log" ref={logRef} aria-live="polite">
+          {state === "done" && <li className="said dim nextup">⏭️ Next project in a moment…</li>}
           {state === "connecting" && <li className="said dim">👀 Reading every word of it…</li>}
           {sentences.map((text, i) => (
             <li key={i} className={`said${i === sentences.length - 1 && state === "live" ? " now" : ""}`}>
