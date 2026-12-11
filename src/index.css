@@ -831,3 +831,108 @@ a.name:hover {
   color: var(--cream);
   min-height: 3em;
 }
+
+/* ---------- stage v2: app full-bleed, only the roast line on top ---------- */
+.stage {
+  display: block;
+  padding: 0;
+  background: #000;
+}
+.stage-screen {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  border-radius: 0;
+}
+.stage-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, transparent 18%, transparent 45%, rgba(8, 4, 2, 0.92) 100%);
+  pointer-events: none;
+}
+.stage-ctl {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.stage-ctl button {
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: rgba(18, 11, 8, 0.72);
+  border: 1px solid rgba(247, 234, 216, 0.22);
+  color: var(--cream);
+  font-size: 14px;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+}
+.stage-ctl .dot {
+  margin-right: 4px;
+}
+.stage-lines {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0 clamp(16px, 6vw, 96px) clamp(28px, 6vh, 64px);
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+.line {
+  margin: 0;
+  max-width: 22ch;
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.line.now {
+  max-width: 26ch;
+  font-size: clamp(34px, 6.2vw, 88px);
+  color: var(--cream);
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.7);
+  animation: line-in 260ms var(--ease-out) both;
+}
+.line.was {
+  max-width: 60ch;
+  font-family: "DM Sans", sans-serif;
+  text-transform: none;
+  font-size: clamp(14px, 1.5vw, 18px);
+  font-weight: 500;
+  line-height: 1.4;
+  color: rgba(247, 234, 216, 0.55);
+}
+.line.dim {
+  color: rgba(247, 234, 216, 0.6);
+}
+.line mark {
+  background: var(--ember);
+  color: #1a0c05;
+  padding: 0 0.14em;
+  border-radius: 6px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.line.was mark {
+  background: none;
+  color: var(--ember);
+  padding: 0;
+}
+@keyframes line-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .line.now {
+    animation: fade 200ms ease both;
+  }
+}

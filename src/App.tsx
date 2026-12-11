@@ -598,7 +598,6 @@ function Stage({
   onClose: () => void;
 }) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const capRef = useRef<HTMLParagraphElement | null>(null);
 
   // The recorded walkthrough is a few seconds long. Stretch it across the whole
   // roast so it moves down the app one screen at a time, then rests on the end.
@@ -619,43 +618,37 @@ function Stage({
   }, [paused, state]);
 
   useEffect(() => {
-    capRef.current?.scrollTo({ top: capRef.current.scrollHeight });
-  }, [caption]);
-
-  useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
 
+  // Captions arrive faster than the voice speaks them, so reveal words at speaking pace.
+  const [ticks, setTicks] = useState(0);
+  useEffect(() => {
+    if (state !== "live" || paused) return;
+    const t = setInterval(() => setTicks((n) => n + 1), 100);
+    return () => clearInterval(t);
+  }, [state, paused]);
+
+  const clean = caption.replace(/^\s*(alright[,.!]?\s*)?(the\s+)?project on stage:?[^.?!\n]*[.?!]?\s*/i, "");
+  const words = clean.split(/\s+/).filter(Boolean);
+  const shown = state === "live" ? words.slice(0, Math.floor(ticks * 0.29) + 1) : words;
+  // Show only the line being spoken, with the one before it fading out above.
+  const sentences = shown.join(" ").match(/[^.?!]+[.?!]+["”’]?|[^.?!]+$/g) ?? [];
+  const current = (sentences.at(-1) ?? "").trim();
+  const previous = (sentences.at(-2) ?? "").trim();
+  const paint = (text: string) =>
+    text.split(/(“[^”]*”?|"[^"]*"?)/g).map((part, i) =>
+      /^[“"]/.test(part) ? (
+        <mark key={i}>{part}</mark>
+      ) : (
+        <span key={i}>{part}</span>
+      ),
+    );
+
   return (
     <div className="stage" role="dialog" aria-modal="true" aria-label={`Roasting ${name}`}>
-      <header className="stage-top">
-        <span className="onair">
-          <i className={`dot red${state === "live" && !paused ? "" : " off"}`} />
-          {state === "connecting" && "Reading the app…"}
-          {state === "live" && (paused ? "Paused" : "On air")}
-          {state === "done" && "Roast over"}
-          {state === "error" && "Reading the written roast"}
-        </span>
-        <strong className="stage-name">{name}</strong>
-        <div className="stage-acts">
-          {fight?.project_url && (
-            <a className="ghost" href={fight.project_url} target="_blank" rel="noreferrer">
-              Open app ↗
-            </a>
-          )}
-          {(state === "live" || state === "error") && (
-            <button type="button" className="ghost" onClick={onPause}>
-              {paused ? "Resume" : "Pause"}
-            </button>
-          )}
-          <button type="button" className="ghost stopbtn" onClick={onClose}>
-            {state === "done" ? "Close" : "Stop"}
-          </button>
-        </div>
-      </header>
-
       <div className="stage-screen">
         {fight?.clip_url ? (
           <video
@@ -673,9 +666,34 @@ function Stage({
         )}
       </div>
 
-      <p className="stage-caption" ref={capRef} aria-live="polite">
-        {caption || (state === "connecting" ? "The roaster is opening the app and reading every word of it…" : "")}
-      </p>
+      <div className="stage-ctl">
+        <i className={`dot red${state === "live" && !paused ? "" : " off"}`} aria-hidden="true" />
+        {(state === "live" || state === "error") && (
+          <button type="button" onClick={onPause}>
+            {paused ? "Resume" : "Pause"}
+          </button>
+        )}
+        <button type="button" onClick={onClose}>
+          {state === "done" ? "Close" : "Stop"}
+        </button>
+      </div>
+
+      <div className="stage-lines" aria-live="polite">
+        {state === "connecting" ? (
+          <p className="line now dim">Reading every word of it…</p>
+        ) : (
+          <>
+            {previous && (
+              <p className="line was" key={`p${sentences.length}`}>
+                {paint(previous)}
+              </p>
+            )}
+            <p className="line now" key={`c${sentences.length}`}>
+              {paint(current)}
+            </p>
+          </>
+        )}
+      </div>
     </div>
   );
 }
