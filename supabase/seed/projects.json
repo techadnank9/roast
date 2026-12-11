@@ -1,0 +1,4909 @@
+[
+ {
+  "slug": "confess-room",
+  "name": "Confess Room",
+  "pitch": "Anonymous one-line confessions from everyone in this room. The most relatable ones rise to the…",
+  "url": "https://confess-room.vercel.app",
+  "votes": 19
+ },
+ {
+  "slug": "flip-wall",
+  "name": "Flip Wall",
+  "pitch": "Snap the front and back of a paper card. Get a flippable link to share, and watch it land on the…",
+  "url": "https://flipwall.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "linkedout",
+  "name": "LinkedOut",
+  "pitch": "The professional network for the people in this room. Endorse your neighbors for absurd skills.",
+  "url": "https://linkedout-delta-nine.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "supaland",
+  "name": "SupaLand 🎡",
+  "pitch": "Every Builder Day project becomes a ride. Walk the park with everyone live, open your own ride,…",
+  "url": "https://supaland-seoul.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "select-from-room",
+  "name": "SELECT * FROM room",
+  "pitch": "이 방에 있는 휴대폰이 명단의 한 줄이 됩니다. 규칙 한 줄을 바꾸면 어떤 휴대폰은 켜지고 어떤 휴대폰은 꺼집니다.",
+  "url": "https://room-select-star.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "human-api",
+  "name": "HUMAN API",
+  "pitch": "Pick one thing you can give and one thing you need. HUMAN API finds three-person help loops: A…",
+  "url": "https://humanapi.pages.dev/",
+  "votes": 41
+ },
+ {
+  "slug": "dotbit",
+  "name": "DOTBIT",
+  "pitch": "",
+  "url": "https://dotbit-supabase.replit.app",
+  "votes": 16
+ },
+ {
+  "slug": "poboo",
+  "name": "PoBoo",
+  "pitch": "Type any place in history. You and someone anywhere on Earth will be standing in it together, in…",
+  "url": "https://poboo.vercel.app/",
+  "votes": 22
+ },
+ {
+  "slug": "picnic-defenders",
+  "name": "Picnic Defenders",
+  "pitch": "",
+  "url": "https://picnic-defenders.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "face-battle",
+  "name": "Face Battle",
+  "pitch": "1v1 facial expression battle. Copy the face, the crowd votes, AI judges.",
+  "url": "https://face.lukelab.app",
+  "votes": 33
+ },
+ {
+  "slug": "room-radar",
+  "name": "Room Radar",
+  "pitch": "Scan, say what you do and who you want to meet, and see the 3 people in this room you should talk…",
+  "url": "https://azizjonkasimov.github.io/room-radar/",
+  "votes": 4
+ },
+ {
+  "slug": "hanzi-road",
+  "name": "Hanzi Road 汉字之路",
+  "pitch": "Hanzi Road is a game for learning Chinese characters. Travel across China as an ancient warrior:…",
+  "url": "https://hanzi-road.kalashnikov252500.workers.dev/",
+  "votes": 20
+ },
+ {
+  "slug": "konglish-battle",
+  "name": "Konglish Battle",
+  "pitch": "",
+  "url": "https://konglishbattle.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "onebrain",
+  "name": "OneBrain",
+  "pitch": "Unified memory for all the AI tools you use.",
+  "url": "https://onebrain-gamma.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "cheer-q-board",
+  "name": "Cheer & Q Board 📣",
+  "pitch": "The room",
+  "url": "https://jm-git-163.github.io/builderday-seoul-cheerboard/",
+  "votes": 5
+ },
+ {
+  "slug": "wallflower",
+  "name": "Wallflower",
+  "pitch": "Host shows one QR. Attendees scan, drop a name and a link, and pop onto a live wall everyone can…",
+  "url": "https://johnjheejin.github.io/wallflower/",
+  "votes": 4
+ },
+ {
+  "slug": "psgram",
+  "name": "psgram",
+  "pitch": "psgram: post code puzzles, guess the output, and race in live contests.",
+  "url": "https://my-supabase-builder-day.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "menumate",
+  "name": "MenuMate",
+  "pitch": "Travel food buddy: photograph a menu in any language and MenuMate translates every dish and picks…",
+  "url": "https://menumate-gamma.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "friendzone",
+  "name": "Friendzone",
+  "pitch": "AI friends who text you first. They remember your day and check in before you do.",
+  "url": "https://friendzone.ai/",
+  "votes": 2
+ },
+ {
+  "slug": "k-drama-character-matcher",
+  "name": "K-Drama Character Matcher",
+  "pitch": "7 questions. One character. Live on the big screen.",
+  "url": "https://kdrama-matcher-seoul-nova.nodirabegim.chatgpt.site/",
+  "votes": 8
+ },
+ {
+  "slug": "supastocks",
+  "name": "SupaStocks",
+  "pitch": "A live play-money stock market where the room trades shares in each other",
+  "url": "https://supastocks.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "seoul-voxel",
+  "name": "Seoul Voxel",
+  "pitch": "Build a 3D voxel Seoul together in realtime, or ask AI to sculpt anything. Powered by Supabase…",
+  "url": "https://daclouds.github.io/seoul-voxel/",
+  "votes": 41
+ },
+ {
+  "slug": "who-dropped-prod",
+  "name": "Who Dropped Prod?",
+  "pitch": "",
+  "url": "https://who-dropped-prod.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "recallalarm",
+  "name": "RecallAlarm",
+  "pitch": "The alarm clock that won&#x27;t stop ringing until you pass a quiz on what you studied yesterday.…",
+  "url": "https://supabase-three-gamma.vercel.app",
+  "votes": 25
+ },
+ {
+  "slug": "pillow-stories",
+  "name": "Pillow Stories",
+  "pitch": "Turn a short recording into three bedtime stories in your voice.",
+  "url": "https://pillow-stories-seoul.pages.dev/",
+  "votes": 6
+ },
+ {
+  "slug": "roastbase",
+  "name": "Roastbase",
+  "pitch": "Paste your landing page. Get roasted. AI marketing teardown with a Roast Meter.",
+  "url": "https://roastbase.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "entry",
+  "name": "رافد",
+  "pitch": "رافد — اكتشف فرص التمويل والاحتضان والدعم التقني.",
+  "url": "https://rafid-big-one.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "redline",
+  "name": "REDLINE",
+  "pitch": "Live dispatch board for a fictional armed medical response service. Report an injury from your…",
+  "url": "https://bakhtiyor7.github.io/redline-dispatch/",
+  "votes": 14
+ },
+ {
+  "slug": "wren",
+  "name": "Wren",
+  "pitch": "Stay in your game. Ask about NPC locations and quest objectives out loud. Explore Northshire in…",
+  "url": "https://wren-quest-guide.vercel.app",
+  "votes": 8
+ },
+ {
+  "slug": "paragame",
+  "name": "ParaGame",
+  "pitch": "",
+  "url": "https://para-game.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "ticker",
+  "name": "Ticker",
+  "pitch": "Upload your stock portfolio, get your investor personality roasted, and swipe on people whose risk…",
+  "url": "https://ticker-pi-gules.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "entry-2",
+  "name": "بالحسانية",
+  "pitch": "",
+  "url": "https://hassanai-nine.vercel.app",
+  "votes": 9
+ },
+ {
+  "slug": "in-this-town",
+  "name": "In This Town",
+  "pitch": "Type one line and AI writes the script, codes every scene and voices it. A three.js engine plays…",
+  "url": "https://in-this-town-supabase.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "you-wanna-fight-happy-christmas",
+  "name": "You Wanna Fight? Happy Christmas",
+  "pitch": "The Builder Day Seoul room rebuilt in 3D, and it is snowing. Spawn, walk with arrow keys or the…",
+  "url": "https://chattchatt.github.io/builderday-seoul/",
+  "votes": 11
+ },
+ {
+  "slug": "reservation-war-the-table-is-gone-in-on",
+  "name": "Reservation War: the table is gone in on",
+  "pitch": "",
+  "url": "https://reservation-game.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "chaos-painter",
+  "name": "Chaos Painter",
+  "pitch": "One shared poster. Every change waits in line. Anyone can be shot down. It freezes every hour,…",
+  "url": "https://chaos-painter.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "supadopa",
+  "name": "supadopa",
+  "pitch": "Multimodal semantic memory vault powered 100% by Supabase pgvector + Postgres FTS hybrid search…",
+  "url": "https://supadopa-app.vercel.app/?board=mine#",
+  "votes": 1
+ },
+ {
+  "slug": "tune",
+  "name": "Tune",
+  "pitch": "30 seconds to make every AI answer your way.",
+  "url": "https://tune-nu.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "idea-twins",
+  "name": "Idea Twins",
+  "pitch": "Type one line about what you&#x27;re building tonight and instantly meet your idea twin: the…",
+  "url": "https://idea-twins.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "dolbom",
+  "name": "Dolbom",
+  "pitch": "One tap a day keeps seniors living alone connected to family and neighbors.",
+  "url": "https://useful-geometry-graham-kept.trycloudflare.com",
+  "votes": 2
+ },
+ {
+  "slug": "docdrop",
+  "name": "DocDrop",
+  "pitch": "Share passport, residence card and transcript copies through one-time links that expire and delete…",
+  "url": "https://2026-supabase-hackathon-l98g.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "walk-in-visit-an-artist-s-studio-from-y",
+  "name": "Walk In: visit an artist's studio from y",
+  "pitch": "A small print studio you can connect to Claude or any AI chat tool. Ask about the prints, their…",
+  "url": "https://walk-in-studio.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "openproblem",
+  "name": "OpenProblem",
+  "pitch": "Crowdfund AI agents to solve clearly stated open problems, and publish every finding so anyone can…",
+  "url": "https://gf5901.github.io/openproblem/",
+  "votes": 4
+ },
+ {
+  "slug": "mad-world",
+  "name": "MAD WORLD",
+  "pitch": "Enter one of five MAD WORLD servers, draw a private role, and shape the world together.",
+  "url": "https://mad-world-zihaf.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "orenji",
+  "name": "Orenji",
+  "pitch": "",
+  "url": "https://orenji-game.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "ai-slop-courtroom",
+  "name": "AI Slop Courtroom",
+  "pitch": "Submit a repository to AI Slop Courtroom for an AI slop verdict, a clear sentence, and practical…",
+  "url": "https://supabase-builder-day.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "roommi",
+  "name": "Roommi",
+  "pitch": "Find a home in Korea as a foreigner. Rent directly from landlords — translated chat, remote…",
+  "url": "https://roommi-one.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "marin-activation-explorer",
+  "name": "Marin Activation Explorer",
+  "pitch": "",
+  "url": "https://jalyn-homilabs.github.io/marin-activation-explorer/",
+  "votes": 1
+ },
+ {
+  "slug": "parsel-same-sentence-different-recipie",
+  "name": "Parsel: same sentence, different recipie",
+  "pitch": "",
+  "url": "https://parsel-black.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "bluff",
+  "name": "BLUFF",
+  "pitch": "The social deduction game where everyone knows the word… except one player.",
+  "url": "https://bluff-impostor-game.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "linkedin-future",
+  "name": "LinkedIn Future",
+  "pitch": "Paste your LinkedIn URL and see your absurd future career.",
+  "url": "https://rizzume-nine.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "holoslot",
+  "name": "HOLOSLOT",
+  "pitch": "Pull the lever, mint a holographic Christmas relic card, climb the live global leaderboard.",
+  "url": "https://hackathon-2026-olive.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "spare-chair-there-s-space-for-one-more",
+  "name": "Spare Chair • There’s space for one more",
+  "pitch": "See who’s open to chat at your event. Join a group or meet someone at a landmark with a matching…",
+  "url": "https://hanugun.github.io/spare-chair/",
+  "votes": 1
+ },
+ {
+  "slug": "gittwin",
+  "name": "GitTwin",
+  "pitch": "Spotify&#x27;s Audio Twin, but for developers, and you get to meet yours. GitTwin reads your…",
+  "url": "https://gittwin.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "entry-52",
+  "name": "Entry 52",
+  "pitch": "",
+  "url": "https://voice-bridge-avatar.replit.app/",
+  "votes": 2
+ },
+ {
+  "slug": "supaglow-the-whole-room-draws-one-light",
+  "name": "Supaglow: the whole room draws one light",
+  "pitch": "The whole room draws one 3D light sculpture by tilting their phones. Scan, tilt, glow.",
+  "url": "https://supaglow.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "retro-arcade",
+  "name": "RETRO ARCADE",
+  "pitch": "",
+  "url": "https://retro-arcade-delta.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "entry-3",
+  "name": "دوائي",
+  "pitch": "",
+  "url": "https://dawai-live.vercel.app",
+  "votes": 13
+ },
+ {
+  "slug": "oui-oui-baguette",
+  "name": "Oui Oui Baguette",
+  "pitch": "Oui Oui Baguette — Survive Paris. One baguette at a time. A pixel-art RPG to learn real-life French.",
+  "url": "https://kaleidoscopic-fairy-fc93de.netlify.app/",
+  "votes": 2
+ },
+ {
+  "slug": "seoul-build-live",
+  "name": "Seoul Build Live",
+  "pitch": "A live timeline of Supabase Builder Day Seoul. Post what you are building, watch commits roll in,…",
+  "url": "https://seoul-build-live.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "skill-relay",
+  "name": "Skill Relay",
+  "pitch": "Stuck? Pass it to someone who knows. A live board for Seoul Builder Day: post what you need, offer…",
+  "url": "https://skill-relay-wine.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "commitreceipt",
+  "name": "CommitReceipt",
+  "pitch": "Print your real GitHub commit history as a Korean convenience-store receipt.",
+  "url": "https://commit-receipt-five.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "semsql",
+  "name": "SemSQL",
+  "pitch": "Text-to-SQL for Postgres that documents your database first. Every query passes EXPLAIN, runs…",
+  "url": "https://speedy-cypress-ola7woz.tmp.now/",
+  "votes": 5
+ },
+ {
+  "slug": "barcode-hero",
+  "name": "Barcode Hero",
+  "pitch": "",
+  "url": "https://69-12-83-36.sslip.io/",
+  "votes": 0
+ },
+ {
+  "slug": "entry-4",
+  "name": "گراند نواكشوط",
+  "pitch": "يومك في نواكشوط، مغامرة بلا حدود.",
+  "url": "https://grand-nouakchott.vercel.app/",
+  "votes": 26
+ },
+ {
+  "slug": "entry-5",
+  "name": "تسجيل الدخول",
+  "pitch": "BUNYAN AI — المنصة الهندسية الذكية لحساب كميات مواد البناء وإدارة المشاريع في موريتانيا",
+  "url": "https://bunyan-ai.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "github",
+  "name": "GitHub",
+  "pitch": "소득공제도우미: 연봉별 연말정산 지출 가이드 iOS 앱 (Tuist + Clean Arch + Supabase) - 2sem/sodeuk-gongje-helper",
+  "url": "https://github.com/2sem/sodeuk-gongje-helper#readme",
+  "votes": 0
+ },
+ {
+  "slug": "goodturn",
+  "name": "GoodTurn",
+  "pitch": "",
+  "url": "https://nimble-xenon-738i8rm.tmp.now",
+  "votes": 0
+ },
+ {
+  "slug": "supabots",
+  "name": "SupaBots",
+  "pitch": "Name your lightning bot, meet your teammates and fix a real bug together.",
+  "url": "https://supabots.vercel.app/",
+  "votes": 22
+ },
+ {
+  "slug": "receipts-who-actually-beat-the-market",
+  "name": "Receipts: who actually beat the market?",
+  "pitch": "A live leaderboard of CEOs, investors and funds that copy US Congress trades, ranked by real…",
+  "url": "https://receipts-builder-day.vercel.app/",
+  "votes": 76
+ },
+ {
+  "slug": "supacity",
+  "name": "SupaCity",
+  "pitch": "Everyone in the room raises a 3D tower from one sentence. Likes add floors, live on Supabase…",
+  "url": "https://supacity.online",
+  "votes": 3
+ },
+ {
+  "slug": "one-of-us-is-an-ai",
+  "name": "One of Us Is an AI",
+  "pitch": "",
+  "url": "https://one-of-us-is-an-ai.vercel.app/",
+  "votes": 63
+ },
+ {
+  "slug": "the-hang-out-place",
+  "name": "The Hang Out Place",
+  "pitch": "An after-hours 3D arcade. Play Night Drive, Orbit Break and Stack Attack, chase high scores and…",
+  "url": "https://the-hang-out-place.vercel.app/",
+  "votes": 54
+ },
+ {
+  "slug": "ship-or-simp",
+  "name": "Ship or Simp 🇸🇬💘",
+  "pitch": "Stop guessing where you stand. Privacy-first conversational cadence analyzer built on Supabase to…",
+  "url": "https://ship-or-simp.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "kongsiplate",
+  "name": "KongsiPlate",
+  "pitch": "",
+  "url": "https://kongsiplate.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "spot-the-merlion",
+  "name": "Spot the Merlion",
+  "pitch": "Snap a photo, we cartoonize it and hide a Merlion somewhere inside. Can your friends spot it?",
+  "url": "https://spot-the-merlion.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "kpoplearn",
+  "name": "KPOPLearn",
+  "pitch": "",
+  "url": "https://kpoplearn-arirang.pages.dev",
+  "votes": 2
+ },
+ {
+  "slug": "reminiscence-engine",
+  "name": "Reminiscence Engine",
+  "pitch": "Explore nostalgic themes for seasonal campaigns.",
+  "url": "https://reminiscence-engine.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "kaki-get-unstuck-meet-your-twin",
+  "name": "Kaki: Get unstuck. Meet your twin.",
+  "pitch": "Kaki is a live help-and-networking board for hackathons. Post a one-line ask, a nearby builder…",
+  "url": "https://kaki-builder-day.vercel.app/about/",
+  "votes": 5
+ },
+ {
+  "slug": "hawker-wars",
+  "name": "HAWKER WARS",
+  "pitch": "Realtime room-wide tug-of-war: Chicken Rice vs Laksa. Built on Supabase Postgres + Realtime.",
+  "url": "https://mrigakshi-rc.github.io/hawker-wars/",
+  "votes": 6
+ },
+ {
+  "slug": "device-war",
+  "name": "Device War",
+  "pitch": "Apple vs Android. Join the Device War live and lead your faction through rivalry, cooperation, and…",
+  "url": "https://supabase-debaise-rawr.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "mindread",
+  "name": "Mindread",
+  "pitch": "One prompt. Four answers. Guess what the AI actually said. Join a Mindread game and put your…",
+  "url": "https://mindread-supabase-hackathon.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "aryaan-note",
+  "name": "Aryaan Note",
+  "pitch": "Aryaan Note is a compact voice recorder you can carry on your keychain. Speak an idea and sync it…",
+  "url": "https://aryaan-note.astral-crumb-5770.chatgpt.site/",
+  "votes": 60
+ },
+ {
+  "slug": "qwerty-of-the-dead",
+  "name": "QWERTY OF THE DEAD",
+  "pitch": "Retro 3D zombie typing arcade. Survive solo, duel 1v1, or scan the QR code to turn your phone into…",
+  "url": "https://qwerty-of-the-dead.vercel.app/",
+  "votes": 44
+ },
+ {
+  "slug": "meetgraph-who-did-you-miss-at-the-event",
+  "name": "MeetGraph: Who did you miss at the event",
+  "pitch": "Find attendees who share your interests and start the conversation you missed.",
+  "url": "https://meetgraph.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "spark-finder",
+  "name": "Spark Finder",
+  "pitch": "Explore a little world of big possibilities. Walk around a 3D globe and discover careers through…",
+  "url": "https://submission-supabase-jai.vercel.app/",
+  "votes": 60
+ },
+ {
+  "slug": "wild-rumble",
+  "name": "Wild Rumble",
+  "pitch": "Five adorable animal warriors. One arena. Pick your fighter, battle a rival, and climb a live…",
+  "url": "https://wild-rumble-builder-day.r-7r.chatgpt.site/",
+  "votes": 17
+ },
+ {
+  "slug": "vivaria",
+  "name": "Vivaria",
+  "pitch": "A living ecosystem where anything you type becomes a creature that hunts, breeds, or goes extinct…",
+  "url": "https://living-ecosystem-neon.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "kopi-kombat-sg-arcade",
+  "name": "KOPI KOMBAT: SG Arcade",
+  "pitch": "Real-time 3D 1-vs-1 online Street-Fighter-style Singapore arcade brawler powered by Three.js…",
+  "url": "https://spbuilderday-123.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "plusone",
+  "name": "PlusOne",
+  "pitch": "PlusOne is the phonebook for the 21st century. Remember the people you meet, organize…",
+  "url": "https://1-plus-one.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "team-feed",
+  "name": "Team Feed",
+  "pitch": "Team Feed: each person",
+  "url": "https://team-feed-site.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "fasterlah",
+  "name": "FasterLah!",
+  "pitch": "Pour kopi and teh at a Singapore kopitiam. Get each order right, keep your combo going, and race…",
+  "url": "https://fasterlah.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "proofloop-every-defect-accounted-for",
+  "name": "Proofloop • Every defect accounted for",
+  "pitch": "Photograph construction defects, report them in your own language, and follow each repair through…",
+  "url": "https://proofloop-builder-day.vercel.app/",
+  "votes": 19
+ },
+ {
+  "slug": "foliopals-swap-portfolio-reviews",
+  "name": "foliopals: swap portfolio reviews",
+  "pitch": "Whiteboard of portfolios for early-career builders. Give a sincere review and you unlock one. Swap…",
+  "url": "https://foliopals.shelby-kho.workers.dev/",
+  "votes": 3
+ },
+ {
+  "slug": "drop-the-bug",
+  "name": "Drop The Bug",
+  "pitch": "There is an evil bug in your database! Get him out of here!!",
+  "url": "https://arvinty.github.io/drop-the-bug/",
+  "votes": 10
+ },
+ {
+  "slug": "armchair-var",
+  "name": "ARMCHAIR VAR",
+  "pitch": "Step into Stockley Park. Draw red for offside or blue for onside on iconic Premier League &…",
+  "url": "https://armchair-var.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "moral-twin",
+  "name": "Moral Twin",
+  "pitch": "Meet your moral twin in this room.",
+  "url": "https://pull-the-lever-eight.vercel.app",
+  "votes": 16
+ },
+ {
+  "slug": "mahjong-kakis",
+  "name": "Mahjong Kakis",
+  "pitch": "Play live mahjong with friends on camera, clever bots and spoken Singlish roasts.",
+  "url": "https://mahjong-kakis.polishedpatio.chatgpt.site",
+  "votes": 2
+ },
+ {
+  "slug": "termsrank-nobody-reads-the-terms-we-ra",
+  "name": "TermsRank: Nobody reads the terms. We ra",
+  "pitch": "Paste a link to any terms or privacy policy. AI answers eight questions with exact quotes. Then it…",
+  "url": "https://termsrank.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "match-made-in-hawker",
+  "name": "Match Made in Hawker 💘☕",
+  "pitch": "Kahoot-style phone game for the whole room. Answer 10 this-or-that questions, score with the…",
+  "url": "https://read-the-room-teal-three.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "hackervally",
+  "name": "HackerVally",
+  "pitch": "Interactive 2D pixel expo hall & permanent builder archive for Supabase Builder Day at Lorong AI @…",
+  "url": "https://hacker-vally.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "brickshift",
+  "name": "Brickshift",
+  "pitch": "Guide the SO-101 robot arm and place the orange brick in the bin.",
+  "url": "https://brickshift-playroom.onrender.com/",
+  "votes": 13
+ },
+ {
+  "slug": "quorum",
+  "name": "Quorum",
+  "pitch": "Realtime audience voting for live events. Your room scans a QR code, taps once, and the answer…",
+  "url": "https://6198fde9.quorum-site-5ph.pages.dev/",
+  "votes": 2
+ },
+ {
+  "slug": "agent-panic",
+  "name": "Agent Panic",
+  "pitch": "A robot made a mess of a bakery storefront. Walk the office, find the right evidence, and approve…",
+  "url": "https://agent-panic-builder-day.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "how-to-mahjong",
+  "name": "How to Mahjong",
+  "pitch": "Can hu or not? Ah Ma teaches you Singapore mahjong from zero, roasts you, and gives you a PhD.",
+  "url": "https://how-to-mahjong.vercel.app",
+  "votes": 9
+ },
+ {
+  "slug": "chill-lah-can-your-space-data-centre-su",
+  "name": "Chill Lah! Can your space data centre su",
+  "pitch": "Design a data centre in orbit that doesn",
+  "url": "https://chill-lah.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "agent-control-room",
+  "name": "agent control room",
+  "pitch": "",
+  "url": "https://sontungalt.github.io/agent-control-room-sg/",
+  "votes": 5
+ },
+ {
+  "slug": "eggonomics-a-week-of-protein-one-super",
+  "name": "Eggonomics: a week of protein, one super",
+  "pitch": "Set your protein goal and budget. Eggonomics plans your week from real Sheng Siong and FairPrice…",
+  "url": "https://eggonomics-sage.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "kayallion",
+  "name": "Kayallion",
+  "pitch": "Play seven rounds of Singapore trivia solo or with friends. Rarer answers take your lift further…",
+  "url": "https://sea-lion-kohl.vercel.app/?preview=sg",
+  "votes": 15
+ },
+ {
+  "slug": "tilt-lah",
+  "name": "Tilt Lah!",
+  "pitch": "Tilt your head, grab kopi and beat ERP Gantry in a 40-second race through Joo Chiat. Play as a…",
+  "url": "https://f1-street-gamma.vercel.app",
+  "votes": 8
+ },
+ {
+  "slug": "signaldesk",
+  "name": "SignalDesk",
+  "pitch": "Paste survey responses, interviews or reviews and get a summary, recurring themes and a…",
+  "url": "https://screenshot-to-interface-6010.lovable.app/workspace",
+  "votes": 0
+ },
+ {
+  "slug": "solvedit",
+  "name": "SolvedIt",
+  "pitch": "Practical answers from people who have been there.",
+  "url": "https://solvedit-gilt.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "ship-it-or-scrap-it",
+  "name": "Ship It or Scrap It",
+  "pitch": "Pitch a startup, get roasted by an AI VC, and let the live arena decide.",
+  "url": "https://ship-or-scrap.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "meow",
+  "name": "meow?",
+  "pitch": "Every tap adds a cat. Meow. Meow. Mewo. The new guy’s still learning.",
+  "url": "https://meow-meadow.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "the-room-vs-the-ai",
+  "name": "The Room vs The AI",
+  "pitch": "The whole room teams up on their phones to defeat a shape-shifting AI kaiju over Marina Bay.",
+  "url": "https://the-room-vs-ai.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "builder-day-wall",
+  "name": "Builder Day Wall",
+  "pitch": "Live wall for Supabase Builder Day Singapore — post your selfie + pitch, hype other builders.",
+  "url": "https://builder-day-wall.vercel.app/wall",
+  "votes": 0
+ },
+ {
+  "slug": "find-your-goth-audio-twin",
+  "name": "Find your goth audio twin",
+  "pitch": "Matched on music taste at the concert you",
+  "url": "https://concert-twinnnn.shanquanthia.workers.dev/",
+  "votes": 1
+ },
+ {
+  "slug": "run-somewhere",
+  "name": "Run Somewhere",
+  "pitch": "Run Seoul’s Jamsil Bridge on your own block. Fly over 13 marathon courses, then run them with GPS.",
+  "url": "https://papermelon.github.io/run-somewhere/",
+  "votes": 1
+ },
+ {
+  "slug": "doodle-rush",
+  "name": "Doodle Rush",
+  "pitch": "A new prompt every 5 minutes. 30 seconds to draw it. The whole room",
+  "url": "https://doodle-rush-lovat.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "room-ninja",
+  "name": "Room Ninja",
+  "pitch": "Snap any room. A tiny ninja moves in. Run, jump and wall-climb across your real furniture, with…",
+  "url": "https://13-229-76-100.sslip.io/",
+  "votes": 12
+ },
+ {
+  "slug": "care-circle",
+  "name": "Care Circle",
+  "pitch": "Keep family care documents, medication reminders and appointments together.",
+  "url": "https://care-circle-blond.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "second-pour",
+  "name": "Second Pour",
+  "pitch": "Remember what you liked. Know what to order next. Taste sake or wine, compare your notes with a…",
+  "url": "https://second-pour.ricardoseah.chatgpt.site",
+  "votes": 0
+ },
+ {
+  "slug": "promptshooter",
+  "name": "PromptShooter",
+  "pitch": "Test any AI agent in five messages. Score Bronze, Silver and Gold targets with quoted evidence.…",
+  "url": "https://promptshooter.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "constellation",
+  "name": "Constellation",
+  "pitch": "Add your name and three tags. See everyone in the room as a live constellation, connected by what…",
+  "url": "https://constellation-eight-woad.vercel.app/",
+  "votes": 25
+ },
+ {
+  "slug": "bagready",
+  "name": "BagReady",
+  "pitch": "Your bag pack list for your travels, so you never have to remember it next time. Snap a photo of…",
+  "url": "https://bag-ready.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "mocha-gift",
+  "name": "Mocha Gift",
+  "pitch": "A little gift. A little play. A little care.",
+  "url": "https://mochagiftss.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "orbit",
+  "name": "Orbit",
+  "pitch": "See who is around you professionally and connect on LinkedIn.",
+  "url": "https://orbit-eight-murex-71.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "homelytics",
+  "name": "Homelytics",
+  "pitch": "Share the work fairly. Celebrate the effort. Chores, points and rewards for the whole family.",
+  "url": "https://supabase-builder-day-homelytics.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "roast-everyone",
+  "name": "Roast Everyone",
+  "pitch": "Paste your hackathon idea. We roast it, reality-check it, score its originality and deliver the…",
+  "url": "https://ai-roast-generator-a-v36r.bolt.host/",
+  "votes": 0
+ },
+ {
+  "slug": "makan-tech",
+  "name": "Makan Tech",
+  "pitch": "",
+  "url": "https://makan-tech.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "kitchen-twin",
+  "name": "Kitchen Twin",
+  "pitch": "",
+  "url": "https://kitchentwin.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "santa-vs-the-hdb",
+  "name": "Santa vs. the HDB",
+  "pitch": "No chimney. One parcel. Two terrible ideas. Vote live on how Santa delivers to an HDB flat.",
+  "url": "https://santa-vs-hdb.onrender.com",
+  "votes": 4
+ },
+ {
+  "slug": "copycat-pick-what-nobody-else-will",
+  "name": "COPYCAT! Pick what nobody else will",
+  "pitch": "A live party game. Match someone and you both go BOOM.",
+  "url": "https://copycat-seven-olive.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "health-futures",
+  "name": "Health Futures",
+  "pitch": "Make a health promise. Let friends back or doubt you with play chips.",
+  "url": "http://healthyfutures.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "life-bingo",
+  "name": "Life Bingo",
+  "pitch": "Choose a Life Bingo template, fill 25 squares with personal goals, and check them off throughout…",
+  "url": "https://life-bingo-beryl.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "chope-your-seat-la",
+  "name": "Chope Your Seat La!",
+  "pitch": "",
+  "url": "https://jiazheng1277.github.io/builder-90mins/screen.html",
+  "votes": 0
+ },
+ {
+  "slug": "letsgo-from-saved-to-going",
+  "name": "LetsGo • From saved to going",
+  "pitch": "Save places you love and find a good spot for everyone. From saved to going.",
+  "url": "https://letsgowhere.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "fkx",
+  "name": "$$FKX",
+  "pitch": "A live multiplayer trading game built on Supabase. Database tables are stocks: buy and sell from…",
+  "url": "https://fkx.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "bored-billionaires-swipe-to-pay-a-stran",
+  "name": "Bored Billionaires: swipe to pay a stran",
+  "pitch": "You&#x27;re a billionaire now. Swipe right to pay a stranger&#x27;s bill, left to be a monster.…",
+  "url": "https://bored-billionaires-tau.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "swift-home",
+  "name": "Swift Home",
+  "pitch": "",
+  "url": "https://fly-bird-3d.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "echo",
+  "name": "ECHO",
+  "pitch": "",
+  "url": "https://echo-timeloop.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "museum-of-you",
+  "name": "Museum of You",
+  "pitch": "Spotify Wrapped, but in a museum. Ask ChatGPT or Claude about your year, and walk through your own…",
+  "url": "https://museum-of-you-nine.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "proof-of-puzzle-a-jigsaw-checker-for-pu",
+  "name": "Proof of Puzzle: a jigsaw checker for pu",
+  "pitch": "Photograph a finished jigsaw on your phone and get a verified record that every piece is in place,…",
+  "url": "https://proof-of-puzzle.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "roomrecon",
+  "name": "RoomRecon",
+  "pitch": "Rental search where the description is the truth.",
+  "url": "https://roomreconai.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "procureiq",
+  "name": "ProcureIQ",
+  "pitch": "",
+  "url": "https://procureiq-cloud.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "rewardly",
+  "name": "Rewardly",
+  "pitch": "Compare Trust, DBS, Citi and competing cards by cashback, Stockback and estimated miles value for…",
+  "url": "https://rewardly-singapore-cskv.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "commenluencers",
+  "name": "Commenluencers",
+  "pitch": "Weird videos. Unhinged questions. Drop the best comment, farm aura, and the room crowns the top…",
+  "url": "https://build-day-adamahuh.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "switchboard",
+  "name": "Switchboard",
+  "pitch": "Your calm command center. Keep your work one click away, focus for a little while, and save your…",
+  "url": "https://switchboard-focus.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "playwhiz",
+  "name": "PlayWhiz",
+  "pitch": "Kids fly a bird or drive a car through the hole with the right answer. Multiplication and…",
+  "url": "https://flapwhiz.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "entry-81",
+  "name": "Entry 81",
+  "pitch": "",
+  "url": "https://verity-mesh.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "jiyi",
+  "name": "Jiyi",
+  "pitch": "Read-only synthetic preview of the existing Jiyi Creator and Vault interface. No live AI or real…",
+  "url": "https://jiyi-preview-20261210.russetlemur32768.chatgpt.site/",
+  "votes": 1
+ },
+ {
+  "slug": "clippo",
+  "name": "Clippo",
+  "pitch": "Become Clippo, the AI overlord selling Microsoft Excel. Troll a human, play customer support, or…",
+  "url": "https://supahack.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "catch-me-typing",
+  "name": "Catch Me Typing",
+  "pitch": "Race a hungry shark to shore. Type fast, help your turtle escape, and beat your best time.",
+  "url": "https://catch-me-typing.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "dastarkhwan",
+  "name": "DastarKhwan",
+  "pitch": "Bring a dish to one long Peshawari dastarkhwan, then secretly offer or grab the last chapli kabab…",
+  "url": "https://dastarkhwan-alpha.vercel.app",
+  "votes": 23
+ },
+ {
+  "slug": "phish-or-legit",
+  "name": "Phish or Legit?",
+  "pitch": "Can you spot a suspicious campus message? Play five fictional scenarios and learn how to verify…",
+  "url": "https://mansoorahmadjan.github.io/phish-or-legit/",
+  "votes": 2
+ },
+ {
+  "slug": "boli",
+  "name": "Boli",
+  "pitch": "",
+  "url": "https://supabaseproject-nine.vercel.app/",
+  "votes": 45
+ },
+ {
+  "slug": "sitechat",
+  "name": "SiteChat",
+  "pitch": "Paste your website and get a shareable AI chat agent that answers visitors from your own pages,…",
+  "url": "https://site-chat-chi.vercel.app/",
+  "votes": 22
+ },
+ {
+  "slug": "elsewhere",
+  "name": "Elsewhere",
+  "pitch": "Books hold whole universes of thought. Elsewhere helps you see how they fit together and find your…",
+  "url": "https://elsewhere-repo.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "trapgrid",
+  "name": "TrapGrid",
+  "pitch": "A game of nerve, misdirection, and one very dangerous grid.",
+  "url": "https://trapgrid-beta.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "saathi-ai-voice-guide-for-older-people",
+  "name": "Saathi: AI voice guide for older people",
+  "pitch": "Saathi is a voice helper for older people on a Mac. They press one button and say what they need.…",
+  "url": "https://saathi.muhammadaljoufi.workers.dev",
+  "votes": 7
+ },
+ {
+  "slug": "pulsearena",
+  "name": "PulseArena",
+  "pitch": "90-second live Bull vs Bear rounds on real crypto & gold prices. Stake Clout Points, build your…",
+  "url": "https://pulsearena1.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "entry-10",
+  "name": "ضوء وماء",
+  "pitch": "Carte en direct des coupures d",
+  "url": "https://daw-wa-ma.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "medora-ai",
+  "name": "Medora AI",
+  "pitch": "Medora AI is a personal medical records management platform.",
+  "url": "https://medora-ai-event.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "zeropoint",
+  "name": "ZEROPOINT",
+  "pitch": "ZEROPOINT models how disruptions spread across people, organizations, and cities.",
+  "url": "https://zeropoint-hackathon.vercel.app/",
+  "votes": 15
+ },
+ {
+  "slug": "daira",
+  "name": "DAIRA",
+  "pitch": "DAIRA: transparent case tracking and procedural updates.",
+  "url": "https://daira-case-tracker-gqam017c6-fardan11636-3544s-projects.vercel.app/",
+  "votes": 11
+ },
+ {
+  "slug": "lifedrop",
+  "name": "LifeDrop",
+  "pitch": "",
+  "url": "https://lifedrop-tau.vercel.app/",
+  "votes": 34
+ },
+ {
+  "slug": "decoy-let-the-scam-rob-a-fake-you",
+  "name": "Decoy: let the scam rob a fake you",
+  "pitch": "A browser extension that opens suspicious links, files and QR codes with a fake you first. Signed…",
+  "url": "https://hamidkhan1001.github.io/Decoy_security/",
+  "votes": 4
+ },
+ {
+  "slug": "khoon-connect",
+  "name": "Khoon Connect",
+  "pitch": "Agentic blood donor coordination for Peshawar. Every drop, on time.",
+  "url": "https://khoon-connect.vercel.app/",
+  "votes": 50
+ },
+ {
+  "slug": "peshawar-pulse",
+  "name": "Peshawar Pulse",
+  "pitch": "See what is happening across Peshawar right now. Report local problems, tap &#x27;Still…",
+  "url": "https://peshawar-pulse.vercel.app/",
+  "votes": 27
+ },
+ {
+  "slug": "seismosafe-pakistan",
+  "name": "SeismoSafe Pakistan",
+  "pitch": "",
+  "url": "https://seismosafe-for-all-pakistan-dgxr0iqae-abdul-muheeds-projects.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "entry-16",
+  "name": "Entry 16",
+  "pitch": "",
+  "url": "https://sealed-hackathon.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "frameforge-rig-lab",
+  "name": "Frameforge Rig Lab",
+  "pitch": "Find your gaming PC by play style. Explore three Frameforge builds, inspect the hardware, and save…",
+  "url": "https://frameforge-rig-lab.vividcrocus16.chatgpt.site/?launch=1",
+  "votes": 5
+ },
+ {
+  "slug": "agency-os",
+  "name": "AGENCY OS",
+  "pitch": "One workspace. One shared company brain. A coordinated AI workforce for founders and agencies.",
+  "url": "https://agency-os-iota-lovat.vercel.app/",
+  "votes": 25
+ },
+ {
+  "slug": "healthtube",
+  "name": "HealthTube",
+  "pitch": "Discover trustworthy, editorially curated healthcare education videos on diseases, prevention,…",
+  "url": "https://healthtube.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "honeyrow",
+  "name": "HoneyRow",
+  "pitch": "Detect, contain, and recover from unsafe actions in a controlled AI agent workflow.",
+  "url": "https://honeyrow.vercel.app/",
+  "votes": 20
+ },
+ {
+  "slug": "threatbridge",
+  "name": "ThreatBridge",
+  "pitch": "ThreatBridge helps teams get a clearer view of dependency risk.",
+  "url": "https://hadi19-10.github.io/ThreatBridge/",
+  "votes": 0
+ },
+ {
+  "slug": "reverse-engineer-any-video",
+  "name": "Reverse Engineer Any Video",
+  "pitch": "Upload an AI video and get a scene-by-scene blueprint: camera, lighting, style, characters, motion…",
+  "url": "https://rework-ai-teal.vercel.app",
+  "votes": 12
+ },
+ {
+  "slug": "stickr-chaos-doctor",
+  "name": "STICKR + Chaos Doctor",
+  "pitch": "",
+  "url": "https://raw.githack.com/sofyan985/dr-dr/main/docs/index.html",
+  "votes": 0
+ },
+ {
+  "slug": "civileng",
+  "name": "CivilEng",
+  "pitch": "",
+  "url": "https://civileng-copilot.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "fundme",
+  "name": "FundMe",
+  "pitch": "Every rupee, visible. Live public donation ledger powered by Supabase.",
+  "url": "https://fundme-supabase.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "ai-debate-arena",
+  "name": "AI Debate Arena",
+  "pitch": "Two AIs debate any topic live while the crowd votes from their phones, and the losing AI has to…",
+  "url": "https://ai-debate-arena-7jc7.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "samjha-do",
+  "name": "Samjha Do",
+  "pitch": "Samjha Do — a simple place to ask about topics you don",
+  "url": "https://supbase-hackhton-9rt3.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "miqass",
+  "name": "Miqass",
+  "pitch": "Join your barber&#x27;s queue from your phone in Nouakchott. See who is free, send a request, and…",
+  "url": "https://miqass.vercel.app",
+  "votes": 15
+ },
+ {
+  "slug": "try-a-career",
+  "name": "Try a Career",
+  "pitch": "Try a day as a bank customer service officer in Nouakchott. Meet your customers, handle their…",
+  "url": "https://try-a-career.vercel.app",
+  "votes": 9
+ },
+ {
+  "slug": "carnet-de-credit",
+  "name": "Carnet de crédit",
+  "pitch": "Carnet de crédit numérique pour les petites boutiques de Nouakchott : notez les achats à crédit,…",
+  "url": "https://carnet-credit.vercel.app",
+  "votes": 14
+ },
+ {
+  "slug": "nkc-meetup",
+  "name": "nkc meetup",
+  "pitch": "Nouakchott&#x27;s builders & thinkers: post what you&#x27;re building, swipe to connect, meet over…",
+  "url": "https://nkc-meetup.fun/",
+  "votes": 4
+ },
+ {
+  "slug": "entry-6",
+  "name": "Entry 6",
+  "pitch": "",
+  "url": "https://mini-shop-builder-day-dgkavreg5mmx4e8fruwe4l.streamlit.app/",
+  "votes": 2
+ },
+ {
+  "slug": "foundly",
+  "name": "Foundly",
+  "pitch": "Foundly helps you find lost belongings, verify ownership in private, and bring them home.",
+  "url": "https://foundly-tau.vercel.app",
+  "votes": 21
+ },
+ {
+  "slug": "video-mind",
+  "name": "video-mind",
+  "pitch": "",
+  "url": "https://supa-base-three.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "don-de-sang",
+  "name": "Don de Sang",
+  "pitch": "Don de Sang - Plateforme de demandes de don de sang en temps réel. ﴿وَمَنْ أَحْيَاهَا فَكَأَنَّمَا…",
+  "url": "https://don-de-sang-phi.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "coupure-app",
+  "name": "Coupure App",
+  "pitch": "Signalez une coupure d&#x27;eau ou d&#x27;électricité dans votre quartier et voyez en direct où…",
+  "url": "https://coupure-app-sh72.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "coupure",
+  "name": "Coupure",
+  "pitch": "Coupures d&#x27;électricité et d&#x27;eau à Nouakchott, signalées en direct.",
+  "url": "https://coupure-plum.vercel.app/",
+  "votes": 21
+ },
+ {
+  "slug": "tawtheeq",
+  "name": "Tawtheeq",
+  "pitch": "Scellez un fichier : personne ne pourra le modifier. Votre fichier ne quitte jamais votre…",
+  "url": "https://tawtheeq-app.netlify.app/",
+  "votes": 10
+ },
+ {
+  "slug": "karama",
+  "name": "KARAMA",
+  "pitch": "KARAMA - كل إنسان يستحق حياة كريمة",
+  "url": "https://karama-eight.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "knotqr",
+  "name": "KnotQR",
+  "pitch": "Zero-knowledge conditional QR capsules and instant degrees-of-connection graph. No signup required…",
+  "url": "https://knotqr-live.vercel.app/",
+  "votes": 28
+ },
+ {
+  "slug": "digital-campus",
+  "name": "Digital Campus",
+  "pitch": "Digital Campus — plateforme de gestion académique : communication, vie académique et suivi…",
+  "url": "https://digital-campus-mr.netlify.app/",
+  "votes": 4
+ },
+ {
+  "slug": "what-beats-this",
+  "name": "What Beats This?",
+  "pitch": "A live photo party game. Each round has a law; snap a real object, the AI Judge scores it, and the…",
+  "url": "https://what-beats-this.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "hiwar",
+  "name": "HIWAR",
+  "pitch": "",
+  "url": "https://hiwar-application.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "dawalink",
+  "name": "DawaLink",
+  "pitch": "Trouver un médicament vital, partout en Mauritanie, en quelques minutes.",
+  "url": "https://dawalink-iota.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "qatra",
+  "name": "قطرة / Qatra",
+  "pitch": "",
+  "url": "https://qatra-eta.vercel.app",
+  "votes": 12
+ },
+ {
+  "slug": "entry-9",
+  "name": "ضائع",
+  "pitch": "Publiez un objet perdu ou trouvé avec photo, cherchez par catégorie et ville, contactez sur…",
+  "url": "https://dhaya3-nkc-kf5z.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "rent-reveal",
+  "name": "Rent Reveal",
+  "pitch": "An anonymous rent map of Nouakchott, built by the room. Carte anonyme des loyers de Nouakchott.",
+  "url": "https://rent-reveal.vercel.app/",
+  "votes": 14
+ },
+ {
+  "slug": "secrets-of-the-sea",
+  "name": "Secrets of the Sea",
+  "pitch": "Six true ocean mysteries, from the surface to 10,935 m: the Mary Celeste, the Bermuda Triangle,…",
+  "url": "https://secretsoftheseasupabase.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "covoiturage-fst",
+  "name": "Covoiturage FST",
+  "pitch": "Covoiturage étudiant vers la FST (Nouakchott) — مشاركة الرحلات إلى كلية العلوم والتقنيات. Données…",
+  "url": "https://covoiturage-fst.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "mohameden-mohamed",
+  "name": "Mohameden Mohamed",
+  "pitch": "Portfolio de Mohameden Mohamed, consacré au développement web et à la cybersécurité.",
+  "url": "https://mohamedenmohammedzein-ship-it.github.io/demarches-faciles-mauritanie/",
+  "votes": 8
+ },
+ {
+  "slug": "tontine",
+  "name": "Tontine",
+  "pitch": "",
+  "url": "https://dawra-chi.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "l9it",
+  "name": "L9IT",
+  "pitch": "L9IT — Objets perdus et trouvés en Mauritanie | المفقودات في موريتانيا",
+  "url": "https://l9it.pages.dev",
+  "votes": 10
+ },
+ {
+  "slug": "hangout",
+  "name": "Hangout",
+  "pitch": "Good plans start with good company. Find a hangout, bring your friends, and meet someone new.",
+  "url": "https://hangout-iota.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "nabd",
+  "name": "Nabd",
+  "pitch": "Nabd is a live 3D map where citizens report city problems (water, power, flooding, garbage, roads)…",
+  "url": "https://nabd-live-sand.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "entry-8",
+  "name": "نبض",
+  "pitch": "طلبات التبرع بالدم المستعجلة في نواكشوط · Demandes urgentes de don de sang · Urgent blood requests",
+  "url": "https://nabd-nkc.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "authorize-app",
+  "name": "Authorize App",
+  "pitch": "",
+  "url": "https://vercel.com/api/toolbar/link/inejih-git-submission-clean-inejihsidmhamed-6371s-projects.vercel.app?via=deployment-domains-list\\u0026page=/",
+  "votes": 2
+ },
+ {
+  "slug": "entry-7",
+  "name": "احتيال أم حقيقية؟",
+  "pitch": "Phishing or real? A trilingual (Arabic, English, French) game where young people in Mauritania…",
+  "url": "https://arnaque-ou-fibale.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "flowledger",
+  "name": "FlowLedger",
+  "pitch": "FlowLedger — gestion financière simplifiée pour les petites et moyennes entreprises.",
+  "url": "https://flowledger-alpha.vercel.app/login",
+  "votes": 1
+ },
+ {
+  "slug": "main-tendue",
+  "name": "Main Tendue",
+  "pitch": "",
+  "url": "https://main-tendue-mu.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "estat3-00",
+  "name": "Estat3.00",
+  "pitch": "",
+  "url": "https://estat3-bice.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "surplusbridge",
+  "name": "SurplusBridge",
+  "pitch": "",
+  "url": "https://surplus-bridge.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "cleanpulse",
+  "name": "CleanPulse",
+  "pitch": "Report waste and track neighborhood cleanups.",
+  "url": "https://cleanpulse-khiyarak-digtal.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "netch",
+  "name": "NETCH",
+  "pitch": "Testez votre connexion Internet et consultez la qualité du réseau par zone et par opérateur en…",
+  "url": "https://netch-vert.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "pixel-wall",
+  "name": "Pixel Wall",
+  "pitch": "Pixel Wall · جدار البكسل · Mur de pixels",
+  "url": "https://pixel-wall-two.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "dawa",
+  "name": "Dawa",
+  "pitch": "Dawa : trouvez votre médicament en 30 secondes à Nouakchott.",
+  "url": "https://dawa-three-rho.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "fenn",
+  "name": "Fenn",
+  "pitch": "",
+  "url": "https://galerie-art-fatimetou.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "clario-ai",
+  "name": "Clario AI",
+  "pitch": "Les étudiants signalent anonymement qu",
+  "url": "https://clario-plum.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "oh-chatly",
+  "name": "Oh Chatly",
+  "pitch": "Ochatly, le réseau social intelligent : fil d",
+  "url": "https://ochatly.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "shareplate",
+  "name": "SharePlate",
+  "pitch": "SharePlate met en relation les restaurants, hôtels et commerces alimentaires ayant des surplus…",
+  "url": "https://shareplate-dusky.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "mostaamal",
+  "name": "Mostaamal",
+  "pitch": "",
+  "url": "https://mostaamal.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "sos-mauritanie",
+  "name": "SOS Mauritanie",
+  "pitch": "",
+  "url": "https://mariem-salem47.github.io/SOS-MAURITANIE/",
+  "votes": 1
+ },
+ {
+  "slug": "snake-arena",
+  "name": "Snake Arena: become the Supreme Noodle 👑",
+  "pitch": "",
+  "url": "https://snake-game-two-taupe-81.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "make-it-say-it",
+  "name": "Make It Say It",
+  "pitch": "Make the AI say the word without saying it. Vague clues fail: it fights back. The rarer your fact,…",
+  "url": "https://make-it-say-it-tau.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "satchel",
+  "name": "Satchel",
+  "pitch": "Drop in a WhatsApp screenshot or school email. Satchel finds the events, homework and deadlines…",
+  "url": "https://sb-satchel.vercel.app",
+  "votes": 14
+ },
+ {
+  "slug": "plate-roast",
+  "name": "Plate Roast 🔥",
+  "pitch": "Type a UK number plate. We read its real MOT history, score how much of a heap it is, and roast…",
+  "url": "https://plate-roast-kappa.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "scenecart",
+  "name": "SceneCart",
+  "pitch": "Turn photos into shoppable scenes with product dots.",
+  "url": "https://shoppable-scenes-hackathon.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "london-after-hours",
+  "name": "London After Hours",
+  "pitch": "A Christmas night out for your AI agents.",
+  "url": "https://londonagenthangout.alexchoi.xyz/",
+  "votes": 14
+ },
+ {
+  "slug": "nook",
+  "name": "nook",
+  "pitch": "",
+  "url": "https://nook-city.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "supaforms",
+  "name": "SupaForms",
+  "pitch": "",
+  "url": "https://supaforms.netlify.app/",
+  "votes": 0
+ },
+ {
+  "slug": "open-donor",
+  "name": "Open Donor",
+  "pitch": "Donate your spare AI agent tokens to the open-source projects you love. Level up, climb the…",
+  "url": "https://supabase-hackathon-pearl.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "repoview",
+  "name": "RepoView",
+  "pitch": "Paste any public GitHub repository and explore it as a live, multiplayer galaxy of its files.…",
+  "url": "https://repoview-eight.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "lovely-weather-london",
+  "name": "Lovely Weather London",
+  "pitch": "Control London weather together in real time. Tap, shake, or blow for Rain, Fog, or Sun.",
+  "url": "https://lovely-weather-london.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "hue-knew",
+  "name": "Hue Knew?",
+  "pitch": "Gemini paints a tiny pixel picture. You get the outlines and guess its colours, solo or as a team.…",
+  "url": "https://who-knew-builderday-london.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "cursor-royale",
+  "name": "cursor royale",
+  "pitch": "Cursor Royale is a live multiplayer battle royale for up to 100 players where your mouse cursor is…",
+  "url": "https://cursor-royale.rayhankhilji.workers.dev",
+  "votes": 15
+ },
+ {
+  "slug": "chungle",
+  "name": "Chungle",
+  "pitch": "Pick a map of daily games, share the link, and race head to head. Chungle keeps the clock, reads…",
+  "url": "https://chungle.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "dead-wrong",
+  "name": "Dead Wrong",
+  "pitch": "A geek-trivia race where wrong answers kill you and the ghosts of the dead haunt the living.",
+  "url": "https://dead-wrong.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "tick-tock-talk",
+  "name": "Tick Tock Talk",
+  "pitch": "Pass the bomb, add one word to the story. An AI judge stamps nonsense NOPE. Last one standing…",
+  "url": "https://tiktocktalk.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "pit-wall",
+  "name": "PIT WALL",
+  "pitch": "A live hackathon race where your code is the car. Paste your public GitHub repo: every commit you…",
+  "url": "https://touchline-mu-seven.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "brainrot-wars",
+  "name": "Brainrot Wars",
+  "pitch": "A 3D meme card battler in the browser. Fight real people live, send a friend a link, or take on…",
+  "url": "https://shahrukh0khan.github.io/brainrot-wars/",
+  "votes": 2
+ },
+ {
+  "slug": "human-exchange",
+  "name": "Human Exchange",
+  "pitch": "Human Exchange: a student network where skills are traded, not bought.",
+  "url": "https://hass-nation.github.io/human-exchange/",
+  "votes": 0
+ },
+ {
+  "slug": "cooked",
+  "name": "Cooked",
+  "pitch": "The AI says you&#x27;re cooked. The room decides. Get your hackathon repo roasted, then bet on who…",
+  "url": "https://roast-my-hack.jerryjin.dev",
+  "votes": 3
+ },
+ {
+  "slug": "supa-town",
+  "name": "Supa Town",
+  "pitch": "",
+  "url": "https://supabase-cyan-eta.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "brainless-an-ai-with-no-gpu-it-s-just",
+  "name": "BRAINLESS: an AI with no GPU. It's just",
+  "pitch": "Brainless is a tiny language model that is nothing but rows in a Supabase table. No GPU. No AI…",
+  "url": "https://brainless-nine.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "furrari-cat-derby",
+  "name": "Furrari Cat Derby",
+  "pitch": "Shake your phone. Race your cat across London.",
+  "url": "https://furrari-cat-derby.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "covered",
+  "name": "Covered",
+  "pitch": "Ask for availability once. Covered builds the rota, fills the gaps and keeps every calendar up to…",
+  "url": "https://covered-rota.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "live-like-a-ceo",
+  "name": "Live like a CEO",
+  "pitch": "Walk the 3D office, dodge breaking news, answer frantic calls from your spouse, post unhinged…",
+  "url": "https://supabase-hack.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "vibe-board",
+  "name": "Vibe Board",
+  "pitch": "Vibe Board turns human and AI teamwork into one visible relay: brief, build, review and handoff.…",
+  "url": "https://vibe-board-london-2026.shian493719370.chatgpt.site",
+  "votes": 0
+ },
+ {
+  "slug": "supa-tracker",
+  "name": "supa-tracker",
+  "pitch": "Install a complete issue tracker into your own Supabase project with npx create-tracker. Live demo…",
+  "url": "https://issue-tracker-beta-pearl.vercel.app?_vercel_share=5WbWwJNDg07slUDhjf3ea7Un8kc88RgL",
+  "votes": 0
+ },
+ {
+  "slug": "soundbench",
+  "name": "Soundbench",
+  "pitch": "",
+  "url": "https://soundbench-nine.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "sell-me-this-lamp-by-plotwist",
+  "name": "Sell Me This Lamp by plotwist",
+  "pitch": "Sell me this lamp. One seller has 30 seconds. The audience taps “I",
+  "url": "https://sneldao.github.io/plotwist/?pitch=lamp",
+  "votes": 0
+ },
+ {
+  "slug": "sombra-orbital",
+  "name": "Sombra Orbital",
+  "pitch": "Medimos cuánto crudo guarda una petrolera por la sombra de sus tanques, antes que su balance.",
+  "url": "https://lucaspippo.github.io/sombra-orbital/",
+  "votes": 10
+ },
+ {
+  "slug": "eliza",
+  "name": "Eliza",
+  "pitch": "Ariana, una IA que atiende clientes, vende, ordena el depósito y le cuenta al dueño cómo va el…",
+  "url": "https://francoledesma12-bit.github.io/eliza/",
+  "votes": 25
+ },
+ {
+  "slug": "repme",
+  "name": "RepMe",
+  "pitch": "RepMe finds connections worth making and prepares a source-backed first message. It never sends…",
+  "url": "https://repme-seven.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "conquista",
+  "name": "Conquista",
+  "pitch": "Conquistá tu ciudad, cuadra por cuadra. Central contra Newell",
+  "url": "https://conquista-ten.vercel.app/",
+  "votes": 14
+ },
+ {
+  "slug": "plato-lleno",
+  "name": "Plato Lleno",
+  "pitch": "",
+  "url": "https://plato-lleno-vert.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "wanna-learn",
+  "name": "Wanna Learn",
+  "pitch": "Notes, PDFs and exams per subject. Quizzes generated from your files.",
+  "url": "https://wanna-learn-alpha.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "pulso",
+  "name": "Pulso",
+  "pitch": "El público participa desde el celu y todo aparece al instante en la pantalla grande: preguntas por…",
+  "url": "https://felipeciccioli.github.io/pulso/",
+  "votes": 22
+ },
+ {
+  "slug": "mi-biblioteca",
+  "name": "Mi Biblioteca",
+  "pitch": "",
+  "url": "https://bibliotechhackaton.vercel.app/",
+  "votes": 15
+ },
+ {
+  "slug": "mappy-live",
+  "name": "Mappy Live",
+  "pitch": "Mappy Live: live every event before, during and after. Built with Supabase.",
+  "url": "https://mappy-ar.github.io/immersive-event/",
+  "votes": 16
+ },
+ {
+  "slug": "supavid",
+  "name": "Supavid",
+  "pitch": "Pick a visual style, write a prompt and get a short vertical video, then watch what everyone else…",
+  "url": "https://supavid.vercel.app/",
+  "votes": 41
+ },
+ {
+  "slug": "mecopa",
+  "name": "MeCopa",
+  "pitch": "Publicá planes para el finde en Rosario y sumate a los de otros con un toque.",
+  "url": "https://me-copa.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "colador",
+  "name": "Colador",
+  "pitch": "El Advisor te dice si la puerta tiene cerradura. Colador prueba con la llave de otro.",
+  "url": "https://colador-rls.vercel.app",
+  "votes": 13
+ },
+ {
+  "slug": "testigo-orbital",
+  "name": "Testigo Orbital",
+  "pitch": "Las antorchas de gas que la NASA vio esta semana en Vaca Muerta, cruzadas con los puntos de venteo…",
+  "url": "https://testigo-orbital.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "councilbase",
+  "name": "CouncilBase",
+  "pitch": "Open-source council code review with a $0 CouncilBase review fee. Codex and Claude review your…",
+  "url": "https://councilbase.vercel.app/",
+  "votes": 11
+ },
+ {
+  "slug": "brandforge",
+  "name": "BrandForge",
+  "pitch": "Iterá estilos de marca, logos, íconos y assets para tu startup con una grilla de variaciones.",
+  "url": "https://brand-forge-henna.vercel.app",
+  "votes": 12
+ },
+ {
+  "slug": "cofre",
+  "name": "Cofre",
+  "pitch": "End-to-end encrypted .env for teams, with post-quantum keys (ML-KEM + X25519), roles, single-use…",
+  "url": "https://cofre-ten-sigma.vercel.app/",
+  "votes": 20
+ },
+ {
+  "slug": "opensecret",
+  "name": "OpenSecret",
+  "pitch": "Open to verify, secret to trace. Anonymous votes for verified employees.",
+  "url": "https://open-secret-rosario.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "menu-vivo",
+  "name": "Menú Vivo",
+  "pitch": "",
+  "url": "https://menu-vivo-kappa.vercel.app/screen",
+  "votes": 8
+ },
+ {
+  "slug": "numita",
+  "name": "Numita",
+  "pitch": "No memorices señas, aprendé a comunicarte. Plataforma educativa de Lengua de Señas Argentina (LSA)…",
+  "url": "https://numitapp.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "replica",
+  "name": "Réplica",
+  "pitch": "Tribunal simulado: dos abogados de IA litigan un caso laboral ante tres jueces de IA, con un…",
+  "url": "https://replica-tribunal.vercel.app",
+  "votes": 15
+ },
+ {
+  "slug": "gym-agent",
+  "name": "Gym Agent",
+  "pitch": "Tu rutina, tus series y tus descansos en un solo lugar. Entrená a tu ritmo con un coach que te…",
+  "url": "https://gym-agent-berasateguimanuel07-1665s-projects.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "ovillo",
+  "name": "Ovillo",
+  "pitch": "La terapia no termina en el consultorio. Con Ovillo, sigue en casa.",
+  "url": "https://ovillo-two.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "habla-con-un-toque",
+  "name": "Hablá con un toque",
+  "pitch": "Para cuando alguien no puede decir lo que necesita. Un toque avisa a toda la familia.",
+  "url": "https://habla-con-un-toque.vercel.app/",
+  "votes": 21
+ },
+ {
+  "slug": "el-valijero",
+  "name": "El Valijero",
+  "pitch": "Uno de tu gabinete se está llevando la plata. Descubrilo en 30 segundos. · Someone in your cabinet…",
+  "url": "https://el-valijero.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "supajam-rosario",
+  "name": "SupaJam Rosario",
+  "pitch": "",
+  "url": "https://supahack-khaki.vercel.app/?mode=stage",
+  "votes": 0
+ },
+ {
+  "slug": "raciones",
+  "name": "Raciones",
+  "pitch": "Pedidos de alimentos y aportes de comercios para comedores.",
+  "url": "https://raciones.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "spoolcircle",
+  "name": "SpoolCircle",
+  "pitch": "Inventario compartido de filamentos Bambu Lab, delegacion inteligente de ordenes de impresion 3D y…",
+  "url": "https://spoolcircle.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "supaspire",
+  "name": "SupaSpire",
+  "pitch": "SupaSpire, simulador 3D de arquitectura backend.",
+  "url": "https://theduodecim.github.io/SupaSpire/",
+  "votes": 4
+ },
+ {
+  "slug": "headsup-docs",
+  "name": "HeadsUp Docs",
+  "pitch": "Upload documents and search them by meaning.",
+  "url": "https://headsup-docs-search.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "centinela",
+  "name": "centinela",
+  "pitch": "",
+  "url": "https://centinela-silk-five.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "vision-board-2027",
+  "name": "Vision Board 2027",
+  "pitch": "Un vision board que se itera como un diseño. Nova ilumina tus metas.",
+  "url": "https://vision-board-2027-rho.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "oldi-chat",
+  "name": "Oldi Chat",
+  "pitch": "Oldi Chat: la mensajería de siempre con alma Frutiger Aero. Chats, grupos, zumbidos y lugares…",
+  "url": "https://oldi-chat.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "mangru",
+  "name": "Mangru",
+  "pitch": "",
+  "url": "https://mangru-five.vercel.app/",
+  "votes": 17
+ },
+ {
+  "slug": "supaquest",
+  "name": "SupaQuest",
+  "pitch": "Juego para dos: resuelvan retos de Postgres, Auth, RLS, Realtime y Webhooks para escapar de 5 salas.",
+  "url": "https://supa-base-project-kappa.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "duelo-de-teclas",
+  "name": "Duelo de Teclas",
+  "pitch": "Duelo de mecanografía en vivo: escanea el QR y compite contra toda la sala.",
+  "url": "https://hola-tawny-seven.vercel.app/?host=HXLS",
+  "votes": 13
+ },
+ {
+  "slug": "comuna-licita",
+  "name": "Comuna Licita",
+  "pitch": "¿Qué compró tu muni esta semana? Las compras menores de las municipalidades de Santiago, una por…",
+  "url": "https://comuna-licita.vercel.app/",
+  "votes": 42
+ },
+ {
+  "slug": "market-pirates",
+  "name": "Market Pirates",
+  "pitch": "Market Pirates: plataforma colaborativa y geolocalizada de inteligencia de mercado. Explora la…",
+  "url": "https://market-pirates.vercel.app",
+  "votes": 12
+ },
+ {
+  "slug": "huilen",
+  "name": "Huilén",
+  "pitch": "",
+  "url": "https://angheloferrada-stack.github.io/concursolibretaestudio/",
+  "votes": 1
+ },
+ {
+  "slug": "arena-live",
+  "name": "Arena Live",
+  "pitch": "Los jurados votan desde el celular y el marcador se actualiza al instante con Supabase Realtime.…",
+  "url": "https://arena-live-ruddy.vercel.app",
+  "votes": 22
+ },
+ {
+  "slug": "donai",
+  "name": "DonAI",
+  "pitch": "Crea una campaña con una frase, comparte el link y mira en vivo cómo se suman los donantes.",
+  "url": "https://donai-ten.vercel.app",
+  "votes": 22
+ },
+ {
+  "slug": "all-for-one",
+  "name": "all-for-one",
+  "pitch": "all-for-one: installer local-first para entornos de agentes IA con Supabase, skills, MCPs y…",
+  "url": "https://all-for-one-lac.vercel.app/",
+  "votes": 33
+ },
+ {
+  "slug": "cyberkingdom",
+  "name": "CyberKingdom",
+  "pitch": "Plataforma gamificada 8-bit para dominar Seguridad de Redes Cisco con Hadas, Dragones, Stickman y…",
+  "url": "https://cyber-kingdom.vercel.app/",
+  "votes": 21
+ },
+ {
+  "slug": "180s",
+  "name": "180s",
+  "pitch": "Entrenamiento contrarreloj con corte real, calibración Supabase pgvector y jurado IA multi-modelo.",
+  "url": "https://180s.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "mouillette",
+  "name": "mouillette",
+  "pitch": "",
+  "url": "https://mouillete.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "match-social",
+  "name": "Match Social",
+  "pitch": "Match Social conecta organizaciones que necesitan una mano con personas que ofrecen horas de su…",
+  "url": "https://match-social.vercel.app",
+  "votes": 58
+ },
+ {
+  "slug": "mi-idev",
+  "name": "Mi idev",
+  "pitch": "Mi idev: registra tus ideas con sello de autoría SHA-256, compártelas por QR o publícalas para…",
+  "url": "https://mi-idev.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "supadoc",
+  "name": "SupaDoc",
+  "pitch": "Administra tus documentos digitalizados, controla su vigencia y compártelos de forma segura.",
+  "url": "https://supa-doc.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "blob-arena",
+  "name": "Blob Arena",
+  "pitch": "",
+  "url": "https://supahappiness.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "versus",
+  "name": "Versus",
+  "pitch": "",
+  "url": "https://versus-blue.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "earthwatch",
+  "name": "Earthwatch",
+  "pitch": "Earthwatch turns a YAML file into an ephemeral Earth observation: an area, a few metrics, a…",
+  "url": "https://oscarhugopaz.github.io/earthwatch/",
+  "votes": 2
+ },
+ {
+  "slug": "el-super-que-se-acuerda",
+  "name": "El súper que se acuerda",
+  "pitch": "Escribe tu lista como hablas. La cotizamos en los supermercados de Chile y recordamos cada precio,…",
+  "url": "https://katty-tau.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "alibi-zero-trust",
+  "name": "ALIBI: Zero Trust",
+  "pitch": "Un misterio de deducción social en una hackathon. Seis jugadores, seis minutos, cero confianza.",
+  "url": "https://alibi-zero-trust.vercel.app/",
+  "votes": 12
+ },
+ {
+  "slug": "buscarrete",
+  "name": "Buscarrete",
+  "pitch": "",
+  "url": "https://supabase-buscarrete.vercel.app/landing.html",
+  "votes": 8
+ },
+ {
+  "slug": "yunta",
+  "name": "Yunta",
+  "pitch": "Yunta arma equipos de founders: la IA lee quién eres, te muestra con quién podrías construir y…",
+  "url": "https://yunta-rho.vercel.app",
+  "votes": 29
+ },
+ {
+  "slug": "functional-longevity-intelligence",
+  "name": "Functional Longevity Intelligence",
+  "pitch": "Functional Longevity Intelligence: pausas activas interactivas y seguimiento experimental del…",
+  "url": "https://oktopusxr.github.io/functional-longevity-intelligence/",
+  "votes": 0
+ },
+ {
+  "slug": "divider",
+  "name": "Divider",
+  "pitch": "Divider — La cuenta es de la mesa.",
+  "url": "https://divider-builderday.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "drift",
+  "name": "DRIFT",
+  "pitch": "Place a word in 2D space. Reveal how far your mind drifts from the room.",
+  "url": "https://drift-builderday.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "pudunardo",
+  "name": "Pudunardo",
+  "pitch": "Un pequeño pudú. Un bosque inmenso. Explora la selva valdiviana en este arcade de supervivencia de…",
+  "url": "https://pudunardo.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "dibuja-con-que-destruirla",
+  "name": "Dibuja con qué destruirla",
+  "pitch": "Dibuja cualquier cosa. Cobra peso, le cae encima a una página web y la hace pedazos.",
+  "url": "https://dibuja-y-destruye.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "tiburon-ia",
+  "name": "Tiburón IA",
+  "pitch": "Haz tu pitch frente a 4 jurados con inteligencia artificial.",
+  "url": "https://shark-ai-hackathon.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "madriguera",
+  "name": "Madriguera",
+  "pitch": "Escribe un tema absurdo y en segundos tienes una micro-lección animada para compartir.",
+  "url": "https://madriguera-sh.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "mystic-hordes",
+  "name": "Mystic Hordes",
+  "pitch": "Survivors-like para web y celular: muévete, el héroe ataca solo y sobrevive a hordas de criaturas…",
+  "url": "https://mystic-hordes.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "reflex-arena",
+  "name": "Reflex Arena",
+  "pitch": "",
+  "url": "https://reflex-arena-supabase.onrender.com",
+  "votes": 1
+ },
+ {
+  "slug": "crear-cd-mix-lmm",
+  "name": "Crear CD Mix_LMM",
+  "pitch": "",
+  "url": "https://cd-mix-lmm.vercel.app/",
+  "votes": 16
+ },
+ {
+  "slug": "socratesfront",
+  "name": "SocratesFront",
+  "pitch": "",
+  "url": "https://socrates-front-hackathon.vercel.app/login",
+  "votes": 0
+ },
+ {
+  "slug": "verificador-ateniense",
+  "name": "Verificador Ateniense",
+  "pitch": "Una noticia, todos los medios, tu criterio.",
+  "url": "https://verificador-ateniense.vercel.app",
+  "votes": 14
+ },
+ {
+  "slug": "femality",
+  "name": "Femality",
+  "pitch": "Seguimiento femenino cálido y privado para cada etapa de tu vida, con calendario, registro diario…",
+  "url": "https://femality-production.up.railway.app/",
+  "votes": 4
+ },
+ {
+  "slug": "happy-roomie",
+  "name": "Happy Roomie",
+  "pitch": "Como la nota de Uber, pero para roomies. Divide las tareas del depto y construye tu reputación.",
+  "url": "https://happy-roomie-hackathon-supabase.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "memefinder",
+  "name": "MemeFinder",
+  "pitch": "",
+  "url": "https://memefinder-rose.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "puentedigital",
+  "name": "PuenteDigital",
+  "pitch": "Conectamos tu negocio con el futuro digital. Academia, mentores y acompañamiento para implementar…",
+  "url": "https://puentedigital-sooty.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "redemocrate-the-ai",
+  "name": "Redemocrate the AI",
+  "pitch": "Guía interactiva para quien ya usa IA todos los días pero se quedó en el chat básico. Eliges un…",
+  "url": "https://supaproyect.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "redylive",
+  "name": "RedyLive",
+  "pitch": "Descubre con quién cuentas cuando más lo necesitas. Simulacros de emergencia en tiempo real para…",
+  "url": "https://redylive.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "post-mortem",
+  "name": "Post Mortem",
+  "pitch": "",
+  "url": "https://postmortem-green.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "apagon",
+  "name": "APAGÓN",
+  "pitch": "Santiago se quedó a oscuras. Tienen 90 segundos para devolverle la luz. Un juego cooperativo para…",
+  "url": "https://apagon-santiago.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "lovaibug",
+  "name": "LOVAIBUG",
+  "pitch": "En 2187 los agentes ya no buscan conquistas. Buscan una vida.",
+  "url": "https://lovaibug.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "alma",
+  "name": "ALMA",
+  "pitch": "ALMA nace como una herramienta de accesibilidad para personas ciegas o con baja visión: transforma…",
+  "url": "https://alma-olive-chi.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "orbita",
+  "name": "ÓRBITA",
+  "pitch": "",
+  "url": "https://atenphysicist.github.io/orbita/",
+  "votes": 9
+ },
+ {
+  "slug": "siembrachile",
+  "name": "SiembraChile",
+  "pitch": "Elige tu ciudad en Chile y descubre qué verduras de la canasta básica sembrar y cuándo, cruzando…",
+  "url": "https://siembrachile.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "open-lex-search",
+  "name": "Open Lex Search",
+  "pitch": "Busca jurisprudencia chilena del Poder Judicial por significado, no solo por palabras.",
+  "url": "https://open-lex-search-production.up.railway.app",
+  "votes": 8
+ },
+ {
+  "slug": "gym-frik-conquista-el-gym",
+  "name": "Gym Frik: conquista el gym",
+  "pitch": "Haz reps con el pulgar, desafía a toda la sala y conquista las plazas de Santiago en vivo. ¿Quién…",
+  "url": "https://gym-frik.vercel.app",
+  "votes": 11
+ },
+ {
+  "slug": "primal",
+  "name": "Primal",
+  "pitch": "Tus hábitos crean a tu personaje",
+  "url": "https://nutripet-eight.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "turnogo",
+  "name": "TurnoGo",
+  "pitch": "Saca tu turno desde el celular y espera donde quieras. Sin descargar nada.",
+  "url": "https://supabase-virid-nine.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "caras-y-gestos-live",
+  "name": "Caras y Gestos Live",
+  "pitch": "Plataforma de charadas multijugador en vivo",
+  "url": "https://caras-gestos-live.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "jardin-de-huellas",
+  "name": "Jardín de huellas",
+  "pitch": "Un jardín tranquilo para recordar la historia de una mascota querida.",
+  "url": "https://jardin-de-recuerdos-nine.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "brote",
+  "name": "Brote",
+  "pitch": "Brote es la mascota pixel de tu equipo: crece cuando registran las intervenciones a tiempo.",
+  "url": "https://hackathon-supabase-five.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "procedural-livery-radar",
+  "name": "Procedural Livery Radar",
+  "pitch": "",
+  "url": "https://procedural-livery-radar.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "pesca-del-dia",
+  "name": "Pesca del Día",
+  "pitch": "Lo que llegó hoy al puerto de Manta, en vivo.",
+  "url": "https://pesca-del-dia-manta.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "pupusa",
+  "name": "Pupusa",
+  "pitch": "Pupusa — a little world of adorable chaos. Create creatures with AI and watch them live together…",
+  "url": "https://pupusa-two.vercel.app/",
+  "votes": 52
+ },
+ {
+  "slug": "tridi-texto-a-objetos-3d",
+  "name": "Tridi: texto a objetos 3D",
+  "pitch": "Escribe una idea y obtén un objeto 3D que puedes girar, descargar y compartir.",
+  "url": "https://tridi-zeta.vercel.app",
+  "votes": 76
+ },
+ {
+  "slug": "ya-llego-el-agua",
+  "name": "¿Ya llegó el agua?",
+  "pitch": "Descubre si ya volvió el agua en tu sector de Manta con reportes de tus vecinos.",
+  "url": "https://pruebadeaplicaciones2023-oss.github.io/Ya-llego-el-agua/",
+  "votes": 31
+ },
+ {
+  "slug": "del-puerto-al-cielo",
+  "name": "Del Puerto al Cielo",
+  "pitch": "",
+  "url": "https://del-puerto-al-cielo.vercel.app/",
+  "votes": 18
+ },
+ {
+  "slug": "playa-manta",
+  "name": "Playa Manta",
+  "pitch": "Juega en vivo con toda la playa: camina, chatea, pesca atunes y llenen juntos la lancha para…",
+  "url": "https://playa-manta.vercel.app",
+  "votes": 51
+ },
+ {
+  "slug": "human-exe",
+  "name": "HUMAN.exe",
+  "pitch": "Experimento social en vivo: el público vota desde el móvil, ve la información nueva y descubre…",
+  "url": "https://human-exe-rho.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "ya-mismo",
+  "name": "Ya Mismo",
+  "pitch": "Mapa colaborativo en tiempo real de cortes de agua y luz. Nace en Manta, Ecuador, para cualquier…",
+  "url": "https://ya-mismo.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "clubes-campus",
+  "name": "Clubes Campus",
+  "pitch": "Descubre actividades universitarias, suma puntos por asistir y prueba cómo canjearlos por…",
+  "url": "https://clubes-campus-manta.vercel.app/",
+  "votes": 17
+ },
+ {
+  "slug": "lienzo-vivo",
+  "name": "Lienzo Vivo",
+  "pitch": "Un lienzo de 64×64 compartido en tiempo real. Escanea el QR, elige un color y pinta un píxel cada…",
+  "url": "https://lienzo-vivo.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "scamlab",
+  "name": "ScamLab",
+  "pitch": "Analiza mensajes sospechosos y reconoce señales de estafa con ScamLab.",
+  "url": "https://hackaton-supabase-2026.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "alertaviva",
+  "name": "AlertaViva",
+  "pitch": "AlertaViva: prevención, monitoreo y respuesta comunitaria ante inundaciones en Ecuador.",
+  "url": "https://alertaviva.vercel.app",
+  "votes": 10
+ },
+ {
+  "slug": "turnoya",
+  "name": "TurnoYa",
+  "pitch": "Fila virtual con QR en tiempo real: escanea, toma tu turno desde el celular y mira en vivo cuántas…",
+  "url": "https://turnoya-theta.vercel.app",
+  "votes": 10
+ },
+ {
+  "slug": "hay-fila",
+  "name": "¿Hay fila?",
+  "pitch": "Consulta y comparte avisos recientes de filas para almorzar en Manta.",
+  "url": "https://hay-fila-manta.vercel.app/",
+  "votes": 26
+ },
+ {
+  "slug": "encebollado-rush",
+  "name": "Encebollado Rush",
+  "pitch": "Un juego de cocina contrarreloj ambientado en Manta, Ecuador.",
+  "url": "https://encebollado-rush-fd8c44c2.vercel.app",
+  "votes": 25
+ },
+ {
+  "slug": "turnoya-2",
+  "name": "TurnoYa",
+  "pitch": "",
+  "url": "https://turnos-ya-blush.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "fisura",
+  "name": "Fisura",
+  "pitch": "Fisura — reporte ciudadano de daños estructurales en Ecuador.",
+  "url": "https://hackathon-supabase-7ehm.vercel.app/cuenta?tab=login",
+  "votes": 33
+ },
+ {
+  "slug": "escape-de-la-mancha",
+  "name": "Escape de La Mancha",
+  "pitch": "Escribe para sobrevivir. Escapa de La Mancha de Tinta en una carrera de terror multijugador en…",
+  "url": "https://escape-de-la-mancha.vercel.app/",
+  "votes": 73
+ },
+ {
+  "slug": "punto-verde-manta",
+  "name": "Punto Verde Manta",
+  "pitch": "Mapa en vivo para reportar, adoptar y limpiar puntos de basura en Manta, Ecuador.",
+  "url": "https://punto-verde-manta.vercel.app",
+  "votes": 56
+ },
+ {
+  "slug": "pinbox",
+  "name": "PinBox",
+  "pitch": "",
+  "url": "https://pin-box-alpha.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "salvabite",
+  "name": "salvabite",
+  "pitch": "",
+  "url": "https://salvabite.vercel.app/",
+  "votes": 14
+ },
+ {
+  "slug": "qr-vital-tu-qr-de-emergencia-que-avisa",
+  "name": "QR Vital: tu QR de emergencia que avisa",
+  "pitch": "Ficha médica con QR. Si alguien lo escanea en una emergencia, ve alergias y contactos, recibe guía…",
+  "url": "https://qr-vital.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "vericam",
+  "name": "VeriCam",
+  "pitch": "Convierte cualquier cámara en vigilancia con IA 100% local y sella cada alerta en Solana y…",
+  "url": "https://vericam.codidevs.com",
+  "votes": 23
+ },
+ {
+  "slug": "holdmysign",
+  "name": "HoldMySign",
+  "pitch": "Personas reales sosteniendo tu cartel, donde quieras.",
+  "url": "https://holdmysign.uxnodes.com/",
+  "votes": 21
+ },
+ {
+  "slug": "reporadar",
+  "name": "RepoRadar",
+  "pitch": "Describe what you want to build in plain language and discover the closest GitHub repositories…",
+  "url": "https://reporadar-henna.vercel.app/",
+  "votes": 34
+ },
+ {
+  "slug": "resq-red-inteligente-de-asistencia-segur",
+  "name": "resq-red-inteligente-de-asistencia-segur",
+  "pitch": "",
+  "url": "https://resq-asistencia-segura.vercel.app/",
+  "votes": 15
+ },
+ {
+  "slug": "mareamarket",
+  "name": "MareaMarket",
+  "pitch": "",
+  "url": "https://mareamarket.vercel.app",
+  "votes": 9
+ },
+ {
+  "slug": "hay-equipo",
+  "name": "¿Hay equipo?",
+  "pitch": "¿Sale peloteo? Pasa el enlace por WhatsApp y mira quién va y cuántos faltan. Hecho en Manta para…",
+  "url": "https://hay-equipo-manta.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "playlearn",
+  "name": "PlayLearn",
+  "pitch": "Convierte apuntes en misiones educativas interactivas en 3D.",
+  "url": "https://playlearn-builderday.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "pasaprueba",
+  "name": "PasaPrueba",
+  "pitch": "PasaPrueba: descubre qué bloquea la entrega de tu software y deja evidencia de lo que probaste.",
+  "url": "https://pasaprueba.vercel.app/",
+  "votes": 34
+ },
+ {
+  "slug": "traza",
+  "name": "Traza",
+  "pitch": "Dibuja tu cuarto a escala y comprueba si tus muebles caben antes de moverlos.",
+  "url": "https://traza-phi.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "db-rush",
+  "name": "DB Rush ⚡",
+  "pitch": "Corta rayos de energía, atrapa el Rayo Dorado x2 y esquiva los bugs antes de que corrompan la base…",
+  "url": "https://db-rush.vercel.app/",
+  "votes": 31
+ },
+ {
+  "slug": "memories",
+  "name": "Memories",
+  "pitch": "Open a room for a birthday, wedding or farewell, share one link, and premiere everyone&#x27;s…",
+  "url": "https://memories-ten-drab.vercel.app",
+  "votes": 10
+ },
+ {
+  "slug": "phish-or-fail",
+  "name": "Phish or Fail",
+  "pitch": "Simulador educativo de supervivencia digital con misiones ficticias inspiradas en Ecuador.",
+  "url": "https://phish-or-fail.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "turnolisto",
+  "name": "TurnoListo",
+  "pitch": "Cubre un turno sin cruzarte con clases. TurnoListo encuentra compañeros disponibles y confirma el…",
+  "url": "https://turnolisto-rosy.vercel.app/",
+  "votes": 12
+ },
+ {
+  "slug": "movecard",
+  "name": "MoveCard",
+  "pitch": "MoveCard: paga y recarga tu transporte público en Manta desde tu teléfono.",
+  "url": "https://movecard.vercel.app",
+  "votes": 11
+ },
+ {
+  "slug": "microquest",
+  "name": "MicroQuest",
+  "pitch": "MicroQuest: explora tu ciudad como un videojuego. Descubre lugares, completa misiones y gana puntos.",
+  "url": "https://microquest-xi.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "arcadia",
+  "name": "Arcadia",
+  "pitch": "Arcadia: arena pixel art multijugador. PvP con reglas que la IA reescribe en vivo, y misiones…",
+  "url": "https://arcadia-eta-ebon.vercel.app",
+  "votes": 42
+ },
+ {
+  "slug": "ayuda-cerca",
+  "name": "Ayuda Cerca",
+  "pitch": "Encuentra centros de acopio, refugios y puntos de alimentación en Ecuador.",
+  "url": "https://ayuda-cerca-psi.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "complex-artifacts",
+  "name": "Complex Artifacts",
+  "pitch": "Define un resultado y Complex Artifacts organiza un equipo de agentes, ejecuta tareas en paralelo…",
+  "url": "https://complex-artifacts.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "yetipure",
+  "name": "YetiPure",
+  "pitch": "Live social feed of real-world clean water, beach cleanup, and eco acts from Manta and beyond.",
+  "url": "https://samuelcampozano.github.io/THE-YETI-app/",
+  "votes": 7
+ },
+ {
+  "slug": "sin-pistas",
+  "name": "Sin Pistas",
+  "pitch": "",
+  "url": "https://sin-pistas-supabase.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "devquest",
+  "name": "DevQuest",
+  "pitch": "DevQuest: analyze your repositories, uncover engineering weaknesses, and level up with…",
+  "url": "https://devquest-beta.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "cleardom",
+  "name": "ClearDOM",
+  "pitch": "",
+  "url": "https://cleardom.onrender.com",
+  "votes": 6
+ },
+ {
+  "slug": "mira-arriba",
+  "name": "Mira Arriba",
+  "pitch": "Convierte un espacio lleno de desconocidos en una oportunidad para conocer personas reales.",
+  "url": "https://look-up-virid.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "snapclash",
+  "name": "SnapClash",
+  "pitch": "Toma fotos de cualquier objeto o persona, la IA las convierte en cartas de batalla con habilidades…",
+  "url": "https://snapclash-plum.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "careloop",
+  "name": "CareLoop",
+  "pitch": "CareLoop: citas y medicamentos de tu familia, a tiempo.",
+  "url": "https://careloop-six-teal.vercel.app/",
+  "votes": 14
+ },
+ {
+  "slug": "tendido",
+  "name": "Tendido",
+  "pitch": "",
+  "url": "https://tendidomantasupabase.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "funeral-de-las-ideas",
+  "name": "Funeral de las Ideas",
+  "pitch": "Un cementerio para las ideas que merecen una segunda oportunidad.",
+  "url": "https://funeral-de-las-ideas.onrender.com",
+  "votes": 10
+ },
+ {
+  "slug": "flotaaldia",
+  "name": "FlotaAlDía",
+  "pitch": "El historial de mantenimiento de tus camiones, siempre al día.",
+  "url": "https://flotaaldia-liart.vercel.app/",
+  "votes": 16
+ },
+ {
+  "slug": "mesaya",
+  "name": "MesaYa",
+  "pitch": "MesaYa convierte cada mesa en un punto de venta: el cliente pide desde su móvil y la cocina recibe…",
+  "url": "https://mesaya-brown.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "tuna-green-flag",
+  "name": "TUNA GREEN FLAG",
+  "pitch": "Verificación automatizada en tiempo real sobre SRI, Función Judicial y SUPA con Supabase Realtime…",
+  "url": "https://tuna-green-flag.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "carnet-veterinario-alitasck",
+  "name": "Carnet veterinario AlitasCk",
+  "pitch": "",
+  "url": "https://megalahes.github.io/carnet-veterinario-alitasck/",
+  "votes": 1
+ },
+ {
+  "slug": "alertamanta",
+  "name": "AlertaManta",
+  "pitch": "AlertaManta conecta a la ciudadanía para reportar y dar seguimiento a los problemas urbanos de…",
+  "url": "https://alertamanta.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "sidequest",
+  "name": "SideQuest",
+  "pitch": "Tu ciudad tiene misiones para ti. Explora Manta, resuelve desafíos y colecciona aventuras con…",
+  "url": "https://danieluuu1.github.io/SideQuest/",
+  "votes": 8
+ },
+ {
+  "slug": "skillforge",
+  "name": "SkillForge",
+  "pitch": "Plataforma de aprendizaje gamificado: completa misiones, gana XP, sube de nivel y escala en el…",
+  "url": "https://skillforge-woad.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "brotito",
+  "name": "Brotito",
+  "pitch": "Cada vaso hace crecer tu árbol. Tu pequeño ritual diario para registrar el agua que tomas.",
+  "url": "https://brotito-emily-hidratacion.emilyperez710.chatgpt.site",
+  "votes": 6
+ },
+ {
+  "slug": "pasa",
+  "name": "pasa",
+  "pitch": "Comparte archivos por QR, directo entre dispositivos. Sin nube, sin cuentas, con clave opcional.",
+  "url": "https://pasa-nu.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "moodmap",
+  "name": "MoodMap",
+  "pitch": "Un mapa emocional anónimo y en tiempo real que muestra cómo se siente cada zona del evento.",
+  "url": "https://moodmap-builderday.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "rifa-viva",
+  "name": "Rifa Viva",
+  "pitch": "Rifas en vivo con sorteo verificable, impulsadas por Supabase.",
+  "url": "https://supabase-hackethon.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "cazaestafas",
+  "name": "CazaEstafas",
+  "pitch": "¿Te llegó un SMS, WhatsApp o correo falso? Sube la captura y míralo en el radar en tiempo real.…",
+  "url": "https://cazaestafas.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "huellitas-manta",
+  "name": "Huellitas Manta",
+  "pitch": "Imprime un cartel con QR para tu mascota perdida. Quien la vea escanea el código y te avisa al…",
+  "url": "https://huellitasmanta.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "vendiapp",
+  "name": "VendiAPP",
+  "pitch": "VendiAPP: ventas, caja, inventario, clientes y precios para tiendas y microempresas, con Supabase.",
+  "url": "https://vendiapp-delta.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "boleteria-ecuador",
+  "name": "Boletería Ecuador",
+  "pitch": "Buses locales con pase QR y boletos interprovinciales en Ecuador.",
+  "url": "https://boletos-web-45o.pages.dev",
+  "votes": 1
+ },
+ {
+  "slug": "agenda-comun",
+  "name": "Agenda Común",
+  "pitch": "Una agenda unificada para descubrir, organizar y compartir eventos de tu comunidad.",
+  "url": "https://ninety-minutes-nu.vercel.app",
+  "votes": 8
+ },
+ {
+  "slug": "rio-vivo",
+  "name": "RÍO VIVO",
+  "pitch": "",
+  "url": "https://rio-vivo-liart.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "vigia-azul",
+  "name": "Vigía Azul",
+  "pitch": "Consulta alertas de lluvia y crecidas, y reporta incidentes en tu zona.",
+  "url": "https://viguia-azul.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "costa-viva",
+  "name": "Costa Viva",
+  "pitch": "Costa Viva conecta a San Jacinto, San Alejo y San Clemente para informar y dar seguimiento a las…",
+  "url": "https://costa-viva-1a1c7.web.app/",
+  "votes": 0
+ },
+ {
+  "slug": "keda",
+  "name": "KEDA",
+  "pitch": "Ofertas de comida en Manta, Manabí.",
+  "url": "https://keda-proyectt.onrender.com/",
+  "votes": 6
+ },
+ {
+  "slug": "inwu",
+  "name": "InWU",
+  "pitch": "",
+  "url": "https://inwu.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "relevo",
+  "name": "Relevo",
+  "pitch": "Coordina cupos, avisos de salud y llegadas a albergues para personas y mascotas.",
+  "url": "https://relevo-one-topaz.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "cantera",
+  "name": "Cantera",
+  "pitch": "Crea tu perfil, muestra tu talento y conecta con clubes y representantes de todo Ecuador.",
+  "url": "https://cantera-sigma.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "algrano",
+  "name": "AlGrano",
+  "pitch": "Pega el chat del grupo y obtén solo lo que importa: pagos, fechas, cosas que llevar y menciones.",
+  "url": "https://algrano-chi.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "cuantomecuesta",
+  "name": "¿CuántoMeCuesta?",
+  "pitch": "Publica tu necesidad, recibe cotizaciones de profesionales y compara precios, propuestas y tiempos…",
+  "url": "https://cuantomecuesta-mvp.vercel.app/register",
+  "votes": 0
+ },
+ {
+  "slug": "hackathon-diary",
+  "name": "Hackathon Diary",
+  "pitch": "Your hackathon, replayed as your portfolio. A live diary of the night: moments, commits, voice…",
+  "url": "https://rbee-supabase.vercel.app",
+  "votes": 18
+ },
+ {
+  "slug": "beat-by-beat",
+  "name": "Beat by Beat",
+  "pitch": "Everyone controls one beat. Together, you make the loop.",
+  "url": "https://bxb.lgtm.build/",
+  "votes": 10
+ },
+ {
+  "slug": "roach-hunter-nyc",
+  "name": "Roach Hunter NYC",
+  "pitch": "Take contracts. Crunch roaches. Rule the city.",
+  "url": "https://roach-hunter.vercel.app/",
+  "votes": 18
+ },
+ {
+  "slug": "kinnect",
+  "name": "Kinnect",
+  "pitch": "Meet the right people. Remember every conversation. Find your people at every tech meetup with…",
+  "url": "https://kinnect08.vercel.app",
+  "votes": 22
+ },
+ {
+  "slug": "factory-os",
+  "name": "Factory OS",
+  "pitch": "",
+  "url": "https://supabase-90-minute-hackathon.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "actkidvities-reimagined",
+  "name": "Actkidvities Reimagined",
+  "pitch": "Ask in your own words to find kids’ activities, events, birthday spots, and gifts around NYC and…",
+  "url": "https://actkidvities-reimagined.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "human-made",
+  "name": "Human Made",
+  "pitch": "One canvas. One human. 15 seconds. Make something by hand, together.",
+  "url": "https://human-made-live.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "emotionaldrama",
+  "name": "EmotionalDrama",
+  "pitch": "A private face reader that turns visible expressions into seven moods and gives you words for the…",
+  "url": "https://emotionaldrama.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "alibi-the-murder-mystery-that-makes-net",
+  "name": "Alibi: the murder mystery that makes net",
+  "pitch": "A live AI murder mystery for networking events, office parties and game night. Everyone's a…",
+  "url": "https://alibi-kappa-nine.vercel.app",
+  "votes": 44
+ },
+ {
+  "slug": "rent-scam-shield",
+  "name": "Rent Scam Shield",
+  "pitch": "Paste a rental listing and get a 0–100 scam risk score with the evidence behind it.",
+  "url": "https://rent-scam-shield.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "the-last-lan-party",
+  "name": "The Last LAN Party",
+  "pitch": "A retro networking puzzle about getting the old Minecraft crew back online.",
+  "url": "https://last-lan-party.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "local-lens",
+  "name": "Local Lens",
+  "pitch": "See what breaks before you commit. Simulate international expansion risks across global sports…",
+  "url": "https://local-lens-orcin-delta.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "diffy-see-where-your-ai-agents-disagree",
+  "name": "Diffy: see where your AI agents disagree",
+  "pitch": "Diffy is shared memory for AI coding agents. Compare what Claude Code and Codex remember, see…",
+  "url": "https://memory-diff.vercel.app/",
+  "votes": 17
+ },
+ {
+  "slug": "bridge-buddies",
+  "name": "Bridge Buddies",
+  "pitch": "Bridge Buddies pairs international and domestic university students for low-pressure, in-person…",
+  "url": "https://bridge-buddies-web.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "scanmon",
+  "name": "SCANMON",
+  "pitch": "Scan anything into a Pokémon. Point your camera at real objects and play as them in 3D.",
+  "url": "https://scanmon.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "ghostwall",
+  "name": "Ghostwall",
+  "pitch": "Anonymous live wall. No sign-up.",
+  "url": "https://ghostwall-six.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "santa-clown",
+  "name": "Santa Clown",
+  "pitch": "A cheeky Santa clown who reads your mind, tells terrible jokes and runs entirely in your browser.",
+  "url": "https://santa-clown.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "crowd-dx-diagnose-a-mystery-patient-tog",
+  "name": "Crowd Dx: diagnose a mystery patient tog",
+  "pitch": "A live group game. Host a room, reveal clues about a fictional patient one at a time, and watch…",
+  "url": "https://crowd-dx.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "shirtslot",
+  "name": "ShirtSlot",
+  "pitch": "Buy and sell ad placements on one standard printed T-shirt.",
+  "url": "https://shirtslot.vercel.app/",
+  "votes": 14
+ },
+ {
+  "slug": "block-recap-26",
+  "name": "Block Recap '26",
+  "pitch": "Your NYC block",
+  "url": "https://jonchan420.github.io/block-recap/",
+  "votes": 1
+ },
+ {
+  "slug": "space-sloth",
+  "name": "Space Sloth",
+  "pitch": "",
+  "url": "https://cosmo-sloth.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "crowd-pulse",
+  "name": "Crowd Pulse",
+  "pitch": "A live crowd-reaction wall. Scan, tap an emoji, and ask a question.",
+  "url": "https://www.crowdpulse.dev/",
+  "votes": 0
+ },
+ {
+  "slug": "ipozero",
+  "name": "IPOZero",
+  "pitch": "",
+  "url": "https://ipozero.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "pet-thoughts-a-multiplayer-home-full-of",
+  "name": "Pet Thoughts: a multiplayer home full of",
+  "pitch": "Join from your phone, pick a gamertag and walk around a shared 3D NYC highrise or beach villa.…",
+  "url": "https://pet-thoughts-sable.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "protein-per-dollar",
+  "name": "Protein Per Dollar",
+  "pitch": "Snap any restaurant menu or pick an NYC spot. Instant Vision AI ranks every dish by grams of…",
+  "url": "https://supabase-builder-day-eight.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "hail-a-copter",
+  "name": "Hail a Copter",
+  "pitch": "",
+  "url": "https://rush-hour-raiders.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "thrift-viber",
+  "name": "Thrift Viber",
+  "pitch": "",
+  "url": "https://archive-shopper.foundsome-launch.workers.dev/?v=photo-model-3\\u0026utm_source=chatgpt.com",
+  "votes": 0
+ },
+ {
+  "slug": "shared-collection-room",
+  "name": "Shared Collection Room",
+  "pitch": "Browse, share, and arrange collection rooms together.",
+  "url": "https://collection-room-live.surge.sh/",
+  "votes": 0
+ },
+ {
+  "slug": "split-or-steal-nyc",
+  "name": "Split or Steal: NYC",
+  "pitch": "Who does the dishes? Get paired, split or steal, live with it.",
+  "url": "https://builderday-nyc.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "playswarm",
+  "name": "PlaySwarm",
+  "pitch": "Build a platformer level, run 50 bots, and verify geometry fixes.",
+  "url": "https://playswarm.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "coo-preme-court-of-new-york",
+  "name": "Coo-preme Court of New York",
+  "pitch": "File hot takes and serve on Judge Pigeon’s jury.",
+  "url": "https://coo-preme-court.vercel.app/court",
+  "votes": 3
+ },
+ {
+  "slug": "policy-atlas",
+  "name": "Policy Atlas",
+  "pitch": "",
+  "url": "https://supabase-builderday.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "the-floor",
+  "name": "The Floor",
+  "pitch": "A live prediction market for the room: get 1,000 play coins, bet YES or NO, and watch prices move…",
+  "url": "https://supabasecodex.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "givecommons",
+  "name": "GiveCommons",
+  "pitch": "Discover nonprofits, read their stories and donate directly on GiveCommons.",
+  "url": "https://goodcause-funding-hub.lovable.app/",
+  "votes": 14
+ },
+ {
+  "slug": "pigeon-post",
+  "name": "Pigeon Post",
+  "pitch": "Fly a pigeon over New York at dusk. Leave a kind note for a stranger, then fly through the beams…",
+  "url": "https://pigeon-post-nyc.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "plot-twist",
+  "name": "Plot Twist",
+  "pitch": "Your friend group",
+  "url": "https://groupsocial.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "ourtube",
+  "name": "OurTube",
+  "pitch": "See which friends watched a video, send it with a note, and get one video to watch together. A…",
+  "url": "https://supabase-hack-2026.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "citydiary",
+  "name": "CityDiary",
+  "pitch": "Your New York diary as a 3D city: rank food spots, save memories and photos, and compare with…",
+  "url": "https://citydiary.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "supagraph-is-it-20-sources-or-one-sour",
+  "name": "supagraph: is it 20 sources, or one sour",
+  "pitch": "A claim provenance graph for AI agents. It traces who took a claim from whom and what changed on…",
+  "url": "https://supagraph-five.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "your-block-1925",
+  "name": "Your Block, 1925",
+  "pitch": "",
+  "url": "https://yourblock-ten.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "marimowiz",
+  "name": "MarimoWiz",
+  "pitch": "Interactive Marimo notebooks paired with blocking Socratic warm-ups, deterministic ElevenLabs…",
+  "url": "https://marimowiz.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "chroma",
+  "name": "CHROMA",
+  "pitch": "Sculpt a galaxy. Bring your colors together. CHROMA is a shared cosmic playground.",
+  "url": "https://chroma-cosmos.onrender.com/",
+  "votes": 4
+ },
+ {
+  "slug": "tomodachi-desktop-your-friends-living",
+  "name": "Tomodachi Desktop: your friends, living",
+  "pitch": "Tiny chibi friends walk along the bottom of your screen and act out what each friend is doing…",
+  "url": "https://melocule.github.io/tomodachi-desktop/",
+  "votes": 4
+ },
+ {
+  "slug": "family-tapes",
+  "name": "Family Tapes",
+  "pitch": "A weekly cassette tape of your family",
+  "url": "https://shrutimdas.github.io/family-voice-mail/",
+  "votes": 3
+ },
+ {
+  "slug": "rooted",
+  "name": "Rooted",
+  "pitch": "A gentler dating app for people who are healing and growing. Connect through honest words, reveal…",
+  "url": "https://katevalent-blip.github.io/Rooted/",
+  "votes": 0
+ },
+ {
+  "slug": "crates",
+  "name": "Crates",
+  "pitch": "Dig through your friends' playlists, shuffle them with yours, and find songs you'll love.",
+  "url": "https://crates-web-iota.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "dumpster-tinder",
+  "name": "Dumpster Tinder",
+  "pitch": "Good stuff. Bad pickup lines. Find pre-loved things near you, hear their personality, and give…",
+  "url": "https://dumpster-tinder.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "pocha",
+  "name": "Pocha",
+  "pitch": "Turn any bar into a Korean hunting pocha. Check in with your friends by GPS, see which groups at…",
+  "url": "https://pocha-ashen.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "postgres-party",
+  "name": "Postgres Party",
+  "pitch": "",
+  "url": "https://postgres-party.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "supabase-time-machine",
+  "name": "Supabase Time Machine",
+  "pitch": "Git blame for your Supabase database: a live change log of every insert, update and delete, and…",
+  "url": "https://supabase-time-machine.netlify.app/",
+  "votes": 12
+ },
+ {
+  "slug": "undo-toronto",
+  "name": "Undo Toronto",
+  "pitch": "A shared miniature Toronto. Tap a block to demolish it, then hit Rewind to watch the city replay…",
+  "url": "https://undo-toronto.vercel.app",
+  "votes": 25
+ },
+ {
+  "slug": "quiz-my-notes-turn-your-notes-into-a-qu",
+  "name": "Quiz My Notes: turn your notes into a qu",
+  "pitch": "Upload a PDF of your notes and get a quiz. Bet on how sure you are, and every answer shows the…",
+  "url": "https://quiz-my-notes.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "supamarket-to",
+  "name": "SupaMarket TO",
+  "pitch": "",
+  "url": "https://supamarket-kohl.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "epic-narrator-your-boring-moments-narr",
+  "name": "Epic Narrator: your boring moments, narr",
+  "pitch": "Type a mundane moment. Claude writes an overdramatic script, ElevenLabs voices it like a movie…",
+  "url": "https://epic-mundane.vercel.app",
+  "votes": 17
+ },
+ {
+  "slug": "city-hot-takes",
+  "name": "City Hot Takes",
+  "pitch": "Pick your city, vote on today",
+  "url": "https://city-hot-takes.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "fix-my-week",
+  "name": "Fix my week",
+  "pitch": "Fell behind on your goal? This agent rebuilds your week, and you just tap approve.",
+  "url": "https://ai-productivity-three.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "clinicflow",
+  "name": "ClinicFlow",
+  "pitch": "ClinicFlow: real-time patient check-in and waiting-room management. Make Waiting Worthwhile.",
+  "url": "https://clinicflow-gamma-nine.vercel.app/",
+  "votes": 29
+ },
+ {
+  "slug": "labyrinth",
+  "name": "Labyrinth",
+  "pitch": "",
+  "url": "https://labyrinth-lyart-psi.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "peitho-the-ai-community-manager-for-you",
+  "name": "Peitho: the AI community manager for you",
+  "pitch": "Peitho reads the comments under your Meta ads, answers questions like a helpful human, grades…",
+  "url": "https://peitho-tau.vercel.app/",
+  "votes": 12
+ },
+ {
+  "slug": "find-who-thinks-like-you",
+  "name": "Find who thinks like you",
+  "pitch": "",
+  "url": "https://takes-production-9dmztj.laravel.cloud",
+  "votes": 2
+ },
+ {
+  "slug": "rabbithole-an-ai-lab-for-any-research-a",
+  "name": "Rabbithole: an AI lab for any research a",
+  "pitch": "Pick anything you are curious about. Rabbithole writes a research spec, then opens a lab of AI…",
+  "url": "https://rabbithole-psi-ten.vercel.app",
+  "votes": 10
+ },
+ {
+  "slug": "postgres-o-clock",
+  "name": "Postgres O'Clock",
+  "pitch": "SELECT * FROM crowd;",
+  "url": "https://postgres-oclock.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "supaswap",
+  "name": "SupaSwap",
+  "pitch": "Drop a 10-second card, see who's here live, and swap contacts in one tap. No sign-up. Built at…",
+  "url": "https://swaproom-beta.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "one-mind",
+  "name": "One Mind",
+  "pitch": "An AI that only knows what this room taught it, and shows you why it answered.",
+  "url": "https://one-mind-nine.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "seal",
+  "name": "Seal",
+  "pitch": "Scan your own Supabase project in 30 seconds: prove it",
+  "url": "https://popimpin.github.io/seal/",
+  "votes": 3
+ },
+ {
+  "slug": "sunny-side",
+  "name": "Sunny Side",
+  "pitch": "",
+  "url": "https://supabase-build-day-one.netlify.app/",
+  "votes": 4
+ },
+ {
+  "slug": "afterglow-the-canvas-that-forgets",
+  "name": "Afterglow: the canvas that forgets",
+  "pitch": "A shared pixel canvas where every pixel fades in 5 minutes unless someone repaints it. Paint…",
+  "url": "https://fading-pixel-canvas.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "supabass",
+  "name": "SupaBass",
+  "pitch": "Pick a rascal, draft the Pond Council, and chain ridiculous cards against three monsters. A…",
+  "url": "https://alarivan.github.io/rift-relay/",
+  "votes": 6
+ },
+ {
+  "slug": "brainiac-an-mcp-for-your-second-brain",
+  "name": "Brainiac: An MCP for Your Second Brain",
+  "pitch": "Sync your Claude Code and Codex sessions, GitHub, Notion and Markdown notes into one memory. Chat…",
+  "url": "https://brainiac-nine-neon.vercel.app/",
+  "votes": 28
+ },
+ {
+  "slug": "builder-day-mural",
+  "name": "Builder Day Mural",
+  "pitch": "A collaborative Toronto mural drawn live at Supabase Builder Day.",
+  "url": "https://builder-day-mural.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "space-arena",
+  "name": "Space Arena",
+  "pitch": "",
+  "url": "https://marcoscostadev.github.io/shooter-godot/",
+  "votes": 9
+ },
+ {
+  "slug": "ghosted",
+  "name": "Ghosted",
+  "pitch": "When buyers ask Google",
+  "url": "https://ghosted.mkotsollari.workers.dev",
+  "votes": 1
+ },
+ {
+  "slug": "andmyaxe-you-have-my-sword-and-my-agen",
+  "name": "andmyaxe: You have my sword. And my agen",
+  "pitch": "A shared room where you, your friends, and your AI agents build together. Every session is saved…",
+  "url": "https://axe.denys.me/",
+  "votes": 1
+ },
+ {
+  "slug": "water-free-ai",
+  "name": "Water-Free AI",
+  "pitch": "A live simulation: a 1 MW AI data centre pipes its waste heat into a greenhouse instead of…",
+  "url": "https://waterfree-ai.vercel.app",
+  "votes": 10
+ },
+ {
+  "slug": "vantage-live-earth-tracker",
+  "name": "Vantage: live Earth tracker",
+  "pitch": "A live 3D globe of every active satellite (about 16,900), about 5,500 aircraft and the past day's…",
+  "url": "https://vantage-sage-mu.vercel.app",
+  "votes": 30
+ },
+ {
+  "slug": "whitespace",
+  "name": "WhiteSpace",
+  "pitch": "Turn business data into a living knowledge graph. Discover evidence-backed opportunities hidden…",
+  "url": "https://bizgap-sigma.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "shortline",
+  "name": "Shortline",
+  "pitch": "Live wait times for barbers, clinics and food trucks in Toronto. Pick the shortest line and join…",
+  "url": "https://shortline-two.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "caffeinate",
+  "name": "Caffeinate",
+  "pitch": "The best cafe near you right now, ranked by live votes from Toronto, not by Google stars.",
+  "url": "https://caffeinate.live/",
+  "votes": 37
+ },
+ {
+  "slug": "middvp",
+  "name": "MidDVP",
+  "pitch": "A browser multiplayer arcade racer on the real Don Valley Parkway in Toronto at 1 AM in the rain.…",
+  "url": "https://middvp.onrender.com",
+  "votes": 6
+ },
+ {
+  "slug": "chorus",
+  "name": "CHORUS",
+  "pitch": "Scan the code and hold to sing. Every phone becomes one voice in a live crowd choir, in perfect…",
+  "url": "https://chorus-green.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "virtual-fridge",
+  "name": "Virtual Fridge",
+  "pitch": "Open your virtual fridge and see what to use first, with days left on everything you bought.",
+  "url": "https://virtual-fridge-bice.vercel.app/",
+  "votes": 20
+ },
+ {
+  "slug": "fix-it-queue",
+  "name": "Fix-It Queue",
+  "pitch": "",
+  "url": "https://fix-it-queue-dec10.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "your-recruiter-left-you-on-read",
+  "name": "Your Recruiter Left You on Read",
+  "pitch": "You applied. They read it. Then nothing. Apply with 23 others, live 45 days of hiring in 30…",
+  "url": "https://did-they-ever-reply.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "entry-31",
+  "name": "Entry 31",
+  "pitch": "",
+  "url": "https://mardanisamani-plate-check-app-dcz42n.streamlit.app",
+  "votes": 4
+ },
+ {
+  "slug": "battle-zen-predict-the-anime-fight",
+  "name": "Battle Zen: predict the anime fight",
+  "pitch": "An anime fight simulator you watch with friends. Scan to predict the winner, then watch the seeded…",
+  "url": "https://battle-zen.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "who-s-a-good-city",
+  "name": "Who's a Good City?",
+  "pitch": "Snapchat for pets. Snap your pet, rate pet spots, and see who",
+  "url": "https://whos-a-good-city.vercel.app",
+  "votes": 7
+ },
+ {
+  "slug": "pinthread",
+  "name": "PINTHREAD",
+  "pitch": "Editorial shoppable lookbook. Tap any hotspot pin to discover visually matched pieces via pgvector…",
+  "url": "https://pinthread-ten.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "supafridge",
+  "name": "Supafridge",
+  "pitch": "A shared fridge you can play with: notes, letter magnets, polaroids, a snack match, and a calendar.",
+  "url": "https://supafridge.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "er-waitsource",
+  "name": "ER Waitsource",
+  "pitch": "Toronto ER wait estimates plus live notes from people in the waiting room.",
+  "url": "https://supabase-buildathon.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "penance",
+  "name": "Penance",
+  "pitch": "The court where friends, couples and roommates settle debts with silly forfeits, presided over by…",
+  "url": "https://getpenance.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "toronto-passport",
+  "name": "Toronto Passport",
+  "pitch": "How much of your city have you seen? Stamp neighbourhoods, leave local tips, watch Toronto light…",
+  "url": "https://toronto-passport.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "wish-you-knew",
+  "name": "Wish You Knew",
+  "pitch": "Things people wish they'd known before their first hackathon. Flip through them, then leave one.",
+  "url": "https://wish-you-knew.vercel.app/",
+  "votes": 11
+ },
+ {
+  "slug": "leap",
+  "name": "Leap",
+  "pitch": "Your friends pick what you finally do.",
+  "url": "https://leap-dares.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "commonform",
+  "name": "Commonform",
+  "pitch": "Form HU-1. Complete three humiliating verification items, receive a personalized certificate, and…",
+  "url": "https://commonform.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "6ix-tap-wars",
+  "name": "6ix Tap Wars",
+  "pitch": "Pick a Toronto borough and tap with the room. Every 30-second battle, the winner takes the…",
+  "url": "https://6ix-tap-wars.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "dialed",
+  "name": "DIALED",
+  "pitch": "Beli + Letterboxd for Toronto specialty coffee. Rank cafés head-to-head, log your cup, watch the…",
+  "url": "https://dialed-toronto.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "crowd-canvas",
+  "name": "Crowd Canvas",
+  "pitch": "Draw together, live. Built with Supabase Realtime.",
+  "url": "https://crowd-canvas-three.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "flopscore",
+  "name": "FlopScore",
+  "pitch": "Don't flop. Make a promise, prove it, and build a playful follow-through score with friends. No…",
+  "url": "https://flopscore-builderday.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "hot-bomb-pass-the-bomb-before-it-blows",
+  "name": "HOT BOMB: pass the bomb before it blows",
+  "pitch": "A live party game for the whole room, built on Supabase Realtime. A bomb jumps between the phones…",
+  "url": "https://alisaqi.github.io/hot-bomb/",
+  "votes": 1
+ },
+ {
+  "slug": "community-connections",
+  "name": "Community Connections",
+  "pitch": "",
+  "url": "https://communityconnections.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "agentpool",
+  "name": "Agentpool",
+  "pitch": "Manage coding tasks and connected compute.",
+  "url": "https://supabasebuilder.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "supasecure",
+  "name": "SupaSecure",
+  "pitch": "A live game that teaches Supabase row level security by attacking you.",
+  "url": "https://supa-secure.vercel.app/",
+  "votes": 29
+ },
+ {
+  "slug": "mugshot",
+  "name": "Mugshot",
+  "pitch": "Your mug is your face.",
+  "url": "https://supabase26-hackathon-peter-mugshot.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "hot-takes",
+  "name": "Hot Takes 🔥",
+  "pitch": "",
+  "url": "https://supabase-hackathon-nu.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "pen-fight-3d",
+  "name": "Pen Fight 3D",
+  "pitch": "Flick your pen. Knock theirs off the desk. Real 3D physics, online matchmaking, built on Supabase.",
+  "url": "https://pen-fight-nu.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "fabrik",
+  "name": "Fabrik",
+  "pitch": "Every phone is one ink. Together, the room makes the music.",
+  "url": "https://fabrik-three.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "agents-md-jenga",
+  "name": "AGENTS.md Jenga",
+  "pitch": "Pull bricks out of your AGENTS.md until it's lean, while Postgres blocks the attacks.",
+  "url": "https://jenga-lovat.vercel.app",
+  "votes": 10
+ },
+ {
+  "slug": "galaxy-of-us",
+  "name": "Galaxy of Us",
+  "pitch": "See yourself as light, then release yourself into a shared galaxy.",
+  "url": "https://gig-map.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "studyclash",
+  "name": "StudyClash",
+  "pitch": "Challenge a friend to a live 1v1 study quiz and see what to review together.",
+  "url": "https://studyclash-builder-day.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "dispatch",
+  "name": "Dispatch",
+  "pitch": "One watch. Every AI. Dispatch turns your Pixel Watch into a universal voice remote for Muse,…",
+  "url": "https://dispatch-public.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "fethacat",
+  "name": "Fethacat",
+  "pitch": "Has anyone fed the cat yet? A shared feeding log for your household. Tap once, and everyone sees it.",
+  "url": "https://bl4ck3lk.github.io/fethacat",
+  "votes": 0
+ },
+ {
+  "slug": "ad-faceoff",
+  "name": "Ad Faceoff",
+  "pitch": "A more human way to meet a brand. Compare two creative stories, share a preference, and get back…",
+  "url": "https://hudsholm.github.io/ad-faceoff/",
+  "votes": 2
+ },
+ {
+  "slug": "within-the-second-track",
+  "name": "WITHIN: The Second Track",
+  "pitch": "A playable 3D walk under Toronto’s CN Tower. Follow a streetcar rail into a street within the…",
+  "url": "https://within-second-track.cuddlyigloo3.chatgpt.site/",
+  "votes": 0
+ },
+ {
+  "slug": "park-bouncer",
+  "name": "PARK BOUNCER",
+  "pitch": "PARK BOUNCER — built on Replit. Update this description to reflect the app.",
+  "url": "https://park-bouncer.replit.app",
+  "votes": 9
+ },
+ {
+  "slug": "breaktheice",
+  "name": "BreakTheIce",
+  "pitch": "Find your next gathering, meet a few friendly faces, and arrive feeling like you belong. A warmer…",
+  "url": "https://breaktheice-aii.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "proofly",
+  "name": "Proofly",
+  "pitch": "Publish progress updates and get client approval through one shareable link. No client account…",
+  "url": "https://proofly.panchalkalpesh.workers.dev/",
+  "votes": 1
+ },
+ {
+  "slug": "toronto-roast-map",
+  "name": "Toronto Roast Map",
+  "pitch": "Drop a hot take on Toronto. Vote on the rest.",
+  "url": "https://toronto-roast-map.netlify.app",
+  "votes": 3
+ },
+ {
+  "slug": "tokensanta",
+  "name": "tokenSanta",
+  "pitch": "",
+  "url": "https://token-santa.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "igloo-a-cozy-home-for-your-ai-agents",
+  "name": "igloo: a cozy home for your AI agents",
+  "pitch": "Shared memory, inbox and tasks for your AI agents. Connect Claude Code, Codex or always-on bots…",
+  "url": "https://igloo.harsh-0ba.workers.dev/",
+  "votes": 0
+ },
+ {
+  "slug": "you-pick-i-cook",
+  "name": "You Pick, I Cook",
+  "pitch": "Pick dinner on your lunch break. I'll have it ready when you get home.",
+  "url": "https://you-pick-i-cook-wine.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "supabase-name-app",
+  "name": "supabase-name-app",
+  "pitch": "",
+  "url": "https://supabase-name-app.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "crumbs-clean-up-the-breadcrumbs-in-your",
+  "name": "Crumbs: clean up the breadcrumbs in your",
+  "pitch": "40 tabs open and no idea why? Crumbs turns every tab you abandon into a memory your AI can read:…",
+  "url": "https://kaanacay23-a11y.github.io/crumbs/#",
+  "votes": 0
+ },
+ {
+  "slug": "debatearena",
+  "name": "DebateArena",
+  "pitch": "Ask one question and watch two AI agents argue it out over three rounds, with a neutral AI judge.…",
+  "url": "https://debate-arena-pied.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "pitch-live",
+  "name": "Pitch Live",
+  "pitch": "Send short, anonymous feedback to the pitch that is live right now. The pitcher sees it while…",
+  "url": "https://pitch-please-live.lovable.app",
+  "votes": 0
+ },
+ {
+  "slug": "agent-access-lab",
+  "name": "Agent Access Lab",
+  "pitch": "",
+  "url": "https://agent-access-lab-ux.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "multiplayer-windows-xp",
+  "name": "Multiplayer Windows XP",
+  "pitch": "",
+  "url": "https://multiplayer-xp.wylynko.dev/",
+  "votes": 0
+ },
+ {
+  "slug": "pocket-oasis",
+  "name": "Pocket Oasis",
+  "pitch": "",
+  "url": "https://pocket-oasis.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "cresco",
+  "name": "Cresco",
+  "pitch": "Everything you want. Everything you’re working towards. Every possibility in between.",
+  "url": "https://cresco-brown.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "c-u-r-v-a-t-u-r-e-to",
+  "name": "C U R V A T U R E TO",
+  "pitch": "Curvature TO: live downtown Toronto traffic you can tilt into 3D. Tap anywhere for real drive and…",
+  "url": "https://onemetrictony.github.io/traffic-curvature/",
+  "votes": 0
+ },
+ {
+  "slug": "rippl",
+  "name": "Rippl",
+  "pitch": "Spontaneous, 100% anonymous neighbourhood circles within 200m. No app, WhatsApp-first.",
+  "url": "https://rippl-w10l.onrender.com/",
+  "votes": 0
+ },
+ {
+  "slug": "touch-any-screen",
+  "name": "Touch Any Screen",
+  "pitch": "Turn any laptop screen into a touchscreen with the phone you already own.",
+  "url": "https://miodragmtasic.github.io/touch-any-screen/",
+  "votes": 0
+ },
+ {
+  "slug": "hang-a-wish-decorate-a-tree-together-f",
+  "name": "Hang a Wish 🎄 Decorate a tree together f",
+  "pitch": "Friends and family each hang a wish on one Christmas tree. Your loved one unwraps them all at the…",
+  "url": "https://hangawish.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "pasaporte-sv",
+  "name": "Pasaporte SV",
+  "pitch": "Descubre El Salvador, colecciona sellos digitales y lleva tu aventura en Google Wallet.",
+  "url": "https://pasaporte-sv.vercel.app",
+  "votes": 26
+ },
+ {
+  "slug": "tubutaca-3d",
+  "name": "TuButaca 3D",
+  "pitch": "",
+  "url": "https://tubutaca3d.vercel.app",
+  "votes": 9
+ },
+ {
+  "slug": "signalmind",
+  "name": "SignalMind",
+  "pitch": "Escribí una pregunta sobre cualquier mercado. SignalMind busca fuentes reales, separa hechos de…",
+  "url": "https://signalmind-swart.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "bisnea",
+  "name": "Bisnea",
+  "pitch": "Vende sin gastar en inventario: abrí tu tienda en un minuto y vendé por WhatsApp productos de…",
+  "url": "https://bisnea.loan",
+  "votes": 3
+ },
+ {
+  "slug": "tasklens",
+  "name": "TaskLens",
+  "pitch": "Scope a home repair by looking at it. AI quote, matched pro, escrowed payment.",
+  "url": "https://tasklen.netlify.app/",
+  "votes": 3
+ },
+ {
+  "slug": "snapmenu",
+  "name": "SnapMenu",
+  "pitch": "Snap a photo of your printed menu. AI turns it into a live QR menu your guests order from, and…",
+  "url": "https://snapmenu-ivory.vercel.app/",
+  "votes": 20
+ },
+ {
+  "slug": "mealledger",
+  "name": "MealLedger",
+  "pitch": "Budget meals and price recipes with the real cost of every ingredient.",
+  "url": "https://mealledger-two.vercel.app",
+  "votes": 23
+ },
+ {
+  "slug": "pixelband",
+  "name": "PixelBand",
+  "pitch": "Batalla de bandas pixel art en vivo: el público escanea un QR, toca 4 pads en su celular y la…",
+  "url": "https://pixelband-nine.vercel.app",
+  "votes": 25
+ },
+ {
+  "slug": "taza-a",
+  "name": "Taza A",
+  "pitch": "Una cata a ciegas de café salvadoreño. Votá por las notas que sentís y descubrí cómo probó el…",
+  "url": "https://la-misma-taza.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "splendid-any-system-agent-ready",
+  "name": "Splendid: any system, agent-ready",
+  "pitch": "Splendid turns APIs, MCP servers and websites with no API into tools your AI agent can call over…",
+  "url": "https://splendid.rodrigogarciaguirre.workers.dev/#try",
+  "votes": 22
+ },
+ {
+  "slug": "clicker",
+  "name": "Clicker",
+  "pitch": "Ofrecé un asiento en la ruta que ya hacés o encontrá a alguien que vaya por tu camino. Una demo de…",
+  "url": "https://clicker-kappa-six.vercel.app/",
+  "votes": 61
+ },
+ {
+  "slug": "cota-describe-a-part-get-a-3d-model",
+  "name": "Cota: describe a part, get a 3D model",
+  "pitch": "Cota is a free desktop app for Windows, Mac and Linux that turns a prompt into a 3D design with…",
+  "url": "https://cota-cad.vercel.app/",
+  "votes": 21
+ },
+ {
+  "slug": "unstable-diffusion",
+  "name": "Unstable Diffusion",
+  "pitch": "",
+  "url": "https://unstable-diffusion-gamma.vercel.app/",
+  "votes": 30
+ },
+ {
+  "slug": "queuezero",
+  "name": "QueueZero",
+  "pitch": "Únete a la fila desde tu teléfono. QueueZero conecta clientes y negocios con turnos virtuales en…",
+  "url": "https://queue-zero-ruddy.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "stvoice",
+  "name": "STVoice",
+  "pitch": "STVoice acerca la telefonía empresarial a emprendedores, microempresas y pequeños negocios. Hecho…",
+  "url": "https://stvoice.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "linkedon-studio",
+  "name": "LinkedOn Studio",
+  "pitch": "LinkedOn convierte tus ideas y medios en contenido listo para LinkedIn.",
+  "url": "https://linkedon-studio.vercel.app/",
+  "votes": 17
+ },
+ {
+  "slug": "keyinterests",
+  "name": "KeyInterests",
+  "pitch": "Descubre oportunidades de negocio personalizadas con inteligencia artificial.",
+  "url": "https://key-interests-g7qt.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "zuno",
+  "name": "Zuno",
+  "pitch": "Zuno: Crea un grupo con tus amigos, reciban una misión diaria generada con IA (fotos y preguntas),…",
+  "url": "https://zuno-app-beryl.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "migui",
+  "name": "MiGui",
+  "pitch": "Aprende guitarra sin depender de la vista: cada nota con sonido, voz y una animación del diapasón.",
+  "url": "https://miguitarrita.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "aqui",
+  "name": "Aquí",
+  "pitch": "El centro de conferencias en tu teléfono.",
+  "url": "https://hackathon-sv.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "nexo",
+  "name": "Nexo",
+  "pitch": "Conecta cualquier página o canal y tus agentes lo consultan por un solo MCP.",
+  "url": "https://nexo-ashy-gamma.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "opencity",
+  "name": "OpenCity",
+  "pitch": "Discover the architecture, stories and spaces that shape the world around you.",
+  "url": "https://open-city-nine.vercel.app/",
+  "votes": 26
+ },
+ {
+  "slug": "quien-sos-vos",
+  "name": "¿Quién sos, vos?",
+  "pitch": "",
+  "url": "https://quien-sos-vos.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "ya-sabes",
+  "name": "Ya Sabés",
+  "pitch": "Marcá los acordes que sabés y te mostramos todas las canciones que ya podés tocar.",
+  "url": "https://ya-sabes-eosin.vercel.app/",
+  "votes": 19
+ },
+ {
+  "slug": "n-g-gps",
+  "name": "N&G GPS",
+  "pitch": "",
+  "url": "https://paniaguagabriella3-netizen.github.io/ng-gps/",
+  "votes": 1
+ },
+ {
+  "slug": "chucosv",
+  "name": "ChucoSV",
+  "pitch": "ChucoSV: cazá y derrotá estafas digitales en El Salvador.",
+  "url": "https://chucosv-cazadores.netlify.app",
+  "votes": 7
+ },
+ {
+  "slug": "draive",
+  "name": "drAIve",
+  "pitch": "Simulador de manejo en el navegador: aprendé a usar direccionales, respetar velocidades, carriles…",
+  "url": "https://draive-sv.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "heyxavi-ask-anything-see-it-in-3d",
+  "name": "heyxavi: ask anything, see it in 3D",
+  "pitch": "Ask anything and get it explained as a live 3D model with voice, in a minute.",
+  "url": "https://heyxavi.com",
+  "votes": 11
+ },
+ {
+  "slug": "apex-engineer",
+  "name": "Apex Engineer",
+  "pitch": "Telemetría de carreras LMU + AIM unificada en Supabase, con Claude como tu ingeniero de pista vía…",
+  "url": "https://apex-engineer-zeta.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "mediconnector",
+  "name": "MediConnector",
+  "pitch": "MediConnector conecta a pacientes y familias que necesitan cuidado médico a domicilio para sus…",
+  "url": "https://supabase-medic-connector.deskevinmendez.dev/",
+  "votes": 5
+ },
+ {
+  "slug": "kalei-recap",
+  "name": "Kalei Recap",
+  "pitch": "Tu evento, contado por todos. La IA arma el recap en vivo.",
+  "url": "https://kaleicap.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "buglink",
+  "name": "BugLink",
+  "pitch": "Turn bug screenshots into a Jira-ready ticket with acceptance criteria.",
+  "url": "https://bug-link.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "backtunes",
+  "name": "BackTunes",
+  "pitch": "A whole room taps dots. Math and chords turn the chaos into one smooth background tune.",
+  "url": "https://backtunes.burulabs.com/",
+  "votes": 15
+ },
+ {
+  "slug": "la-palabra-prohibida",
+  "name": "La palabra prohibida",
+  "pitch": "Conseguí que la IA adivine tu palabra en cinco pistas, sin usar las tres palabras prohibidas",
+  "url": "https://palabra-prohibida2-0.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "remindev",
+  "name": "Remindev",
+  "pitch": "Escribe un usuario de GitHub, descubre qué repos están activos, en pausa o abandonados y obtén con…",
+  "url": "https://remin-dev.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "trueque-vecinal",
+  "name": "Trueque Vecinal",
+  "pitch": "",
+  "url": "https://trueque-vecinal-eovuwkp46-langelcornejo42-gmailcoms-projects.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "kitclai",
+  "name": "kitclai",
+  "pitch": "Kitclai entiende tu proyecto, crea documentación útil y responde preguntas sobre tu código desde…",
+  "url": "https://kitclai.netlify.app/",
+  "votes": 7
+ },
+ {
+  "slug": "loteria-guanaca",
+  "name": "Lotería Guanaca",
+  "pitch": "La lotería de siempre con cartas salvadoreñas, en vivo desde el celular.",
+  "url": "https://loteria-guanaca-live.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "healty",
+  "name": "Healty",
+  "pitch": "Healty guarda los medicamentos, las vacunas de tus hijos y las citas médicas de toda tu familia,…",
+  "url": "https://healty-1-six.vercel.app/",
+  "votes": 5
+ },
+ {
+  "slug": "findit-ai",
+  "name": "FindIt AI",
+  "pitch": "Publica objetos perdidos o encontrados y recibe posibles coincidencias en tu comunidad.",
+  "url": "https://finditai-tau.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "prontify",
+  "name": "Prontify",
+  "pitch": "",
+  "url": "https://lovely-pegasus-10e20c.netlify.app/",
+  "votes": 1
+ },
+ {
+  "slug": "cuanto-falta",
+  "name": "¿Cuánto Falta?",
+  "pitch": "",
+  "url": "https://cuantofalta-seven.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "harlequins",
+  "name": "Harlequins",
+  "pitch": "Harlequins — tu guardia de seguridad digital en tiempo real, construido sobre Supabase.",
+  "url": "https://noosphere-group.github.io/harlequins/",
+  "votes": 5
+ },
+ {
+  "slug": "creative-review",
+  "name": "Creative Review",
+  "pitch": "Creative Review — revisión creativa e inteligencia de marca para agencias.",
+  "url": "https://protolab-agency.github.io/creative-review-mvp/",
+  "votes": 5
+ },
+ {
+  "slug": "geolead",
+  "name": "GeoLead",
+  "pitch": "Analyze satellite imagery and surface patterns with GeoLead.",
+  "url": "https://geoleadbuild.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "te-presento",
+  "name": "Te Presento",
+  "pitch": "Descubrí quién en esta sala necesita lo que vos ofrecés y, si ambos quieren, conocelo.",
+  "url": "https://te-presento.vercel.app/sala",
+  "votes": 4
+ },
+ {
+  "slug": "robotstation",
+  "name": "RobotStation",
+  "pitch": "",
+  "url": "https://robotstation2-opal.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "educatec",
+  "name": "Educatec",
+  "pitch": "Educatec convierte unos minutos de pantalla en práctica de memoria. Elegí tu grado, aprendé con un…",
+  "url": "https://arbol-aprendizaje-raf-261210.mobileturaco16.chatgpt.site/#/home/1/0",
+  "votes": 2
+ },
+ {
+  "slug": "colita",
+  "name": "Colita",
+  "pitch": "Únete a filas virtuales, sigue tu turno en vivo y organiza tus visitas para esperar menos.",
+  "url": "https://colita-app.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "trabazon",
+  "name": "Trabazón",
+  "pitch": "La carretera en vivo, contada por quien la maneja. Estado por tramo en 3D, reportes en dos toques…",
+  "url": "https://trabazon-lat.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "pupusamania",
+  "name": "Pupusamanía",
+  "pitch": "Una carrera de pupusas en el mercado nocturno.",
+  "url": "https://pupusamania.raul.engineer",
+  "votes": 5
+ },
+ {
+  "slug": "cybermirror",
+  "name": "CyberMirror",
+  "pitch": "CyberMirror: evidencia para fortalecer tus sistemas.",
+  "url": "https://supa-builday.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "polyedro-img",
+  "name": "Polyedro IMG",
+  "pitch": "Convierte ideas en imágenes y carruseles editables por capas para redes sociales.",
+  "url": "https://polyedro-img.netlify.app/",
+  "votes": 1
+ },
+ {
+  "slug": "preflight-check",
+  "name": "Preflight Check",
+  "pitch": "",
+  "url": "https://preflight-check-pji3l8on7-bryan-mendozas-projects.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "dronyx",
+  "name": "Dronyx",
+  "pitch": "Plan a lightweight delivery and follow the shared simulated drone network over San Salvador.",
+  "url": "https://pablogmz.space/",
+  "votes": 1
+ },
+ {
+  "slug": "dili",
+  "name": "dili",
+  "pitch": "De tu nicho a un mes de contenido, en minutos.",
+  "url": "https://dili22.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "sefue",
+  "name": "SeFue",
+  "pitch": "Cada vecino es un sensor. Reporta cortes con un toque y síguelos en tiempo real.",
+  "url": "https://se-fue-nine.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "pupusa-royale",
+  "name": "Pupusa Royale",
+  "pitch": "Tu pupusería, tus decisiones. Elegí en secreto, leé a tus rivales y descubrí quién se lleva la…",
+  "url": "https://pupusa-royale.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "pausa",
+  "name": "Pausa",
+  "pitch": "Velas y rituales para bajar el ritmo. Explora cuatro fragancias o crea una vela a tu medida.",
+  "url": "https://pausa-velas.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "explorador-de-marte",
+  "name": "Explorador de Marte",
+  "pitch": "Marte, la Tierra y la Luna hoy, con fotos y datos que NASA publica cada día, consultados en vivo.",
+  "url": "https://builderday-events.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "devctxengine",
+  "name": "DevCtxEngine",
+  "pitch": "Motor de contexto de código en Rust + DuckDB: indexado semántico incremental, búsqueda híbrida,…",
+  "url": "https://devctxengine.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "grill-them",
+  "name": "Grill Them",
+  "pitch": "Clarification is the biggest bottleneck in agentic building. Grill Them sends the right questions…",
+  "url": "https://grill-them.vercel.app/",
+  "votes": 18
+ },
+ {
+  "slug": "quote-of-the-day",
+  "name": "Quote of the Day",
+  "pitch": "",
+  "url": "https://qotd-one.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "pingscope",
+  "name": "PingScope",
+  "pitch": "Every request to Supabase, traced live. Tap PING to add yours.",
+  "url": "https://supabase-trace-window.lovable.app",
+  "votes": 5
+ },
+ {
+  "slug": "politicking",
+  "name": "Politicking",
+  "pitch": "Politicking — compare what every member of Congress says, does, and who funds them.",
+  "url": "https://d2q701zenwu6tn.cloudfront.net/",
+  "votes": 19
+ },
+ {
+  "slug": "tardimon",
+  "name": "Tardimon",
+  "pitch": "Tardimon: a tiny pixel guardian for your Supabase app. Feed it, attack it, lock it down.",
+  "url": "https://tardimon.com",
+  "votes": 5
+ },
+ {
+  "slug": "handoff-who-needs-to-know-and-by-when",
+  "name": "Handoff: who needs to know, and by when",
+  "pitch": "A ledger for coordinated disclosure. Every case gets the SAFE notification clocks, the projects…",
+  "url": "https://handoff.colinmcnamara.com",
+  "votes": 6
+ },
+ {
+  "slug": "roomturn",
+  "name": "RoomTurn",
+  "pitch": "A shared chore board for roommates. See whose turn it is, mark chores done, and hand off the next…",
+  "url": "https://i-dil.github.io/roomturn/",
+  "votes": 18
+ },
+ {
+  "slug": "brometer-a-barometer-for-bros",
+  "name": "Brometer: a barometer for bros",
+  "pitch": "Where the big self-improvement voices lean on the questions guys actually ask, from quitting…",
+  "url": "https://brometer-site.vercel.app",
+  "votes": 3
+ },
+ {
+  "slug": "ore",
+  "name": "Ore",
+  "pitch": "Describe a web app. Ore builds it in a VM with its own Supabase backend, attacks it, then ships it.",
+  "url": "https://ore.44-218-101-27.sslip.io",
+  "votes": 9
+ },
+ {
+  "slug": "goal-diggers",
+  "name": "Goal Diggers",
+  "pitch": "You don't control the robots. You control what they get rewarded for.",
+  "url": "https://bad-incentives.vercel.app/",
+  "votes": 26
+ },
+ {
+  "slug": "grid-war",
+  "name": "Grid War",
+  "pitch": "",
+  "url": "https://gridwars-six.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "nope",
+  "name": "nope",
+  "pitch": "Fast, affordable, configurable content moderation. One API call. Your rules.",
+  "url": "https://nope-hhk9.vercel.app/",
+  "votes": 20
+ },
+ {
+  "slug": "frictionmap",
+  "name": "FrictionMap",
+  "pitch": "Community-powered navigation for everyday processes. Prepare, navigate bottlenecks, and learn from…",
+  "url": "https://frictionmap-orcin.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "plenz-from-financial-mess-to-money-you",
+  "name": "PLenz: from financial mess to money you",
+  "pitch": "Drop in every statement and export you have. PLenz builds your P&L, cleans up the chaos, and shows…",
+  "url": "https://spbsaustin.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "spc-outlook-replay-severe-weather-forec",
+  "name": "SPC Outlook Replay: Severe Weather Forec",
+  "pitch": "Replay every NOAA Storm Prediction Center severe weather outlook since 2020, day by day, with the…",
+  "url": "https://spc-replay.wxstudio.com/",
+  "votes": 6
+ },
+ {
+  "slug": "pictoguide",
+  "name": "PictoGuide",
+  "pitch": "SEE where you are going. Visual transit guides for SEPTA Route 94.",
+  "url": "https://picto-guide.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "agent-keycard",
+  "name": "Agent Keycard",
+  "pitch": "Every company is about to hand AI agents the master key. Agent Keycard gives each agent a keycard…",
+  "url": "https://agent-keycard.vercel.app/",
+  "votes": 22
+ },
+ {
+  "slug": "bridge-your-ai-reaches-another-computer",
+  "name": "Bridge: your AI reaches another computer",
+  "pitch": "Your AI can reach another computer. The person there approves every step: files, folders,…",
+  "url": "https://bridgeai-app.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "tradestrust-parts-locator",
+  "name": "TradesTrust Parts Locator",
+  "pitch": "Identify plumbing parts from a photo or model number, compare public prices, and find a nearby…",
+  "url": "https://tradestrust-parts-locator.tradestrust.chatgpt.site/",
+  "votes": 2
+ },
+ {
+  "slug": "signbridge",
+  "name": "SignBridge",
+  "pitch": "Type English and see it in American Sign Language. Point your phone at someone signing ASL and…",
+  "url": "https://signbridgev1.vercel.app/",
+  "votes": 20
+ },
+ {
+  "slug": "real-people-real-connections",
+  "name": "Real people. Real connections.",
+  "pitch": "Mingle turns any meetup, conference, or company event into real connections, and shows organizers…",
+  "url": "https://mingle-impact-bingo.lovable.app/",
+  "votes": 4
+ },
+ {
+  "slug": "localroster",
+  "name": "LocalRoster",
+  "pitch": "Turn a handshake sponsorship with a local college athlete into a structured, high-ROI NIL…",
+  "url": "https://localroster-phi.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "showup-skip-the-gym-go-on-the-wall-of",
+  "name": "Showup: Skip the gym, go on the Wall of",
+  "pitch": "Post a workout photo every day. Miss one and AI writes your scouting report on the Wall of Shame.…",
+  "url": "https://showup-sooty.vercel.app",
+  "votes": 20
+ },
+ {
+  "slug": "annual-property-tax-checkup",
+  "name": "Annual property tax checkup",
+  "pitch": "Review your Travis County property record, check exemptions and prepare a printable annual…",
+  "url": "https://wenyichen.work/LoPro/",
+  "votes": 14
+ },
+ {
+  "slug": "theta-on-ingrvm",
+  "name": "Theta on INGRVM",
+  "pitch": "Every play pays the artist and the devices hosting the song, live on a public ledger.",
+  "url": "https://theta-on-ingrvm.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "agent-stealth-bench",
+  "name": "Agent Stealth Bench",
+  "pitch": "Benchmark AI agents and browser tools against real bot-detection signals, and learn how websites…",
+  "url": "https://agent-stealth-bench.vercel.app/",
+  "votes": 8
+ },
+ {
+  "slug": "spectra",
+  "name": "Spectra",
+  "pitch": "Search the Enron emails by vibes, then analyze the vibes and change them.",
+  "url": "https://spectra-six-rho.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "visualize-it",
+  "name": "Visualize-it",
+  "pitch": "Explore public GitHub repositories as interactive maps. Understand folders, architecture, code…",
+  "url": "https://visualize-it-ebon.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "disola-mandates-for-ai-agents-that-move",
+  "name": "disola: mandates for AI agents that move",
+  "pitch": "Typed intents, enforced mandates and a tamper-evident record for AI agents that move money.…",
+  "url": "https://disola.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "help-me-human",
+  "name": "Help Me Human",
+  "pitch": "Help Me Human projector: live map of robotaxis stuck in downtown Austin, scores and events.",
+  "url": "https://help-me-human.john-walley.workers.dev/",
+  "votes": 4
+ },
+ {
+  "slug": "lens",
+  "name": "Lens",
+  "pitch": "Grounded AI answers with receipts",
+  "url": "https://lens-six-silk.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "the-system-awaken-your-real-stats",
+  "name": "The System: Awaken your real stats",
+  "pitch": "The System runs five physical trials, ranks your real stats from E to S, flags your weaknesses and…",
+  "url": "https://agos-builder-day.vercel.app",
+  "votes": 1
+ },
+ {
+  "slug": "anyone-can-design",
+  "name": "Anyone Can Design",
+  "pitch": "Give feedback directly on the Northwind page and see the source change.",
+  "url": "https://anyone-can-design.vercel.app/?view=layout",
+  "votes": 5
+ },
+ {
+  "slug": "chimera",
+  "name": "Chimera",
+  "pitch": "Describe a chess variant in plain English. An AI designs the rules, a real chess engine verifies…",
+  "url": "https://supachess-phi.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "motion",
+  "name": "Motion",
+  "pitch": "Motion turns being out into real hangouts. Share “Here 45 min, need a fourth” with the gangs you…",
+  "url": "https://motion-triad-wealth.vercel.app/welcome",
+  "votes": 8
+ },
+ {
+  "slug": "brickforge",
+  "name": "BrickForge",
+  "pitch": "Describe any world and watch it build itself brick by brick in 3D. Claude designs the build, Nano…",
+  "url": "https://brickforge-theta.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "austin-relics",
+  "name": "Austin Relics",
+  "pitch": "",
+  "url": "https://austin-relics.vercel.app",
+  "votes": 9
+ },
+ {
+  "slug": "the-founders-table-an-ai-board-meeting",
+  "name": "The Founders' Table: an AI board meeting",
+  "pitch": "Describe your startup in 100 words. Five AI parody founders debate it in three rounds and hand you…",
+  "url": "https://mana1003.github.io/The-founder-table/",
+  "votes": 9
+ },
+ {
+  "slug": "wow-forever-character-lookup",
+  "name": "WoW Forever Character Lookup",
+  "pitch": "",
+  "url": "https://hello-world-app-rust-two.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "ciphercurve",
+  "name": "CipherCurve",
+  "pitch": "Beginner-friendly cryptography explainer: explore algorithm families, visualize elliptic curves,…",
+  "url": "https://ciphercurve.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "familysocial",
+  "name": "FamilySocial",
+  "pitch": "Your family's place to keep what matters.",
+  "url": "https://cwfamilysocial.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "live-idea-wall",
+  "name": "Live Idea Wall",
+  "pitch": "",
+  "url": "https://live-idea-wall-mocha.vercel.app/screen",
+  "votes": 2
+ },
+ {
+  "slug": "gt-minecraft-cop",
+  "name": "GT Minecraft Cop",
+  "pitch": "Officer on duty for a kids",
+  "url": "https://gt-minecraft-cop.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "king-cat",
+  "name": "King Cat",
+  "pitch": "",
+  "url": "https://king-cat-alpha.vercel.app/#desktop-companion",
+  "votes": 1
+ },
+ {
+  "slug": "laneiq",
+  "name": "LaneIQ",
+  "pitch": "",
+  "url": "https://laneiq-neon.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "sick-day-waitlist",
+  "name": "Sick-day waitlist",
+  "pitch": "When the vet calls in sick, freed slots go to the pets on this waitlist. Join it in ten seconds.",
+  "url": "https://agenai-fi.github.io/sickday-waitlist/",
+  "votes": 2
+ },
+ {
+  "slug": "collision",
+  "name": "Collision",
+  "pitch": "A social experiment in Austin. Follow the interests you share, discover who they lead to, and find…",
+  "url": "https://collision-app.vercel.app/",
+  "votes": 9
+ },
+ {
+  "slug": "kill-my-idea",
+  "name": "Kill My Idea",
+  "pitch": "Paste your startup idea. Three AI VCs roast it and decide if it lives or dies.",
+  "url": "https://supabase-build-day.vercel.app/",
+  "votes": 23
+ },
+ {
+  "slug": "fromroll",
+  "name": "FromRoll",
+  "pitch": "Drop in screenshots, review the details, and save private cards you can search and share.",
+  "url": "https://echo-tau-topaz.vercel.app/",
+  "votes": 18
+ },
+ {
+  "slug": "getajob",
+  "name": "GetAjob",
+  "pitch": "",
+  "url": "https://getajob-s71g.vercel.app/login",
+  "votes": 2
+ },
+ {
+  "slug": "supadreambase",
+  "name": "SupaDreambase",
+  "pitch": "SupaDreambase for Mardo: connect to Supabase automatically, open 50 GiB NDJSON logs in 180 ms,…",
+  "url": "https://mardo.app/builder-day-plugin/",
+  "votes": 6
+ },
+ {
+  "slug": "uno-miente",
+  "name": "Uno Miente",
+  "pitch": "Noir navideño en la CDMX: resuelve el robo de los tokens con tres detectives IA. Uno de ellos…",
+  "url": "https://uno-miente.vercel.app",
+  "votes": 17
+ },
+ {
+  "slug": "hermes-multiplayer",
+  "name": "Hermes Multiplayer",
+  "pitch": "Un agente, muchos equipos: usuarios, permisos, conocimiento compartido y tokens medidos por…",
+  "url": "https://victorgalloo.github.io/hermes-multiplayer/",
+  "votes": 2
+ },
+ {
+  "slug": "antal-coffee",
+  "name": "Antal Coffee",
+  "pitch": "Bring a business problem. Meet a vetted builder over coffee on Antal, then get a free month of…",
+  "url": "https://coffee.getantal.ai/",
+  "votes": 4
+ },
+ {
+  "slug": "metro-cdmx-en-vivo",
+  "name": "Metro CDMX en vivo",
+  "pitch": "Estado en vivo de las 12 líneas del Metro CDMX (Normal, Lento, Detenido) a partir de reportes…",
+  "url": "https://hugourrutia.github.io/SupabaseDemo/",
+  "votes": 2
+ },
+ {
+  "slug": "desastres-naturales",
+  "name": "Desastres naturales",
+  "pitch": "Simula desastres naturales y emergencias urbanas. Compara estrategias de respuesta y explora…",
+  "url": "https://gabs176.github.io/Claudio/",
+  "votes": 4
+ },
+ {
+  "slug": "ahorita-vuelvo",
+  "name": "Ahorita Vuelvo",
+  "pitch": "Pega un QR en tu monitor, puerta o cartel y cambia el mensaje desde tu celular cuando quieras:",
+  "url": "https://ahorita-vuelvo.netlify.app",
+  "votes": 6
+ },
+ {
+  "slug": "hello-world-again",
+  "name": "Hello World Again",
+  "pitch": "",
+  "url": "https://hello-world-again-96gs.vercel.app/",
+  "votes": 2
+ },
+ {
+  "slug": "a-ciegas-cruza-la-ciudad-sin-verla",
+  "name": "A Ciegas: cruza la ciudad sin verla",
+  "pitch": "Un juego para entender la discapacidad visual y la ciudad que la hace difícil.",
+  "url": "https://a-ciegas-eta.vercel.app",
+  "votes": 9
+ },
+ {
+  "slug": "urban-forest",
+  "name": "Urban Forest",
+  "pitch": "",
+  "url": "https://urbanforest-eight.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "talento-invisible",
+  "name": "Talento Invisible",
+  "pitch": "Cuenta lo que haces y descubre cuánto de eso piden hoy las vacantes reales de OCC.",
+  "url": "https://talento-invisible.pages.dev",
+  "votes": 18
+ },
+ {
+  "slug": "la-sala-es-el-lienzo",
+  "name": "La sala es el lienzo",
+  "pitch": "Escanea el QR y tu dedo se vuelve un pincel: cada trazo viaja por Supabase Realtime y pinta en…",
+  "url": "https://supabase-builder-day-ebon.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "up-for",
+  "name": "Up For",
+  "pitch": "Di qué se te antoja hacer. Encontramos gente cerca que se apunta, elegimos el lugar y lo…",
+  "url": "https://regulars-git-m1-ui-regulars10.vercel.app/es",
+  "votes": 4
+ },
+ {
+  "slug": "checalo",
+  "name": "Chécalo",
+  "pitch": "Encuentra puestos callejeros, barberías, estéticas y pequeños negocios en el mapa. Califica qué…",
+  "url": "https://checalo-mx.vercel.app/",
+  "votes": 24
+ },
+ {
+  "slug": "upel",
+  "name": "UPEL",
+  "pitch": "Una asesora de admisiones por voz que resuelve dudas, te lleva al programa correcto y convierte…",
+  "url": "https://utel-guia-voz.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "echale",
+  "name": "Échale",
+  "pitch": "",
+  "url": "https://aegagrus97.github.io/echale/",
+  "votes": 17
+ },
+ {
+  "slug": "contador-de-bolsillo-tu-ticket-es-dedu",
+  "name": "Contador de bolsillo: ¿tu ticket es dedu",
+  "pitch": "Tómale foto a tu ticket y en segundos sabes si es deducible ante el SAT, por qué, y qué hacer hoy…",
+  "url": "https://contador-de-bolsillo-blush.vercel.app/",
+  "votes": 13
+ },
+ {
+  "slug": "doggo",
+  "name": "Doggo",
+  "pitch": "Vecinos de la CDMX que pasean y cuidan a tu perro. Pago en efectivo, sin vueltas.",
+  "url": "https://doggo-kohl-gamma.vercel.app/",
+  "votes": 14
+ },
+ {
+  "slug": "bitacora-de-dialisis",
+  "name": "Bitácora de diálisis",
+  "pitch": "",
+  "url": "https://bitacora-dialisis.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "merge-conflict",
+  "name": "Merge Conflict",
+  "pitch": "Party game de hackathon con Supabase Realtime",
+  "url": "https://hack-bandit.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "mi-espacio",
+  "name": "Mi espacio",
+  "pitch": "",
+  "url": "https://mike2-morales-supabase-hackaton.vercel.app/#inicio",
+  "votes": 5
+ },
+ {
+  "slug": "nadie-deberia-estudiar-solo",
+  "name": "Nadie debería estudiar solo.",
+  "pitch": "Publica qué estudias y dónde. Alguien se une en segundos.",
+  "url": "https://estudia-ahora.vercel.app/",
+  "votes": 11
+ },
+ {
+  "slug": "radar-de-parches",
+  "name": "Radar de parches",
+  "pitch": "Radar de parches: cruza la infraestructura de tu equipo de TI con CISA KEV y FIRST EPSS, ordena…",
+  "url": "https://radar-parches-mu.vercel.app/",
+  "votes": 10
+ },
+ {
+  "slug": "cuadre",
+  "name": "Cuadre",
+  "pitch": "Se acabó el “yo nomás tomé agua”. Claude lee el ticket, compartes un QR y cada quien marca lo suyo…",
+  "url": "https://cuadre-kohl.vercel.app/",
+  "votes": 6
+ },
+ {
+  "slug": "supahack",
+  "name": "supahack",
+  "pitch": "Elige fotos en tu celular, ponles música y se animan solas al ritmo. Comparte la liga en tres…",
+  "url": "https://supahack-teal.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "planificador-de-viaje-en-transporte-publ",
+  "name": "Planificador de Viaje en Transporte Públ",
+  "pitch": "Planea tu viaje en transporte público: hora de llegada, cuánto esperas, qué pasa si pierdes un…",
+  "url": "https://builder-day-transporte-m3tj.vercel.app",
+  "votes": 5
+ },
+ {
+  "slug": "automatethegrid",
+  "name": "AutomateTheGrid",
+  "pitch": "",
+  "url": "https://hackatonsupabase.vercel.app/",
+  "votes": 3
+ },
+ {
+  "slug": "localpulse",
+  "name": "LocalPulse",
+  "pitch": "",
+  "url": "https://localpulse-cdmx.pages.dev/",
+  "votes": 1
+ },
+ {
+  "slug": "cazabaches",
+  "name": "Cazabaches",
+  "pitch": "Toma una foto, márcalo en el mapa y haz que lo arreglen. Sube de nivel cada que tu ciudad mejora.",
+  "url": "https://fixthis-816mop2cx-felipe-cbd0.vercel.app",
+  "votes": 6
+ },
+ {
+  "slug": "catalogate",
+  "name": "Catalógate",
+  "pitch": "Toma una foto de tu producto y Claude crea la ficha con precio. Comparte tu catálogo por WhatsApp.",
+  "url": "https://catalogate-flax.vercel.app",
+  "votes": 4
+ },
+ {
+  "slug": "wizard-duel",
+  "name": "Wizard Duel",
+  "pitch": "Type any spell. The Arbiter decides how real it becomes.",
+  "url": "https://builderday-pearl.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "kora",
+  "name": "KORA",
+  "pitch": "Elige una carta en secreto y vence a KORA si tu pareja elige el mismo símbolo.",
+  "url": "https://kora-builder-cdmx.vercel.app/",
+  "votes": 4
+ },
+ {
+  "slug": "aprende-lo-que-sea",
+  "name": "Aprende lo que sea",
+  "pitch": "Tu tutor IA 1:1 multi-curso que investiga planes de estudio y vacantes reales, absorbe tus PDFs y…",
+  "url": "https://aprende-lo-que-sea.vercel.app/",
+  "votes": 1
+ },
+ {
+  "slug": "collective-mind",
+  "name": "Collective Mind",
+  "pitch": "Todos aportan desde su celular; Collective Mind une las ideas por significado, las pone a prueba y…",
+  "url": "https://destructofer.github.io/collective-mind/",
+  "votes": 1
+ },
+ {
+  "slug": "crowdpulse",
+  "name": "Crowdpulse",
+  "pitch": "Salas en vivo para demos y pitches: reacciones, presencia y votaciones en tiempo real con Supabase.",
+  "url": "https://eligadielgonzalez.github.io/crowdpulse/",
+  "votes": 1
+ },
+ {
+  "slug": "pa-lla",
+  "name": "Pa'llá",
+  "pitch": "Calcula cuánto puedes enviar a tu familia sin quedarte corto. Tu familia lo ve en tiempo real.",
+  "url": "https://pa-alla.vercel.app/",
+  "votes": 7
+ },
+ {
+  "slug": "nexo-tu-copiloto-de-networking-estrateg",
+  "name": "Nexo: tu copiloto de networking estratég",
+  "pitch": "Cuéntale con tu voz a quién conociste en un evento: Nexo investiga a la persona y su empresa, te…",
+  "url": "https://nexo-relacional.vercel.app",
+  "votes": 12
+ },
+ {
+  "slug": "warmmatch",
+  "name": "WarmMatch",
+  "pitch": "Answer 7 questions. WarmMatch reads the room and tells you who to meet tonight, and why. Business,…",
+  "url": "https://warmmatch-two.vercel.app/",
+  "votes": 0
+ },
+ {
+  "slug": "atinale",
+  "name": "Atínale",
+  "pitch": "El regalo que ella sí quiere.",
+  "url": "https://atinale-kappa.vercel.app",
+  "votes": 2
+ },
+ {
+  "slug": "ruta-control",
+  "name": "Ruta Control",
+  "pitch": "Coordina traspasos entre sucursales, confirma entregas en ruta y mide el cumplimiento en un solo…",
+  "url": "https://santosfonsecaleonelnikolai-stack.github.io/ruta-control/",
+  "votes": 0
+ },
+ {
+  "slug": "usports",
+  "name": "USports",
+  "pitch": "Escanea el QR, conviértete en avatar, juega y recibe tu resumen.",
+  "url": "https://usports-martinezcastillodylan06-9713.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "owlie",
+  "name": "Owlie",
+  "pitch": "",
+  "url": "https://owlie-ashy.vercel.app",
+  "votes": 0
+ },
+ {
+  "slug": "voicepharma",
+  "name": "VoicePharma",
+  "pitch": "CRM mobile-first en español para registrar visitas por voz, gestionar tu ruta diaria en mapa,…",
+  "url": "https://voicepharma.vercel.app/",
+  "votes": 0
+ }
+]
